@@ -1,0 +1,213 @@
+{
+  "schema_version": 5,
+  "slug": "open-padlock-with-key",
+  "finished": "assets/open-padlock-with-key-finished-v1.jpg",
+  "drawing_mode": "direct",
+  "first_step_test": "The single rounded case fixes scale and position, leaving room above for the open shackle and right for the separate key.",
+  "source": {
+    "type": "generated-raster-master",
+    "notes": "Second generated portrait 2x3 sheet approved for square cells; first landscape sheet rejected for rectangular cells."
+  },
+  "temporary_guides": [],
+  "final_elements": [
+    {
+      "name": "lock body",
+      "introduced_by_step": 1,
+      "description": "rounded rectangular lock case"
+    },
+    {
+      "name": "open shackle",
+      "introduced_by_step": 2,
+      "description": "U-shaped shackle hinged at left with right tip free"
+    },
+    {
+      "name": "keyhole",
+      "introduced_by_step": 3,
+      "description": "small keyhole centered on case"
+    },
+    {
+      "name": "key bow and shaft",
+      "introduced_by_step": 4,
+      "description": "separate key beside lock with oval bow and straight shaft"
+    },
+    {
+      "name": "key teeth",
+      "introduced_by_step": 5,
+      "description": "two teeth on shaft end"
+    }
+  ],
+  "frames": [
+    {
+      "step": 1,
+      "asset": "assets/open-padlock-with-key-step-1.jpg",
+      "step_name": "Shape the lock",
+      "visible_job": "rounded rectangular lock case",
+      "instruction": "Draw a rounded rectangular lock case at center left.",
+      "adds": [
+        "lock body"
+      ],
+      "introduces": [
+        "lock body"
+      ]
+    },
+    {
+      "step": 2,
+      "asset": "assets/open-padlock-with-key-step-2.jpg",
+      "step_name": "Open the shackle",
+      "visible_job": "U-shaped shackle hinged at left with right tip free",
+      "instruction": "From the case upper-left, rise in a U shape and stop the free right tip above the case.",
+      "adds": [
+        "open shackle"
+      ],
+      "introduces": [
+        "open shackle"
+      ]
+    },
+    {
+      "step": 3,
+      "asset": "assets/open-padlock-with-key-step-3.jpg",
+      "step_name": "Place the keyhole",
+      "visible_job": "small keyhole centered on case",
+      "instruction": "Add a small round keyhole with a tapered slot in the middle of the case.",
+      "adds": [
+        "keyhole"
+      ],
+      "introduces": [
+        "keyhole"
+      ]
+    },
+    {
+      "step": 4,
+      "asset": "assets/open-padlock-with-key-step-4.jpg",
+      "step_name": "Lay down the key",
+      "visible_job": "separate key beside lock with oval bow and straight shaft",
+      "instruction": "To the right, draw an oval key bow and a straight shaft pointing down-left.",
+      "adds": [
+        "key bow and shaft"
+      ],
+      "introduces": [
+        "key bow and shaft"
+      ]
+    },
+    {
+      "step": 5,
+      "asset": "assets/open-padlock-with-key-step-5.jpg",
+      "step_name": "Cut two key teeth",
+      "visible_job": "two teeth on shaft end",
+      "instruction": "Add two short square teeth to the lower edge of the shaft tip.",
+      "adds": [
+        "key teeth"
+      ],
+      "introduces": [
+        "key teeth"
+      ]
+    }
+  ],
+  "final_step": {
+    "asset": "assets/open-padlock-with-key-finished-v1.jpg",
+    "step_name": "Shade the metal",
+    "visible_job": "Shade only established contours.",
+    "instruction": "Darken the existing edges and shade the case, shackle and key softly in graphite.",
+    "adds": [
+      "graphite shading"
+    ],
+    "introduces": []
+  },
+  "visual_review": {
+    "status": "approved",
+    "teaching_score": 8.1,
+    "finished_art_score": 8.0,
+    "first_step_observation": "The rounded case sits at center left with open paper above and to the right for the two later forms.",
+    "draw_through_observation": "Reviewed each saved square crop in order. The case, free shackle tip, keyhole, separate key bow and shaft, and two teeth stay anchored; no temporary guides or removals. The final only shades existing forms.",
+    "contract_sha256": "4f0f1cf406eb77ef51c552db9beb4d19e890eeed4da92a088d91dac0aa206c0b",
+    "asset_sha256": {
+      "assets/open-padlock-with-key-step-1.jpg": "0c2812508ac72d04f0badb291c91c397a12cb211f4392ca373695ec54dac1071",
+      "assets/open-padlock-with-key-step-2.jpg": "a8e468342b1cac840070c2861027c3739d0ee863ddc16293affbc535efe7632a",
+      "assets/open-padlock-with-key-step-3.jpg": "7e665b78b8aa3d6a70d7c1e6f6b2e6abea23b64ca4fd37597fbcba47c50314af",
+      "assets/open-padlock-with-key-step-4.jpg": "4228d89c9b5cc004b3f3e8f4434cb905eb7f23ccbe05ad23d2e533a89b0c1eb3",
+      "assets/open-padlock-with-key-step-5.jpg": "76645128e955bf50f98abe038267969b07b8ee9c04f9574c25b3c76fbb3703fe",
+      "assets/open-padlock-with-key-finished-v1.jpg": "9e976d909c633b1cbb4e6beddce05a83e23cff970734d63f7608165ad0c6e30f"
+    },
+    "transitions": [
+      {
+        "from_step": 1,
+        "to_step": 2,
+        "observed_present": [
+          "lock body",
+          "open shackle"
+        ],
+        "observed_addition": "The same lock case remains and a double-line U shackle rises from its upper-left edge, with the right tip free.",
+        "instruction_match": "From the case upper-left, rise in a U shape and stop the free right tip above the case.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "removed_guides": [],
+        "observed_guides": []
+      },
+      {
+        "from_step": 2,
+        "to_step": 3,
+        "observed_present": [
+          "lock body",
+          "open shackle",
+          "keyhole"
+        ],
+        "observed_addition": "The case and open shackle remain; a dark round hole and tapered slot appear inside the case.",
+        "instruction_match": "Add a small round keyhole with a tapered slot in the middle of the case.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "removed_guides": [],
+        "observed_guides": []
+      },
+      {
+        "from_step": 3,
+        "to_step": 4,
+        "observed_present": [
+          "lock body",
+          "open shackle",
+          "keyhole",
+          "key bow and shaft"
+        ],
+        "observed_addition": "The lock stays fixed; a separate oval key bow and diagonal shaft appear on its right.",
+        "instruction_match": "To the right, draw an oval key bow and a straight shaft pointing down-left.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "removed_guides": [],
+        "observed_guides": []
+      },
+      {
+        "from_step": 4,
+        "to_step": 5,
+        "observed_present": [
+          "lock body",
+          "open shackle",
+          "keyhole",
+          "key bow and shaft",
+          "key teeth"
+        ],
+        "observed_addition": "The bow and shaft remain in place; two square teeth now interrupt the lower shaft tip.",
+        "instruction_match": "Add two short square teeth to the lower edge of the shaft tip.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "removed_guides": [],
+        "observed_guides": []
+      },
+      {
+        "from_step": 5,
+        "to_step": 6,
+        "observed_present": [
+          "lock body",
+          "open shackle",
+          "keyhole",
+          "key bow and shaft",
+          "key teeth"
+        ],
+        "observed_addition": "All five forms remain, including the free shackle tip and two teeth; graphite fills the case and darkens the shackle and key.",
+        "instruction_match": "Darken the existing edges and shade the case, shackle and key softly in graphite.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "removed_guides": [],
+        "observed_guides": []
+      }
+    ]
+  }
+}

@@ -125,6 +125,10 @@
 
 # Human Notes
 
+## 2026-12-09 recovery
+
+- Rechecked the unpublished November 23 Day 191 `open-padlock-with-key` lesson from the isolated publishing worktree. Its saved six-panel pencil sequence retains the case, open shackle, keyhole, separate key, and two teeth through final shading. Teaching 8.1/10 and finish 8.0/10. Localhost readiness, JSON-LD, links, diff check, and desktop/mobile rendered home, library, and tutorial QA passed. Daily current-pair cadence remains active; recovery of reviewed drafts is separate from current lessons.
+
 ## 2026-11-20 — Pending lesson publication (Codex)
 
 - Restored November 17 Day 188 `folded-pocket-knife-with-wood-handle` from its approved raster sheet and schema-v5 plan in the clean publishing worktree. Desktop/mobile local tutorial QA and readiness passed; one-current-lesson-per-site cadence remains active. Original main checkout remains untouched.

@@ -6,7 +6,15 @@
     <atom:link href="https://sketcha.day/feed.xml" rel="self" type="application/rss+xml" />
     <description>Daily sketch lessons that build drawing confidence through small, repeatable pencil practice.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 22 Nov 2026 19:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 23 Nov 2026 19:00:00 GMT</lastBuildDate>
+    <item>
+      <title>How to draw an open padlock with a key</title>
+      <link>https://sketcha.day/tutorials/open-padlock-with-key.html</link>
+      <guid isPermaLink="true">https://sketcha.day/tutorials/open-padlock-with-key.html</guid>
+      <pubDate>Mon, 23 Nov 2026 19:00:00 GMT</pubDate>
+      <description>Learn how to draw an open padlock with a free shackle, keyhole and separate two-tooth key in soft pencil.</description>
+      <media:content url="https://sketcha.day/assets/open-padlock-with-key-finished-v1.jpg" medium="image" />
+    </item>
     <item>
       <title>How to draw a folded napkin with a fork</title>
       <link>https://sketcha.day/tutorials/folded-napkin-with-fork.html</link>

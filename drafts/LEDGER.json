@@ -148,6 +148,11 @@
       "date": "2026-11-22",
       "note": "Rejected before art: existing wooden-clothespin lesson teaches the same core silhouette and spring drawing problem."
     },
+    "clothespin-with-coiled-spring": {
+      "status": "rejected-duplicate",
+      "date": "2026-11-23",
+      "note": "Preflight candidate rejected before art: existing wooden-clothespin lesson repeats the core spring-and-jaw drawing problem."
+    },
     "covered-bridge-over-a-creek": {
       "status": "rejected-duplicate",
       "date": "2026-09-03",
@@ -498,6 +503,11 @@
       "status": "published",
       "date": "2026-10-19",
       "note": "Approved five-stage saved raster sequence from contact-sheet cells 1-4 and 6. Cell 5 was redundant. Teaching 8.1/10, finished art 8.2/10; all adjacent crops reviewed."
+    },
+    "open-padlock-with-key": {
+      "status": "published",
+      "date": "2026-11-23",
+      "note": "Approved second 2x3 square-cell graphite sheet after first landscape sheet had rectangular cells; five saved transitions reviewed."
     },
     "open-pocketknife-with-wooden-handle": {
       "status": "published",
