@@ -1967,3 +1967,7 @@
 
 ## 2026-11-22 daily return note
 - Codex desktop automation prepared the current Day 190 pencil lesson, `folded-napkin-with-fork`, in the clean sibling-parent worktree `.sketcha-day-2026-11-22`. Six saved crops and rendered home, library, and tutorial pages were reviewed at desktop and mobile widths; two rejected sheets and an edit were retained privately. The original main checkout's pending brass-door-knocker draft remains untouched. The one-current-lesson-per-site cadence remains active.
+
+## 2026-12-10 — Ice skate lesson (Codex)
+
+- Isolated worktree `.sketcha-day-2026-12-10` from origin/main. Added current Day 208 `single-ice-skate-with-laces`; first raster sheet rejected for lost eyelets, second sheet cropped as square padded JPGs. Schema-v5 teaching 8.0/10 and saved finish 8.0/10; localhost readiness and rendered desktop/mobile tutorial, homepage, library QA passed. Original main checkout and its pending brass door-knocker draft were preserved. Harness: Codex; task: 2026-12-10 — Daily sketch and doodle lessons.

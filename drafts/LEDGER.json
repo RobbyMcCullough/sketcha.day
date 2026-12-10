@@ -703,6 +703,11 @@
       "date": "2026-07-25",
       "note": "Published from the reviewed six-panel graphite and muted-auburn raster contact sheet after process, image, and page validation."
     },
+    "single-ice-skate-with-laces": {
+      "status": "published",
+      "date": "2026-12-10",
+      "note": "Slug locked for image generation by preflight; resolve before any new subject."
+    },
     "sleeping-cat-on-a-windowsill": {
       "status": "rejected-duplicate",
       "date": "2026-07-13",

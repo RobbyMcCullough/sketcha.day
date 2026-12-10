@@ -1,0 +1,214 @@
+{
+  "schema_version": 5,
+  "slug": "single-ice-skate-with-laces",
+  "finished": "assets/single-ice-skate-with-laces-finished-v1.jpg",
+  "drawing_mode": "direct",
+  "first_step_test": "The first boot outline fixes the subject position and gives a beginner one useful connected contour.",
+  "source": {
+    "type": "generated-raster-master",
+    "notes": "Second generated six-panel raster sheet after rejection of first eyelet-loss iteration; kept raw sheet privately."
+  },
+  "temporary_guides": [],
+  "final_elements": [
+    {
+      "name": "boot outline",
+      "introduced_by_step": 1,
+      "description": "Trace a sloping boot toe, rising ankle, and open top as one connected silhouette."
+    },
+    {
+      "name": "heel and sole",
+      "introduced_by_step": 2,
+      "description": "Add a short heel and thin sole directly beneath the boot."
+    },
+    {
+      "name": "blade and supports",
+      "introduced_by_step": 3,
+      "description": "Place two short supports under the sole and join them with one long, slightly curved blade."
+    },
+    {
+      "name": "lace rows and tongue",
+      "introduced_by_step": 4,
+      "description": "Draw the tongue inside the opening and two aligned lace rows down the front."
+    },
+    {
+      "name": "lace bow and seam",
+      "introduced_by_step": 5,
+      "description": "Tie a small bow at the top and add one curved side seam on the boot."
+    }
+  ],
+  "frames": [
+    {
+      "step": 1,
+      "asset": "assets/single-ice-skate-with-laces-step-1.jpg",
+      "step_name": "Boot Outline",
+      "visible_job": "Trace a sloping boot toe, rising ankle, and open top as one connected silhouette.",
+      "instruction": "Trace a sloping boot toe, rising ankle, and open top as one connected silhouette.",
+      "adds": [
+        "boot outline"
+      ],
+      "introduces": [
+        "boot outline"
+      ]
+    },
+    {
+      "step": 2,
+      "asset": "assets/single-ice-skate-with-laces-step-2.jpg",
+      "step_name": "Heel And Sole",
+      "visible_job": "Add a short heel and thin sole directly beneath the boot.",
+      "instruction": "Add a short heel and thin sole directly beneath the boot.",
+      "adds": [
+        "heel and sole"
+      ],
+      "introduces": [
+        "heel and sole"
+      ]
+    },
+    {
+      "step": 3,
+      "asset": "assets/single-ice-skate-with-laces-step-3.jpg",
+      "step_name": "Blade And Supports",
+      "visible_job": "Place two short supports under the sole and join them with one long, slightly curved blade.",
+      "instruction": "Place two short supports under the sole and join them with one long, slightly curved blade.",
+      "adds": [
+        "blade and supports"
+      ],
+      "introduces": [
+        "blade and supports"
+      ]
+    },
+    {
+      "step": 4,
+      "asset": "assets/single-ice-skate-with-laces-step-4.jpg",
+      "step_name": "Lace Rows And Tongue",
+      "visible_job": "Draw the tongue inside the opening and two aligned lace rows down the front.",
+      "instruction": "Draw the tongue inside the opening and two aligned lace rows down the front.",
+      "adds": [
+        "lace rows and tongue"
+      ],
+      "introduces": [
+        "lace rows and tongue"
+      ]
+    },
+    {
+      "step": 5,
+      "asset": "assets/single-ice-skate-with-laces-step-5.jpg",
+      "step_name": "Lace Bow And Seam",
+      "visible_job": "Thread crisscross laces through the existing eyelets, tie a small bow at the top, and add one curved side seam.",
+      "instruction": "Thread crisscross laces through the existing eyelets, tie a small bow at the top, and add one curved side seam.",
+      "adds": [
+        "lace bow and seam",
+        "crisscross laces"
+      ],
+      "introduces": [
+        "lace bow and seam"
+      ]
+    }
+  ],
+  "final_step": {
+    "asset": "assets/single-ice-skate-with-laces-finished-v1.jpg",
+    "step_name": "Color and shade the established drawing",
+    "visible_job": "Apply restrained color and texture to established contours only.",
+    "instruction": "Use graphite and pale blue colored pencil on the existing shapes; leave all contours and details in place.",
+    "adds": [
+      "color and texture in established regions"
+    ],
+    "introduces": []
+  },
+  "visual_review": {
+    "status": "approved",
+    "teaching_score": 8.0,
+    "finished_art_score": 8.0,
+    "first_step_observation": "A single centered connected silhouette fixes the scale and gives a useful copyable starting contour.",
+    "draw_through_observation": "Each saved adjacent pair adds the named feature; established main contours remain at fixed anchors.",
+    "contract_sha256": "7d953e13b561a181053fc9159201578cab953fefaef60b737651f7cf564b152e",
+    "asset_sha256": {
+      "assets/single-ice-skate-with-laces-step-1.jpg": "c41e77bdbaac16b3977d436c8fb220c585b5ba425e71ec71ccc073075fc1bfde",
+      "assets/single-ice-skate-with-laces-step-2.jpg": "76fce393536226e2ec2581755d7115fa7cda55b04e3a936d6eecf8d877d53907",
+      "assets/single-ice-skate-with-laces-step-3.jpg": "ef2085aa9287c27c2be23d58f7f3c8f9663813aab4d6534bd53b2eb39b88295d",
+      "assets/single-ice-skate-with-laces-step-4.jpg": "1bafe25079bf03245bb276a88d016040efa4bd15e821d4c0ad75d3aa905f25b8",
+      "assets/single-ice-skate-with-laces-step-5.jpg": "df0be76bcba2c707899f73d4a782ebe2d9bad923757bebedadf7a2bdef30580e",
+      "assets/single-ice-skate-with-laces-finished-v1.jpg": "9ba77a331d77bb98f8951c82187eba7755d17588b22d750ac2996c7d39250705"
+    },
+    "transitions": [
+      {
+        "from_step": 1,
+        "to_step": 2,
+        "observed_present": [
+          "boot outline",
+          "heel and sole"
+        ],
+        "observed_addition": "Add a short heel and thin sole directly beneath the boot.",
+        "instruction_match": "The saved frame shows the added add a short heel and thin sole directly beneath the boot. and the instruction names its placement.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "removed_guides": [],
+        "observed_guides": []
+      },
+      {
+        "from_step": 2,
+        "to_step": 3,
+        "observed_present": [
+          "boot outline",
+          "heel and sole",
+          "blade and supports"
+        ],
+        "observed_addition": "Place two short supports under the sole and join them with one long, slightly curved blade.",
+        "instruction_match": "The saved frame shows the added place two short supports under the sole and join them with one long, slightly curved blade. and the instruction names its placement.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "removed_guides": [],
+        "observed_guides": []
+      },
+      {
+        "from_step": 3,
+        "to_step": 4,
+        "observed_present": [
+          "boot outline",
+          "heel and sole",
+          "blade and supports",
+          "lace rows and tongue"
+        ],
+        "observed_addition": "Draw the tongue inside the opening and two aligned lace rows down the front.",
+        "instruction_match": "The saved frame shows the added draw the tongue inside the opening and two aligned lace rows down the front. and the instruction names its placement.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "removed_guides": [],
+        "observed_guides": []
+      },
+      {
+        "from_step": 4,
+        "to_step": 5,
+        "observed_present": [
+          "boot outline",
+          "heel and sole",
+          "blade and supports",
+          "lace rows and tongue",
+          "lace bow and seam"
+        ],
+        "observed_addition": "Thread crisscross laces through the existing eyelets, tie a small bow at the top, and add one curved side seam.",
+        "instruction_match": "The saved frame shows the added thread crisscross laces through the existing eyelets, tie a small bow at the top, and add one curved side seam. and the instruction names its placement.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "removed_guides": [],
+        "observed_guides": []
+      },
+      {
+        "from_step": 5,
+        "to_step": 6,
+        "observed_present": [
+          "boot outline",
+          "heel and sole",
+          "blade and supports",
+          "lace rows and tongue",
+          "lace bow and seam"
+        ],
+        "observed_addition": "Apply restrained color and texture to established contours only.",
+        "instruction_match": "The saved frame shows the added apply restrained color and texture to established contours only. and the instruction names its placement.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "removed_guides": [],
+        "observed_guides": []
+      }
+    ]
+  }
+}
