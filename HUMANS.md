@@ -1971,3 +1971,8 @@
 ## 2026-12-10 — Ice skate lesson (Codex)
 
 - Isolated worktree `.sketcha-day-2026-12-10` from origin/main. Added current Day 208 `single-ice-skate-with-laces`; first raster sheet rejected for lost eyelets, second sheet cropped as square padded JPGs. Schema-v5 teaching 8.0/10 and saved finish 8.0/10; localhost readiness and rendered desktop/mobile tutorial, homepage, library QA passed. Original main checkout and its pending brass door-knocker draft were preserved. Harness: Codex; task: 2026-12-10 — Daily sketch and doodle lessons.
+
+## 2026-12-11 — Current mountain trail lesson (Codex)
+
+- Added Day 209, `mountain-peak-with-trail`. Six saved graphite crops retain the same summit and left ridge as the trail, snow boundaries, two pines and restrained shading arrive. Teaching and finish: 8.1/10 each.
+- Schema-v5 review hashes, image derivatives, readiness, links, JSON-LD and desktop/mobile rendered QA passed from the isolated December 11 worktree. Original pending brass door knocker draft remains untouched. Harness: Codex; task: 2026-12-11 — Daily sketch and doodle lessons; local path: /Users/mybbor/Library/CloudStorage/Dropbox/websites/.sketcha-day-2026-12-11.

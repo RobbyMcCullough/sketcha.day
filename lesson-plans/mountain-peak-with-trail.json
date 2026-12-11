@@ -1,0 +1,213 @@
+{
+  "schema_version": 5,
+  "slug": "mountain-peak-with-trail",
+  "finished": "assets/mountain-peak-with-trail-finished-v1.jpg",
+  "drawing_mode": "direct",
+  "first_step_test": "The first connected silhouette fixes the drawing position and scale and can be copied without knowing later details.",
+  "source": {
+    "type": "generated-raster-master",
+    "notes": "Generated six-panel contact sheet; reviewed saved crops."
+  },
+  "temporary_guides": [],
+  "final_elements": [
+    {
+      "name": "main summit",
+      "introduced_by_step": 1,
+      "description": "Draw one tall triangular peak with a broken, natural ridge line."
+    },
+    {
+      "name": "left ridge",
+      "introduced_by_step": 2,
+      "description": "From the left foot, draw a smaller overlapping ridge that meets the main slope."
+    },
+    {
+      "name": "winding trail",
+      "introduced_by_step": 3,
+      "description": "From the lower edge, wind one S-shaped trail toward the pass between the two ridges."
+    },
+    {
+      "name": "snow caps",
+      "introduced_by_step": 4,
+      "description": "Draw short jagged snow boundaries below both summits, keeping the ridge lines visible."
+    },
+    {
+      "name": "pines and ground",
+      "introduced_by_step": 5,
+      "description": "Add two small pine silhouettes beside the trail and a short foreground ground line."
+    }
+  ],
+  "frames": [
+    {
+      "step": 1,
+      "asset": "assets/mountain-peak-with-trail-step-1.jpg",
+      "step_name": "Main summit",
+      "visible_job": "Draw one tall triangular peak with a broken, natural ridge line.",
+      "instruction": "Draw one tall triangular peak with a broken, natural ridge line.",
+      "adds": [
+        "main summit"
+      ],
+      "introduces": [
+        "main summit"
+      ]
+    },
+    {
+      "step": 2,
+      "asset": "assets/mountain-peak-with-trail-step-2.jpg",
+      "step_name": "Second ridge",
+      "visible_job": "From the left foot, draw a smaller overlapping ridge that meets the main slope.",
+      "instruction": "From the left foot, draw a smaller overlapping ridge that meets the main slope.",
+      "adds": [
+        "left ridge"
+      ],
+      "introduces": [
+        "left ridge"
+      ]
+    },
+    {
+      "step": 3,
+      "asset": "assets/mountain-peak-with-trail-step-3.jpg",
+      "step_name": "Trail",
+      "visible_job": "From the lower edge, wind one S-shaped trail toward the pass between the two ridges.",
+      "instruction": "From the lower edge, wind one S-shaped trail toward the pass between the two ridges.",
+      "adds": [
+        "winding trail"
+      ],
+      "introduces": [
+        "winding trail"
+      ]
+    },
+    {
+      "step": 4,
+      "asset": "assets/mountain-peak-with-trail-step-4.jpg",
+      "step_name": "Snow caps",
+      "visible_job": "Draw short jagged snow boundaries below both summits, keeping the ridge lines visible.",
+      "instruction": "Draw short jagged snow boundaries below both summits, keeping the ridge lines visible.",
+      "adds": [
+        "snow caps"
+      ],
+      "introduces": [
+        "snow caps"
+      ]
+    },
+    {
+      "step": 5,
+      "asset": "assets/mountain-peak-with-trail-step-5.jpg",
+      "step_name": "Ground and pines",
+      "visible_job": "Add two small pine silhouettes beside the trail and a short foreground ground line.",
+      "instruction": "Add two small pine silhouettes beside the trail and a short foreground ground line.",
+      "adds": [
+        "pines and ground"
+      ],
+      "introduces": [
+        "pines and ground"
+      ]
+    }
+  ],
+  "final_step": {
+    "asset": "assets/mountain-peak-with-trail-finished-v1.jpg",
+    "step_name": "Finish the established drawing",
+    "visible_job": "Shade and color only the established contours.",
+    "instruction": "Shade and color the existing forms without moving or adding structural lines.",
+    "adds": [
+      "color and texture in established regions"
+    ],
+    "introduces": []
+  },
+  "visual_review": {
+    "status": "approved",
+    "teaching_score": 8.1,
+    "finished_art_score": 8.1,
+    "first_step_observation": "The tall broken summit ridge gives a copyable starting contour at its final size.",
+    "draw_through_observation": "Each saved pair retains the prior silhouette and adds the named feature at stable anchors; the finish adds color and shading only.",
+    "contract_sha256": "deb9935ba59e60b93924948ffd731340e0c22cd2a262afaa961fd096ce9dc7d9",
+    "asset_sha256": {
+      "assets/mountain-peak-with-trail-step-1.jpg": "4a7c7d7343e9237133b65b02c46742f960c417b3301da3ffeb28ddd0985c6e11",
+      "assets/mountain-peak-with-trail-step-2.jpg": "38247084649ca2d8f5246723330733fe1178478f3bdddd6c14c2947381804f17",
+      "assets/mountain-peak-with-trail-step-3.jpg": "3bcf494aaaebe3a7a8c153d7a1486845084050db824601fb5035826d5781dd44",
+      "assets/mountain-peak-with-trail-step-4.jpg": "39466c59159c2df6a57653708f6814fc0007a638714dec6b8fc983e276d2f739",
+      "assets/mountain-peak-with-trail-step-5.jpg": "83b6946cb67831a1610d0acfefbc77eaa1b43cd13d29683e0e29f6d1bae518b6",
+      "assets/mountain-peak-with-trail-finished-v1.jpg": "f1f2b1dfbde92a98061e76e95a1d57e50762aa4cc826bfbcd55a3cd1efae4012"
+    },
+    "transitions": [
+      {
+        "from_step": 1,
+        "to_step": 2,
+        "observed_present": [
+          "main summit",
+          "left ridge"
+        ],
+        "observed_addition": "From the left foot, draw a smaller overlapping ridge that meets the main slope.",
+        "instruction_match": "The saved next frame shows from the left foot, draw a smaller overlapping ridge that meets the main slope. in the location named by the instruction.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "removed_guides": [],
+        "observed_guides": []
+      },
+      {
+        "from_step": 2,
+        "to_step": 3,
+        "observed_present": [
+          "main summit",
+          "left ridge",
+          "winding trail"
+        ],
+        "observed_addition": "From the lower edge, wind one S-shaped trail toward the pass between the two ridges.",
+        "instruction_match": "The saved next frame shows from the lower edge, wind one S-shaped trail toward the pass between the two ridges. in the location named by the instruction.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "removed_guides": [],
+        "observed_guides": []
+      },
+      {
+        "from_step": 3,
+        "to_step": 4,
+        "observed_present": [
+          "main summit",
+          "left ridge",
+          "winding trail",
+          "snow caps"
+        ],
+        "observed_addition": "Draw short jagged snow boundaries below both summits, keeping the ridge lines visible.",
+        "instruction_match": "The saved next frame shows draw short jagged snow boundaries below both summits, keeping the ridge lines visible. in the location named by the instruction.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "removed_guides": [],
+        "observed_guides": []
+      },
+      {
+        "from_step": 4,
+        "to_step": 5,
+        "observed_present": [
+          "main summit",
+          "left ridge",
+          "winding trail",
+          "snow caps",
+          "pines and ground"
+        ],
+        "observed_addition": "Add two small pine silhouettes beside the trail and a short foreground ground line.",
+        "instruction_match": "The saved next frame shows add two small pine silhouettes beside the trail and a short foreground ground line. in the location named by the instruction.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "removed_guides": [],
+        "observed_guides": []
+      },
+      {
+        "from_step": 5,
+        "to_step": 6,
+        "observed_present": [
+          "main summit",
+          "left ridge",
+          "winding trail",
+          "snow caps",
+          "pines and ground"
+        ],
+        "observed_addition": "Shade and color the existing forms without moving or adding structural lines.",
+        "instruction_match": "The saved next frame shows shade and color the existing forms without moving or adding structural lines. in the location named by the instruction.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "removed_guides": [],
+        "observed_guides": []
+      }
+    ]
+  }
+}

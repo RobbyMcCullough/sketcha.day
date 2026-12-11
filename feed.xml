@@ -6,7 +6,15 @@
     <atom:link href="https://sketcha.day/feed.xml" rel="self" type="application/rss+xml" />
     <description>Daily sketch lessons that build drawing confidence through small, repeatable pencil practice.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 10 Dec 2026 19:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 19:00:00 GMT</lastBuildDate>
+    <item>
+      <title>How to draw a mountain peak with a trail</title>
+      <link>https://sketcha.day/tutorials/mountain-peak-with-trail.html</link>
+      <guid isPermaLink="true">https://sketcha.day/tutorials/mountain-peak-with-trail.html</guid>
+      <pubDate>Fri, 11 Dec 2026 19:00:00 GMT</pubDate>
+      <description>Learn how to draw a mountain peak with a winding path, snow caps and two pines in graphite pencil.</description>
+      <media:content url="https://sketcha.day/assets/mountain-peak-with-trail-finished-v1.jpg" medium="image" />
+    </item>
     <item>
       <title>How to draw a single ice skate with laces</title>
       <link>https://sketcha.day/tutorials/single-ice-skate-with-laces.html</link>
