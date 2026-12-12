@@ -1,3 +1,7 @@
+## 2026-12-12 — Current daily lesson (Codex)
+
+- Added Sketcha Day 210, `wool-sock-with-striped-cuff` from a six-panel cumulative raster sheet in soft graphite and muted-blue pencil. Saved crops and each adjacent transition were reviewed; teaching/finish 8.0/8.0. Schema-v5 plan, step-delta, full readiness, and desktop/mobile home, library and tutorial QA passed with no broken images or overflow. Work was done in a clean isolated worktree, preserving older pending drafts in the main checkout. Harness: Codex; task: 2026-12-12 — Daily sketch and doodle lessons; local path: /Users/mybbor/Library/CloudStorage/Dropbox/websites/.sketcha-day-2026-12-12.
+
 ## 2026-11-12 — Current thread spool lesson (Codex)
 
 - Added Sketcha Day 183, `spool-of-thread-with-loose-needle`, for November 12. Six saved pencil crops retain the top ellipse, sides, lower flange, three wraps, loose thread, and separate needle. First finish was rejected for an unplanned top hole; edited finish removed it and the sequence was re-reviewed. Teaching 8.1/10; saved finish 8.0/10 for clear graphite grain and attainable sewing-tool forms. Schema-v5 review hashes, readiness, diff check, and local desktop/mobile tutorial, home, and library QA passed. One-current-lesson-per-site cadence remains active; no backfill. Harness: Codex; task: 2026-11-12 — Daily sketch and doodle lessons; local path: /Users/mybbor/Library/CloudStorage/Dropbox/websites/.sketcha-day-2026-11-10.

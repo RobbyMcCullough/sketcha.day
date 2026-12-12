@@ -1,0 +1,213 @@
+{
+  "schema_version": 5,
+  "slug": "wool-sock-with-striped-cuff",
+  "finished": "assets/wool-sock-with-striped-cuff-finished-v1.jpg",
+  "drawing_mode": "direct",
+  "first_step_test": "The first connected sock silhouette establishes the final scale and direction in one copyable shape.",
+  "source": {
+    "type": "generated-raster-master",
+    "notes": "First wide six-panel raster sheet approved."
+  },
+  "temporary_guides": [],
+  "final_elements": [
+    {
+      "name": "sock silhouette",
+      "introduced_by_step": 1,
+      "description": "Draw a simple upright ankle and rounded foot as one connected outline."
+    },
+    {
+      "name": "cuff band",
+      "introduced_by_step": 2,
+      "description": "Wrap one band across the open top of the ankle."
+    },
+    {
+      "name": "heel patch",
+      "introduced_by_step": 3,
+      "description": "Draw a curved heel patch inside the back corner."
+    },
+    {
+      "name": "toe cap",
+      "introduced_by_step": 4,
+      "description": "Mark a rounded toe cap at the front of the foot."
+    },
+    {
+      "name": "two cuff stripes",
+      "introduced_by_step": 5,
+      "description": "Add exactly two narrow stripes inside the cuff."
+    }
+  ],
+  "frames": [
+    {
+      "step": 1,
+      "asset": "assets/wool-sock-with-striped-cuff-step-1.jpg",
+      "step_name": "Sock Silhouette",
+      "visible_job": "Draw a simple upright ankle and rounded foot as one connected outline.",
+      "instruction": "Draw a simple upright ankle and rounded foot as one connected outline.",
+      "adds": [
+        "sock silhouette"
+      ],
+      "introduces": [
+        "sock silhouette"
+      ]
+    },
+    {
+      "step": 2,
+      "asset": "assets/wool-sock-with-striped-cuff-step-2.jpg",
+      "step_name": "Cuff Band",
+      "visible_job": "Wrap one band across the open top of the ankle.",
+      "instruction": "Wrap one band across the open top of the ankle.",
+      "adds": [
+        "cuff band"
+      ],
+      "introduces": [
+        "cuff band"
+      ]
+    },
+    {
+      "step": 3,
+      "asset": "assets/wool-sock-with-striped-cuff-step-3.jpg",
+      "step_name": "Heel Patch",
+      "visible_job": "Draw a curved heel patch inside the back corner.",
+      "instruction": "Draw a curved heel patch inside the back corner.",
+      "adds": [
+        "heel patch"
+      ],
+      "introduces": [
+        "heel patch"
+      ]
+    },
+    {
+      "step": 4,
+      "asset": "assets/wool-sock-with-striped-cuff-step-4.jpg",
+      "step_name": "Toe Cap",
+      "visible_job": "Mark a rounded toe cap at the front of the foot.",
+      "instruction": "Mark a rounded toe cap at the front of the foot.",
+      "adds": [
+        "toe cap"
+      ],
+      "introduces": [
+        "toe cap"
+      ]
+    },
+    {
+      "step": 5,
+      "asset": "assets/wool-sock-with-striped-cuff-step-5.jpg",
+      "step_name": "Two Cuff Stripes",
+      "visible_job": "Add exactly two narrow stripes inside the cuff.",
+      "instruction": "Add exactly two narrow stripes inside the cuff.",
+      "adds": [
+        "two cuff stripes"
+      ],
+      "introduces": [
+        "two cuff stripes"
+      ]
+    }
+  ],
+  "final_step": {
+    "asset": "assets/wool-sock-with-striped-cuff-finished-v1.jpg",
+    "step_name": "Color the established drawing",
+    "visible_job": "Shade the existing sock lightly with graphite and muted blue pencil; keep the wool texture soft.",
+    "instruction": "Shade the existing sock lightly with graphite and muted blue pencil; keep the wool texture soft.",
+    "adds": [
+      "shading and color on established contours"
+    ],
+    "introduces": []
+  },
+  "visual_review": {
+    "status": "approved",
+    "teaching_score": 8.0,
+    "finished_art_score": 8.0,
+    "first_step_observation": "The first saved crop shows one connected silhouette at its final position and a clear shape a beginner can copy.",
+    "draw_through_observation": "All six saved crops were compared in order; each later image retains its earlier structural landmarks and the final adds only color or shading.",
+    "contract_sha256": "1b9113d2e1999d6c40796983fd19ee69baa08028c0f201fd5ad223f3524be383",
+    "asset_sha256": {
+      "assets/wool-sock-with-striped-cuff-step-1.jpg": "7fa51389d79f4234615c40d1ac73a000f3848509ff024a92e3e06a24912d1594",
+      "assets/wool-sock-with-striped-cuff-step-2.jpg": "12a8fd34bbe7e46d5123e10788408f4792087c2c91259df48e0cebd9f31f4cac",
+      "assets/wool-sock-with-striped-cuff-step-3.jpg": "a01b031b26b6d37f7e44fffe49819966281722189f93b44213e345f46bb99feb",
+      "assets/wool-sock-with-striped-cuff-step-4.jpg": "7b1551c475e95fbb091f3e4be10fc799ca7e29a491cd40a0a20353dad85cfcf5",
+      "assets/wool-sock-with-striped-cuff-step-5.jpg": "0a6a1772f68b44bc8149f5ddc58e8b784f8a7e3b5980f1d2757d7090cd10fc71",
+      "assets/wool-sock-with-striped-cuff-finished-v1.jpg": "1b5d9a259a61b81086f6cf97dc5b17d1255c4ef9020da937af302c38101920ab"
+    },
+    "transitions": [
+      {
+        "from_step": 1,
+        "to_step": 2,
+        "observed_present": [
+          "sock silhouette",
+          "cuff band"
+        ],
+        "observed_addition": "The connected sock outline stays in place while the upper cuff band is added.",
+        "instruction_match": "The saved next crop adds the marks described in the reader instruction at the stated location.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "removed_guides": [],
+        "observed_guides": []
+      },
+      {
+        "from_step": 2,
+        "to_step": 3,
+        "observed_present": [
+          "sock silhouette",
+          "cuff band",
+          "heel patch"
+        ],
+        "observed_addition": "The heel patch is placed inside the rear lower corner without changing the cuff or outer sock.",
+        "instruction_match": "The saved next crop adds the marks described in the reader instruction at the stated location.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "removed_guides": [],
+        "observed_guides": []
+      },
+      {
+        "from_step": 3,
+        "to_step": 4,
+        "observed_present": [
+          "sock silhouette",
+          "cuff band",
+          "heel patch",
+          "toe cap"
+        ],
+        "observed_addition": "The rounded toe cap appears at the front and leaves the heel patch intact.",
+        "instruction_match": "The saved next crop adds the marks described in the reader instruction at the stated location.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "removed_guides": [],
+        "observed_guides": []
+      },
+      {
+        "from_step": 4,
+        "to_step": 5,
+        "observed_present": [
+          "sock silhouette",
+          "cuff band",
+          "heel patch",
+          "toe cap",
+          "two cuff stripes"
+        ],
+        "observed_addition": "Two narrow cuff stripes appear inside the existing band while the sock silhouette persists.",
+        "instruction_match": "The saved next crop adds the marks described in the reader instruction at the stated location.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "removed_guides": [],
+        "observed_guides": []
+      },
+      {
+        "from_step": 5,
+        "to_step": 6,
+        "observed_present": [
+          "sock silhouette",
+          "cuff band",
+          "heel patch",
+          "toe cap",
+          "two cuff stripes"
+        ],
+        "observed_addition": "Blue graphite shading fills the established sock, leaving heel and toe lighter and every contour visible.",
+        "instruction_match": "The saved next crop adds the marks described in the reader instruction at the stated location.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "removed_guides": [],
+        "observed_guides": []
+      }
+    ]
+  }
+}
