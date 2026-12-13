@@ -1,3 +1,7 @@
+## 2026-12-13 — Current knitted winter cap with pom lesson (Codex)
+
+- Added the December 13 current lesson from six saved raster crops. Adjacent panels and finished art reviewed; teaching 8.0/10, finish 8.1/10. Schema-v5 plan, readiness, localhost desktop/mobile homepage, library and tutorial QA passed. Original checkout drafts preserved in isolated worktrees. Harness: Codex; task: 2026-12-13 — Daily sketch and doodle lessons.
+
 ## 2026-12-12 — Current daily lesson (Codex)
 
 - Added Sketcha Day 210, `wool-sock-with-striped-cuff` from a six-panel cumulative raster sheet in soft graphite and muted-blue pencil. Saved crops and each adjacent transition were reviewed; teaching/finish 8.0/8.0. Schema-v5 plan, step-delta, full readiness, and desktop/mobile home, library and tutorial QA passed with no broken images or overflow. Work was done in a clean isolated worktree, preserving older pending drafts in the main checkout. Harness: Codex; task: 2026-12-12 — Daily sketch and doodle lessons; local path: /Users/mybbor/Library/CloudStorage/Dropbox/websites/.sketcha-day-2026-12-12.

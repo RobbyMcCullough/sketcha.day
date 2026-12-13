@@ -1,0 +1,213 @@
+{
+  "schema_version": 5,
+  "slug": "knitted-winter-cap-with-pom",
+  "finished": "assets/knitted-winter-cap-with-pom-finished-v1.jpg",
+  "drawing_mode": "direct",
+  "first_step_test": "The first saved outline is a large simple shape in its final position that a beginner can copy.",
+  "source": {
+    "type": "generated-raster-master",
+    "notes": "Six-panel raster sheet reviewed and cropped to square saved JPG masters."
+  },
+  "temporary_guides": [],
+  "final_elements": [
+    {
+      "name": "cap dome",
+      "introduced_by_step": 1,
+      "description": "One broad open-bottom cap dome in its final position."
+    },
+    {
+      "name": "folded brim",
+      "introduced_by_step": 2,
+      "description": "One wide curved brim band joining both dome ends."
+    },
+    {
+      "name": "pom and connector",
+      "introduced_by_step": 3,
+      "description": "One round pom attached at the dome peak by a short connector."
+    },
+    {
+      "name": "three knit seams",
+      "introduced_by_step": 4,
+      "description": "Three curved interior seams running from the pom toward the brim."
+    },
+    {
+      "name": "five brim ribs and shadow",
+      "introduced_by_step": 5,
+      "description": "Exactly five short upright brim ribs and one broken ground shadow."
+    }
+  ],
+  "frames": [
+    {
+      "step": 1,
+      "asset": "assets/knitted-winter-cap-with-pom-step-1.jpg",
+      "step_name": "Cap dome",
+      "visible_job": "Draw one broad dome from left to right, leaving its lower edge open for a folded brim.",
+      "instruction": "Draw one broad dome from left to right, leaving its lower edge open for a folded brim.",
+      "adds": [
+        "cap dome"
+      ],
+      "introduces": [
+        "cap dome"
+      ]
+    },
+    {
+      "step": 2,
+      "asset": "assets/knitted-winter-cap-with-pom-step-2.jpg",
+      "step_name": "Folded brim",
+      "visible_job": "Join the two lower dome ends with a wide curved brim band; keep the dome visible above it.",
+      "instruction": "Join the two lower dome ends with a wide curved brim band; keep the dome visible above it.",
+      "adds": [
+        "folded brim"
+      ],
+      "introduces": [
+        "folded brim"
+      ]
+    },
+    {
+      "step": 3,
+      "asset": "assets/knitted-winter-cap-with-pom-step-3.jpg",
+      "step_name": "Pom and connector",
+      "visible_job": "Place one round pom above the dome peak and attach it with a short central connector.",
+      "instruction": "Place one round pom above the dome peak and attach it with a short central connector.",
+      "adds": [
+        "pom and connector"
+      ],
+      "introduces": [
+        "pom and connector"
+      ]
+    },
+    {
+      "step": 4,
+      "asset": "assets/knitted-winter-cap-with-pom-step-4.jpg",
+      "step_name": "Three knit seams",
+      "visible_job": "From the pom attachment, draw three gently curved seams down the dome to the upper brim edge.",
+      "instruction": "From the pom attachment, draw three gently curved seams down the dome to the upper brim edge.",
+      "adds": [
+        "three knit seams"
+      ],
+      "introduces": [
+        "three knit seams"
+      ]
+    },
+    {
+      "step": 5,
+      "asset": "assets/knitted-winter-cap-with-pom-step-5.jpg",
+      "step_name": "Five brim ribs and ground shadow",
+      "visible_job": "Add exactly five short upright rib strokes inside the brim and a broken shadow under the cap.",
+      "instruction": "Add exactly five short upright rib strokes inside the brim and a broken shadow under the cap.",
+      "adds": [
+        "five brim ribs and shadow"
+      ],
+      "introduces": [
+        "five brim ribs and shadow"
+      ]
+    }
+  ],
+  "final_step": {
+    "asset": "assets/knitted-winter-cap-with-pom-finished-v1.jpg",
+    "step_name": "Shade the winter cap",
+    "visible_job": "Muted blue and graphite shading fills only the established cap, pom, brim and shadow.",
+    "instruction": "Shade the existing dome and brim with muted blue pencil, soften the pom with graphite, and darken the same broken shadow. Leave paper highlights.",
+    "adds": [
+      "color and shading in established regions"
+    ],
+    "introduces": []
+  },
+  "visual_review": {
+    "status": "approved",
+    "teaching_score": 8.0,
+    "finished_art_score": 8.1,
+    "first_step_observation": "The first saved crop shows one large clear shape with space for all later attachments.",
+    "draw_through_observation": "The six saved crops were inspected in sequence; the earlier structural contours persist and the final adds color or shading to established shapes.",
+    "asset_sha256": {
+      "assets/knitted-winter-cap-with-pom-step-1.jpg": "cd3126e596f85defdb1d6a0a6ed13be34b0fd3dfba022b572f1165ae21a20d88",
+      "assets/knitted-winter-cap-with-pom-step-2.jpg": "727cc8f04bbe2d5a197fb36507246953aed08dd1ef7fdaecb6a147e53bf555e1",
+      "assets/knitted-winter-cap-with-pom-step-3.jpg": "3eb9990f36c1819d77f569b5d42671d6f307ffe542934c70e407bb1b8a6090aa",
+      "assets/knitted-winter-cap-with-pom-step-4.jpg": "395a62078128cf5229e9528b65f8c9cacaf23cd43835620ebbd2e8ddd79c660c",
+      "assets/knitted-winter-cap-with-pom-step-5.jpg": "e559ec35e3a83f7fa2a2667b524ea98d52dab380b145009835159c9347e60fde",
+      "assets/knitted-winter-cap-with-pom-finished-v1.jpg": "abff2104d26f030a6b8cb68c3d087b83624a6ce576d16c97616ad6cc0478fbcb"
+    },
+    "transitions": [
+      {
+        "from_step": 1,
+        "to_step": 2,
+        "observed_present": [
+          "cap dome",
+          "folded brim"
+        ],
+        "observed_addition": "Join the two lower dome ends with a wide curved brim band; keep the dome visible above it.",
+        "instruction_match": "The saved crop adds these same marks at the location specified in the reader instruction.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "removed_guides": [],
+        "observed_guides": []
+      },
+      {
+        "from_step": 2,
+        "to_step": 3,
+        "observed_present": [
+          "cap dome",
+          "folded brim",
+          "pom and connector"
+        ],
+        "observed_addition": "Place one round pom above the dome peak and attach it with a short central connector.",
+        "instruction_match": "The saved crop adds these same marks at the location specified in the reader instruction.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "removed_guides": [],
+        "observed_guides": []
+      },
+      {
+        "from_step": 3,
+        "to_step": 4,
+        "observed_present": [
+          "cap dome",
+          "folded brim",
+          "pom and connector",
+          "three knit seams"
+        ],
+        "observed_addition": "From the pom attachment, draw three gently curved seams down the dome to the upper brim edge.",
+        "instruction_match": "The saved crop adds these same marks at the location specified in the reader instruction.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "removed_guides": [],
+        "observed_guides": []
+      },
+      {
+        "from_step": 4,
+        "to_step": 5,
+        "observed_present": [
+          "cap dome",
+          "folded brim",
+          "pom and connector",
+          "three knit seams",
+          "five brim ribs and shadow"
+        ],
+        "observed_addition": "Add exactly five short upright rib strokes inside the brim and a broken shadow under the cap.",
+        "instruction_match": "The saved crop adds these same marks at the location specified in the reader instruction.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "removed_guides": [],
+        "observed_guides": []
+      },
+      {
+        "from_step": 5,
+        "to_step": 6,
+        "observed_present": [
+          "cap dome",
+          "folded brim",
+          "pom and connector",
+          "three knit seams",
+          "five brim ribs and shadow"
+        ],
+        "observed_addition": "Muted blue and graphite shading fills only the established cap, pom, brim and shadow.",
+        "instruction_match": "The saved crop adds these same marks at the location specified in the reader instruction.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "removed_guides": [],
+        "observed_guides": []
+      }
+    ],
+    "contract_sha256": "254587c037e306e511da196e4cd1030a91cfed235c07b907117c8bc5779b3aca"
+  }
+}
