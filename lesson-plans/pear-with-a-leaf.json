@@ -1,0 +1,166 @@
+{
+  "schema_version": 5,
+  "slug": "pear-with-a-leaf",
+  "finished": "assets/pear-with-a-leaf-finished-v1.jpg",
+  "drawing_mode": "direct",
+  "first_step_test": "Two outward curves meet at the base. A narrow top and broad lower half give proportion without a grid.",
+  "source": {
+    "type": "generated-raster-master",
+    "notes": "Four cumulative panels on one square raster sheet."
+  },
+  "temporary_guides": [],
+  "final_elements": [
+    {
+      "name": "pear outline",
+      "description": "Closed pear silhouette with broad lower half and small dip at the crown.",
+      "introduced_by_step": 1
+    },
+    {
+      "name": "curved stem",
+      "description": "Short stem leaning right from the top dip.",
+      "introduced_by_step": 2
+    },
+    {
+      "name": "left leaf",
+      "description": "Pointed leaf extending left from the stem.",
+      "introduced_by_step": 3
+    },
+    {
+      "name": "leaf veins",
+      "description": "Midrib and short veins within the leaf.",
+      "introduced_by_step": 3
+    }
+  ],
+  "frames": [
+    {
+      "step_name": "Shape the pear",
+      "instruction": "Start at a small dip above center. Round each shoulder, narrow the neck slightly, then swing out into a wide belly. Join the curves along a softly flattened base.",
+      "visible_job": "Start at a small dip above center. Round each shoulder, narrow the neck slightly, then swing out into a wide belly. Join the curves along a softly flattened base.",
+      "adds": [
+        "pear outline"
+      ],
+      "introduces": [
+        "pear outline"
+      ],
+      "requires_prior_elements": [],
+      "step": 1,
+      "asset": "assets/pear-with-a-leaf-step-1.jpg"
+    },
+    {
+      "step_name": "Bend the stem",
+      "instruction": "From the dip, curl a short stroke up to the right. Trace back beside it and close the tip to give the stem thickness.",
+      "visible_job": "From the dip, curl a short stroke up to the right. Trace back beside it and close the tip to give the stem thickness.",
+      "adds": [
+        "curved stem"
+      ],
+      "introduces": [
+        "curved stem"
+      ],
+      "requires_prior_elements": [
+        "pear outline"
+      ],
+      "step": 2,
+      "asset": "assets/pear-with-a-leaf-step-2.jpg"
+    },
+    {
+      "step_name": "Balance the stem with a leaf",
+      "instruction": "Branch left from the stem with two arcs that meet in a point. Sweep a vein from the joint to the tip and flick smaller veins toward the edges.",
+      "visible_job": "Branch left from the stem with two arcs that meet in a point. Sweep a vein from the joint to the tip and flick smaller veins toward the edges.",
+      "adds": [
+        "left leaf",
+        "leaf veins"
+      ],
+      "introduces": [
+        "left leaf",
+        "leaf veins"
+      ],
+      "requires_prior_elements": [
+        "pear outline",
+        "curved stem"
+      ],
+      "step": 3,
+      "asset": "assets/pear-with-a-leaf-step-3.jpg"
+    }
+  ],
+  "final_step": {
+    "step_name": "Turn the belly with shadow",
+    "instruction": "Curve light yellow-green pencil strokes around the belly. Keep a patch of paper bright on the upper left. Layer graphite along the lower right and under the base, then deepen the stem and green leaf.",
+    "visible_job": "Curve light yellow-green pencil strokes around the belly. Keep a patch of paper bright on the upper left. Layer graphite along the lower right and under the base, then deepen the stem and green leaf.",
+    "adds": [
+      "color and tone on established forms"
+    ],
+    "introduces": [],
+    "requires_prior_elements": [
+      "pear outline",
+      "curved stem",
+      "left leaf",
+      "leaf veins"
+    ],
+    "asset": "assets/pear-with-a-leaf-finished-v1.jpg",
+    "allowed_changes": [
+      "color and tone on established forms"
+    ]
+  },
+  "visual_review": {
+    "status": "approved",
+    "teaching_score": 8.6,
+    "finished_art_score": 8.5,
+    "first_step_observation": "The shallow dip sits about a quarter of the way down, with room above. Both sides widen into a nearly level base.",
+    "draw_through_observation": "The dip anchors the bend and the bend anchors the leaf. Following the belly with pencil strokes builds the roundness without changing the silhouette.",
+    "contract_sha256": "0160aa17ddc60c083e979064ef4621ab37623aec8139a16a6b6a2b6ea616356d",
+    "asset_sha256": {
+      "assets/pear-with-a-leaf-step-1.jpg": "9687800e3b2243bb98411181a34536a4ceef752ba05f4a19dfa3ed27c83afb8d",
+      "assets/pear-with-a-leaf-step-2.jpg": "8967adf97681760a0bc56e6c05836d078f4194a8bc67a7f3952adbc2a47c7f9b",
+      "assets/pear-with-a-leaf-step-3.jpg": "0ab97ec26bbf3980edff41811656039341b349774ce77b26a04fa8eeb7284c8a",
+      "assets/pear-with-a-leaf-finished-v1.jpg": "1caa824f5b8bea20708780cdb5d8687d415c0da831edec4cbd12bd37412a9e6c"
+    },
+    "transitions": [
+      {
+        "from_step": 1,
+        "to_step": 2,
+        "observed_present": [
+          "pear outline",
+          "curved stem"
+        ],
+        "observed_addition": "A dark narrow stalk curls right from the dip above the unchanged shoulders.",
+        "instruction_match": "The return stroke gives the visible thickness, and the tip explains the light oval end.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "removed_guides": [],
+        "observed_guides": []
+      },
+      {
+        "from_step": 2,
+        "to_step": 3,
+        "observed_present": [
+          "pear outline",
+          "curved stem",
+          "left leaf",
+          "leaf veins"
+        ],
+        "observed_addition": "A single leaf reaches left from the bend with a curved central vein and diagonal branches.",
+        "instruction_match": "The two arcs stop above the fruit and the smaller strokes spread out from the vein as directed.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "removed_guides": [],
+        "observed_guides": []
+      },
+      {
+        "from_step": 3,
+        "to_step": 4,
+        "observed_present": [
+          "pear outline",
+          "curved stem",
+          "left leaf",
+          "leaf veins"
+        ],
+        "observed_addition": "The upper left stays luminous while green hatching deepens to graphite on the right. The base casts a soft shadow.",
+        "instruction_match": "The layered strokes follow the belly, and the darker leaf still shows the vein pattern.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "removed_guides": [],
+        "observed_guides": []
+      }
+    ]
+  }
+}

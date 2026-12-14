@@ -1,3 +1,9 @@
+## 2026-12-14 — pear-with-a-leaf
+
+- Codex · 2026-12-14 — Daily sketch and doodle lessons · /Users/mybbor/Library/CloudStorage/Dropbox/websites/.sketcha-day-2026-12-14
+- Day 212. Pear shading follows the rounded belly. Teaching 8.6, finish 8.5. Four saved crops, all adjacent pairs, schema v5 and readiness passed. Homepage, library and tutorial passed at 1440 and 390 px (layout 8.5/10). Local HTTP served the isolated checkout because Cove points at the original.
+- Resume in lesson-plans/pear-with-a-leaf.json and scripts/build-tutorials.mjs. Older pending work preserved. No approved unpublished plan found for recovery.
+
 ## 2026-12-13 — Current knitted winter cap with pom lesson (Codex)
 
 - Added the December 13 current lesson from six saved raster crops. Adjacent panels and finished art reviewed; teaching 8.0/10, finish 8.1/10. Schema-v5 plan, readiness, localhost desktop/mobile homepage, library and tutorial QA passed. Original checkout drafts preserved in isolated worktrees. Harness: Codex; task: 2026-12-13 — Daily sketch and doodle lessons.
