@@ -1,0 +1,156 @@
+{
+  "schema_version": 5,
+  "slug": "canvas-a-frame-tent",
+  "finished": "assets/canvas-a-frame-tent-finished-v1.jpg",
+  "drawing_mode": "direct",
+  "first_step_test": "A wide triangle sits left of center with a nearly level base and an open right margin.",
+  "source": {
+    "type": "generated-raster-master",
+    "notes": "Four cumulative panels on one square raster sheet."
+  },
+  "temporary_guides": [],
+  "final_elements": [
+    {
+      "name": "front triangle",
+      "description": "A wide triangle sits left of center with a nearly level base and an open right margin.",
+      "introduced_by_step": 1
+    },
+    {
+      "name": "canvas side",
+      "description": "A short ridge and a receding lower edge share the original right seam.",
+      "introduced_by_step": 2
+    },
+    {
+      "name": "doorway",
+      "description": "A small centered triangle rests on the unchanged front base.",
+      "introduced_by_step": 3
+    }
+  ],
+  "frames": [
+    {
+      "step_name": "Pitch the front",
+      "instruction": "Draw a level base slightly left of center. Place the peak above its midpoint, a little lower than the base is wide. Join it to both ends.",
+      "visible_job": "Draw a level base slightly left of center. Place the peak above its midpoint, a little lower than the base is wide. Join it to both ends.",
+      "adds": [
+        "front triangle"
+      ],
+      "introduces": [
+        "front triangle"
+      ],
+      "requires_prior_elements": [],
+      "asset": "assets/canvas-a-frame-tent-step-1.jpg",
+      "step": 1
+    },
+    {
+      "step_name": "Send the ridge back",
+      "instruction": "From the peak, draw a short line to the right. Drop a slope almost parallel to the front seam. Connect its foot to the lower right corner.",
+      "visible_job": "From the peak, draw a short line to the right. Drop a slope almost parallel to the front seam. Connect its foot to the lower right corner.",
+      "adds": [
+        "canvas side"
+      ],
+      "introduces": [
+        "canvas side"
+      ],
+      "requires_prior_elements": [
+        "front triangle"
+      ],
+      "asset": "assets/canvas-a-frame-tent-step-2.jpg",
+      "step": 2
+    },
+    {
+      "step_name": "Open the flap",
+      "instruction": "Mark a point halfway between the peak and the ground. Draw two lines from it to the base, leaving equal strips of canvas on each side.",
+      "visible_job": "Mark a point halfway between the peak and the ground. Draw two lines from it to the base, leaving equal strips of canvas on each side.",
+      "adds": [
+        "doorway"
+      ],
+      "introduces": [
+        "doorway"
+      ],
+      "requires_prior_elements": [
+        "front triangle",
+        "canvas side"
+      ],
+      "asset": "assets/canvas-a-frame-tent-step-3.jpg",
+      "step": 3
+    }
+  ],
+  "final_step": {
+    "step_name": "Separate light and shade",
+    "instruction": "Hatch the side lightly with diagonal strokes. Press harder inside the doorway. Flick a few blades of grass outward from the ground.",
+    "visible_job": "Hatch the side lightly with diagonal strokes. Press harder inside the doorway. Flick a few blades of grass outward from the ground.",
+    "adds": [
+      "hatching and grass accents"
+    ],
+    "introduces": [],
+    "requires_prior_elements": [
+      "front triangle",
+      "canvas side",
+      "doorway"
+    ],
+    "asset": "assets/canvas-a-frame-tent-finished-v1.jpg",
+    "allowed_changes": [
+      "hatching and grass accents"
+    ]
+  },
+  "visual_review": {
+    "status": "approved",
+    "teaching_score": 8.5,
+    "finished_art_score": 8.2,
+    "first_step_observation": "A wide triangle sits left of center with a nearly level base and an open right margin.",
+    "draw_through_observation": "The ridge starts at the existing peak and the opening shares the original baseline. White canvas separates the two shaded planes.",
+    "contract_sha256": "d86339dab47183ef68b2bac8a87e84af863ded711d0f77015d9b168c9008d5a4",
+    "asset_sha256": {
+      "assets/canvas-a-frame-tent-step-1.jpg": "acf2802f8eaf7de4323750304e1bb37758c713160d6d7b0765114f11e24a9bff",
+      "assets/canvas-a-frame-tent-step-2.jpg": "1a82a2bafe3e3a78cdfcb120b6d67a691bb3b17138d8b0918e43593bc21fd636",
+      "assets/canvas-a-frame-tent-step-3.jpg": "95d57aa58db1ce1ce54241fca8d695779bc054bff7bef0ef8c79b9392d1287f6",
+      "assets/canvas-a-frame-tent-finished-v1.jpg": "eb7612bb09483f4baac3cd3e4b5b400f83d864be1695621ac64a2fa589a7e599"
+    },
+    "transitions": [
+      {
+        "from_step": 1,
+        "to_step": 2,
+        "observed_present": [
+          "front triangle",
+          "canvas side"
+        ],
+        "observed_addition": "A short ridge and a receding lower edge share the original right seam.",
+        "instruction_match": "The rear slope repeats the angle of the front seam.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "removed_guides": [],
+        "observed_guides": []
+      },
+      {
+        "from_step": 2,
+        "to_step": 3,
+        "observed_present": [
+          "front triangle",
+          "canvas side",
+          "doorway"
+        ],
+        "observed_addition": "A small centered triangle rests on the unchanged front base.",
+        "instruction_match": "The new apex sits directly under the ridge.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "removed_guides": [],
+        "observed_guides": []
+      },
+      {
+        "from_step": 3,
+        "to_step": 4,
+        "observed_present": [
+          "front triangle",
+          "canvas side",
+          "doorway"
+        ],
+        "observed_addition": "Dense graphite fills the opening, pale strokes cover the side and small grass tufts touch the ground.",
+        "instruction_match": "The white front keeps the dark opening distinct from the shaded panel.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "removed_guides": [],
+        "observed_guides": []
+      }
+    ]
+  }
+}

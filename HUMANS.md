@@ -1,3 +1,9 @@
+## 2026-12-14 — December 7–9 archive backfill
+
+- Codex · Daily sketch and doodle lessons · /Users/mybbor/Library/CloudStorage/Dropbox/websites/.sketcha-dec-backfill
+- sketcha.day archive in the sister-site project. New lessons in date order — canvas-a-frame-tent single-tulip folded-envelope. Resume in scripts/build-tutorials.mjs and lesson-plans/. December 14 remains featured. Original checkout drafts untouched.
+- Reviewed saved crops and transitions. All three readiness checks passed. Desktop and mobile layout 8.5/10 on localhost.
+
 ## 2026-12-14 — pear-with-a-leaf
 
 - Codex · 2026-12-14 — Daily sketch and doodle lessons · /Users/mybbor/Library/CloudStorage/Dropbox/websites/.sketcha-day-2026-12-14

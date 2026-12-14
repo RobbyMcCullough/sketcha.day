@@ -1,0 +1,156 @@
+{
+  "schema_version": 5,
+  "slug": "single-tulip",
+  "finished": "assets/single-tulip-finished-v1.jpg",
+  "drawing_mode": "direct",
+  "first_step_test": "A round cup has two clear notches and three pointed tips, leaving half the page below.",
+  "source": {
+    "type": "generated-raster-master",
+    "notes": "Four cumulative panels on one square raster sheet."
+  },
+  "temporary_guides": [],
+  "final_elements": [
+    {
+      "name": "petal cup",
+      "description": "A round cup has two clear notches and three pointed tips, leaving half the page below.",
+      "introduced_by_step": 1
+    },
+    {
+      "name": "curving stem",
+      "description": "Two close curves leave the bottom of the cup and drift left together.",
+      "introduced_by_step": 2
+    },
+    {
+      "name": "pointed leaf",
+      "description": "One long leaf opens toward the right from the lower stem and ends below the cup.",
+      "introduced_by_step": 3
+    }
+  ],
+  "frames": [
+    {
+      "step_name": "Shape the bloom",
+      "instruction": "In the upper half of the page, draw a wide U. From the left rim, dip down, rise to a center point, then dip again and climb to the right rim.",
+      "visible_job": "In the upper half of the page, draw a wide U. From the left rim, dip down, rise to a center point, then dip again and climb to the right rim.",
+      "adds": [
+        "petal cup"
+      ],
+      "introduces": [
+        "petal cup"
+      ],
+      "requires_prior_elements": [],
+      "asset": "assets/single-tulip-step-1.jpg",
+      "step": 1
+    },
+    {
+      "step_name": "Follow the bend",
+      "instruction": "Start under the middle petal. Draw down in a lazy S that drifts left. Repeat that path a pencil width away.",
+      "visible_job": "Start under the middle petal. Draw down in a lazy S that drifts left. Repeat that path a pencil width away.",
+      "adds": [
+        "curving stem"
+      ],
+      "introduces": [
+        "curving stem"
+      ],
+      "requires_prior_elements": [
+        "petal cup"
+      ],
+      "asset": "assets/single-tulip-step-2.jpg",
+      "step": 2
+    },
+    {
+      "step_name": "Sweep out a leaf",
+      "instruction": "From the foot of the stem, bow a line up and right. Bring a second curve back to the stem, enclosing a long pointed leaf.",
+      "visible_job": "From the foot of the stem, bow a line up and right. Bring a second curve back to the stem, enclosing a long pointed leaf.",
+      "adds": [
+        "pointed leaf"
+      ],
+      "introduces": [
+        "pointed leaf"
+      ],
+      "requires_prior_elements": [
+        "petal cup",
+        "curving stem"
+      ],
+      "asset": "assets/single-tulip-step-3.jpg",
+      "step": 3
+    }
+  ],
+  "final_step": {
+    "step_name": "Let the paper sparkle",
+    "instruction": "Layer short diagonal red strokes over the flower. Stroke green along the stem and from the base of the leaf toward its tip.",
+    "visible_job": "Layer short diagonal red strokes over the flower. Stroke green along the stem and from the base of the leaf toward its tip.",
+    "adds": [
+      "red and green pencil shading"
+    ],
+    "introduces": [],
+    "requires_prior_elements": [
+      "petal cup",
+      "curving stem",
+      "pointed leaf"
+    ],
+    "asset": "assets/single-tulip-finished-v1.jpg",
+    "allowed_changes": [
+      "red and green pencil shading"
+    ]
+  },
+  "visual_review": {
+    "status": "approved",
+    "teaching_score": 8.5,
+    "finished_art_score": 8.2,
+    "first_step_observation": "A round cup has two clear notches and three pointed tips, leaving half the page below.",
+    "draw_through_observation": "The center petal lines up with the stem joint. The leaf sweeps right from the lower bend and holds its pointed tip under green shading.",
+    "contract_sha256": "0536945677fe7a9455fd70155a584e42504921c3bce9bf3b2afb807d28c57c1e",
+    "asset_sha256": {
+      "assets/single-tulip-step-1.jpg": "ecdd7d9d4ca2ae3e2fde0898798f88e89f2af3ad6e9ba465a8d9548916d9d49d",
+      "assets/single-tulip-step-2.jpg": "3df3c40f27faae6b3c667d71ffe9da0765fabef0dc8eff22385e39e7cb37550e",
+      "assets/single-tulip-step-3.jpg": "e1f316fa6c7b0119448c1b4d83ab366589b9fb82862e824c78587138239dfc70",
+      "assets/single-tulip-finished-v1.jpg": "edcb8c8f984cad7a8f00e4741351c13d0ce2e4a25b4f351998fba8cc5508ee21"
+    },
+    "transitions": [
+      {
+        "from_step": 1,
+        "to_step": 2,
+        "observed_present": [
+          "petal cup",
+          "curving stem"
+        ],
+        "observed_addition": "Two close curves leave the bottom of the cup and drift left together.",
+        "instruction_match": "Both strokes follow the same bend without crossing.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "removed_guides": [],
+        "observed_guides": []
+      },
+      {
+        "from_step": 2,
+        "to_step": 3,
+        "observed_present": [
+          "petal cup",
+          "curving stem",
+          "pointed leaf"
+        ],
+        "observed_addition": "One long leaf opens toward the right from the lower stem and ends below the cup.",
+        "instruction_match": "The two curves meet in a narrow point with white space above it.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "removed_guides": [],
+        "observed_guides": []
+      },
+      {
+        "from_step": 3,
+        "to_step": 4,
+        "observed_present": [
+          "petal cup",
+          "curving stem",
+          "pointed leaf"
+        ],
+        "observed_addition": "Red diagonal strokes fill the three tips while green tracks the stem and blade.",
+        "instruction_match": "The grain shows through both colors and the outline stays visible.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "removed_guides": [],
+        "observed_guides": []
+      }
+    ]
+  }
+}

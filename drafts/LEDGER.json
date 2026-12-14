@@ -84,6 +84,11 @@
     "camping-lantern": {
       "status": "published"
     },
+    "canvas-a-frame-tent": {
+      "status": "published",
+      "date": "2026-12-07",
+      "note": "Owner-requested archive lesson. Four saved crops reviewed for continuity. Teaching 8.5/10, finish 8.2/10."
+    },
     "cast-iron-skillet-with-egg": {
       "status": "published",
       "date": "2026-07-30",
@@ -242,6 +247,11 @@
     },
     "folded-camp-map": {
       "status": "published"
+    },
+    "folded-envelope": {
+      "status": "published",
+      "date": "2026-12-09",
+      "note": "Owner-requested archive lesson. Four saved crops reviewed for continuity. Teaching 8.5/10, finish 8.2/10."
     },
     "folded-napkin-with-fork": {
       "status": "published",
@@ -722,6 +732,11 @@
       "status": "published",
       "date": "2026-12-10",
       "note": "Slug locked for image generation by preflight; resolve before any new subject."
+    },
+    "single-tulip": {
+      "status": "published",
+      "date": "2026-12-08",
+      "note": "Owner-requested archive lesson. Four saved crops reviewed for continuity. Teaching 8.5/10, finish 8.2/10."
     },
     "sleeping-cat-on-a-windowsill": {
       "status": "rejected-duplicate",

@@ -1,0 +1,156 @@
+{
+  "schema_version": 5,
+  "slug": "folded-envelope",
+  "finished": "assets/folded-envelope-finished-v1.jpg",
+  "drawing_mode": "direct",
+  "first_step_test": "A wide rectangle has nearly parallel edges and four clear corners on cream paper.",
+  "source": {
+    "type": "generated-raster-master",
+    "notes": "Four cumulative panels on one square raster sheet."
+  },
+  "temporary_guides": [],
+  "final_elements": [
+    {
+      "name": "paper rectangle",
+      "description": "A wide rectangle has nearly parallel edges and four clear corners on cream paper.",
+      "introduced_by_step": 1
+    },
+    {
+      "name": "top flap",
+      "description": "The two top corners connect to a low central point inside the same rectangle.",
+      "introduced_by_step": 2
+    },
+    {
+      "name": "lower seams",
+      "description": "Two short diagonals end on the flap edges, leaving its center clear.",
+      "introduced_by_step": 3
+    }
+  ],
+  "frames": [
+    {
+      "step_name": "Lay out the paper",
+      "instruction": "Draw a long horizontal line. Drop equal sides a little longer than half its length, then close the bottom edge.",
+      "visible_job": "Draw a long horizontal line. Drop equal sides a little longer than half its length, then close the bottom edge.",
+      "adds": [
+        "paper rectangle"
+      ],
+      "introduces": [
+        "paper rectangle"
+      ],
+      "requires_prior_elements": [],
+      "asset": "assets/folded-envelope-step-1.jpg",
+      "step": 1
+    },
+    {
+      "step_name": "Fold the top down",
+      "instruction": "Choose a spot halfway across and about two thirds of the way down. Draw from each upper corner to that spot to form a V.",
+      "visible_job": "Choose a spot halfway across and about two thirds of the way down. Draw from each upper corner to that spot to form a V.",
+      "adds": [
+        "top flap"
+      ],
+      "introduces": [
+        "top flap"
+      ],
+      "requires_prior_elements": [
+        "paper rectangle"
+      ],
+      "asset": "assets/folded-envelope-step-2.jpg",
+      "step": 2
+    },
+    {
+      "step_name": "Tuck in the corners",
+      "instruction": "Draw up from each lower corner toward the opposite top corner. Stop the moment you touch the flap.",
+      "visible_job": "Draw up from each lower corner toward the opposite top corner. Stop the moment you touch the flap.",
+      "adds": [
+        "lower seams"
+      ],
+      "introduces": [
+        "lower seams"
+      ],
+      "requires_prior_elements": [
+        "paper rectangle",
+        "top flap"
+      ],
+      "asset": "assets/folded-envelope-step-3.jpg",
+      "step": 3
+    }
+  ],
+  "final_step": {
+    "step_name": "Lift the flap with tone",
+    "instruction": "Hatch the exposed paper lightly. Build up darker strokes just below the V and soften them as you move away. Add a slim shadow under the base.",
+    "visible_job": "Hatch the exposed paper lightly. Build up darker strokes just below the V and soften them as you move away. Add a slim shadow under the base.",
+    "adds": [
+      "hatching and cast shadow"
+    ],
+    "introduces": [],
+    "requires_prior_elements": [
+      "paper rectangle",
+      "top flap",
+      "lower seams"
+    ],
+    "asset": "assets/folded-envelope-finished-v1.jpg",
+    "allowed_changes": [
+      "hatching and cast shadow"
+    ]
+  },
+  "visual_review": {
+    "status": "approved",
+    "teaching_score": 8.5,
+    "finished_art_score": 8.2,
+    "first_step_observation": "A wide rectangle has nearly parallel edges and four clear corners on cream paper.",
+    "draw_through_observation": "The corners anchor both sets of folds. The bottom seams stop at the V and remain distinct when the shadow deepens.",
+    "contract_sha256": "79ff46cc2d47b4f078f71bfd73e94ecfcd4cfa262a7d5930dff21b7267aeff4c",
+    "asset_sha256": {
+      "assets/folded-envelope-step-1.jpg": "effad79a28d67163ccd14bf2c367fb9e42d1976afe7f771ea5898100bf30764c",
+      "assets/folded-envelope-step-2.jpg": "aa51c4115b76b10c3b78da7c7aa0b54bd1a8266f986cb0c2fea012858ba8a50d",
+      "assets/folded-envelope-step-3.jpg": "6d1f6b8a80154f9d2cf216700e381d3244519cdad23a7967568eab895325006d",
+      "assets/folded-envelope-finished-v1.jpg": "0dfebdd3a26e16ec95a31172e5448852ddcfcf0bec1aadf06c3fd0183a478fe5"
+    },
+    "transitions": [
+      {
+        "from_step": 1,
+        "to_step": 2,
+        "observed_present": [
+          "paper rectangle",
+          "top flap"
+        ],
+        "observed_addition": "The two top corners connect to a low central point inside the same rectangle.",
+        "instruction_match": "Both strokes meet below the halfway line.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "removed_guides": [],
+        "observed_guides": []
+      },
+      {
+        "from_step": 2,
+        "to_step": 3,
+        "observed_present": [
+          "paper rectangle",
+          "top flap",
+          "lower seams"
+        ],
+        "observed_addition": "Two short diagonals end on the flap edges, leaving its center clear.",
+        "instruction_match": "The interrupted lines make the lower sheet slip behind the upper one.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "removed_guides": [],
+        "observed_guides": []
+      },
+      {
+        "from_step": 3,
+        "to_step": 4,
+        "observed_present": [
+          "paper rectangle",
+          "top flap",
+          "lower seams"
+        ],
+        "observed_addition": "The top triangle stays pale above a dark V and lightly hatched lower panels.",
+        "instruction_match": "The darkest marks hug the flap edge and fade toward both seams.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "removed_guides": [],
+        "observed_guides": []
+      }
+    ]
+  }
+}
