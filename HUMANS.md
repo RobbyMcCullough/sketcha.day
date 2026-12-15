@@ -1,3 +1,10 @@
+## 2026-12-15 — Daily sketch and doodle lessons
+
+- Codex · Sister sites / sketcha.day · /Users/mybbor/Library/CloudStorage/Dropbox/websites/.sketcha-day-2026-12-15
+- Day 213 · striped-christmas-ornament. Resume in scripts/build-tutorials.mjs and lesson-plans/striped-christmas-ornament.json. Original checkout and pending draft preserved.
+- Saved adjacent crops reviewed. Teaching 8.6/10. The short erasure seats the cap without breaking either shoulder. Both stripe edges hang lower in the center and meet the glass on both sides. Finish 8.5/10. Broken red strokes leave a bright high reflection opposite the dark graphite rim. The yellow band turns with the globe and the small ribs remain legible.
+- Schema v5 and readiness passed. Cove served the older checkout. Localhost home, library and tutorial at 1440 and 390 px passed. Layout 8.6/10 with a single subject line and clear step art. Check the deployment workflow for this commit when resuming.
+
 ## 2026-12-14 — December 7–9 archive backfill
 
 - Codex · Daily sketch and doodle lessons · /Users/mybbor/Library/CloudStorage/Dropbox/websites/.sketcha-dec-backfill

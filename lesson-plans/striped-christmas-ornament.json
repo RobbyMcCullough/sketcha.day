@@ -1,0 +1,200 @@
+{
+  "schema_version": 5,
+  "slug": "striped-christmas-ornament",
+  "finished": "assets/striped-christmas-ornament-finished-v1.jpg",
+  "drawing_mode": "guided",
+  "first_step_test": "One circle sets the width of the glass and leaves room above for the hanging hardware.",
+  "source": {
+    "type": "generated-raster-master",
+    "notes": "Four cumulative panels in drafts/striped-christmas-ornament/sheet.png. Direct drawing with no guides."
+  },
+  "temporary_guides": [
+    {
+      "name": "crown arc",
+      "introduced_by_step": 1,
+      "removed_by_step": 2,
+      "removal_instruction": "Erase just the short arc between the sides of the cap."
+    }
+  ],
+  "final_elements": [
+    {
+      "name": "globe",
+      "description": "Round sides and bottom of the glass below the fitting.",
+      "introduced_by_step": 1
+    },
+    {
+      "name": "cap",
+      "description": "Small metal fitting centered on the crown.",
+      "introduced_by_step": 2
+    },
+    {
+      "name": "ribs",
+      "description": "Vertical grooves inside the fitting.",
+      "introduced_by_step": 2
+    },
+    {
+      "name": "loop",
+      "description": "One upright wire arch anchored to the top of the cap.",
+      "introduced_by_step": 2
+    },
+    {
+      "name": "upper arc",
+      "description": "Top of the band dips in the middle.",
+      "introduced_by_step": 3
+    },
+    {
+      "name": "lower arc",
+      "description": "Second dipping curve joins the sides below the first.",
+      "introduced_by_step": 3
+    }
+  ],
+  "frames": [
+    {
+      "step_name": "Round the glass",
+      "instruction": "Draw a circle about two thirds as wide as your page, just below center. Keep the short arc at the very top light. It will guide the placement of the cap.",
+      "visible_job": "Draw a circle about two thirds as wide as your page, just below center. Keep the short arc at the very top light. It will guide the placement of the cap.",
+      "adds": [
+        "globe"
+      ],
+      "introduces": [
+        "globe"
+      ],
+      "requires_prior_elements": [],
+      "step": 1,
+      "asset": "assets/striped-christmas-ornament-step-1.jpg"
+    },
+    {
+      "step_name": "Fit the hanger",
+      "instruction": "Stand two short lines on the crown, a quarter of the circle’s width apart. Erase just the short arc between the sides of the cap. Join the sides with a rounded top and a scalloped bottom. Draw five ribs down to the dips and a small ring on top with two nested circles.",
+      "visible_job": "Stand two short lines on the crown, a quarter of the circle’s width apart. Erase just the short arc between the sides of the cap. Join the sides with a rounded top and a scalloped bottom. Draw five ribs down to the dips and a small ring on top with two nested circles.",
+      "adds": [
+        "cap",
+        "ribs",
+        "loop"
+      ],
+      "introduces": [
+        "cap",
+        "ribs",
+        "loop"
+      ],
+      "requires_prior_elements": [
+        "globe"
+      ],
+      "step": 2,
+      "asset": "assets/striped-christmas-ornament-step-2.jpg"
+    },
+    {
+      "step_name": "Wrap a stripe around the glass",
+      "instruction": "Start a little above the widest part on the left. Sweep a shallow smile to the same height on the right. Drop about a fifth of the circle’s height and repeat the curve to form a stripe.",
+      "visible_job": "Start a little above the widest part on the left. Sweep a shallow smile to the same height on the right. Drop about a fifth of the circle’s height and repeat the curve to form a stripe.",
+      "adds": [
+        "upper arc",
+        "lower arc"
+      ],
+      "introduces": [
+        "upper arc",
+        "lower arc"
+      ],
+      "requires_prior_elements": [
+        "globe",
+        "cap",
+        "ribs",
+        "loop"
+      ],
+      "step": 3,
+      "asset": "assets/striped-christmas-ornament-step-3.jpg"
+    }
+  ],
+  "final_step": {
+    "step_name": "Catch the light",
+    "instruction": "Layer red pencil above and below the stripe, keeping a patch of white high on the left. Color the stripe, cap and wire gold. Feather graphite into the red along the lower right edge.",
+    "visible_job": "Layer red pencil above and below the stripe, keeping a patch of white high on the left. Color the stripe, cap and wire gold. Feather graphite into the red along the lower right edge.",
+    "adds": [
+      "color and tone on established forms"
+    ],
+    "introduces": [],
+    "requires_prior_elements": [
+      "globe",
+      "cap",
+      "ribs",
+      "loop",
+      "upper arc",
+      "lower arc"
+    ],
+    "asset": "assets/striped-christmas-ornament-finished-v1.jpg",
+    "allowed_changes": [
+      "color and tone on established forms"
+    ]
+  },
+  "visual_review": {
+    "status": "approved",
+    "teaching_score": 8.6,
+    "finished_art_score": 8.5,
+    "first_step_observation": "The large pencil circle sits low enough for a ring and fitting. The short crown segment is the only guide.",
+    "draw_through_observation": "The short erasure seats the cap without breaking either shoulder. Both stripe edges hang lower in the center and meet the glass on both sides.",
+    "contract_sha256": "109f61f39ec285f7f3bf903b4b45fe7615bc815eee6e72fddf4e3f75db5b0786",
+    "asset_sha256": {
+      "assets/striped-christmas-ornament-step-1.jpg": "fec483b9c16f9167548e0f1de1254a93c10543be641c20d3ff0ce81d816a0a29",
+      "assets/striped-christmas-ornament-step-2.jpg": "d4e34f853b88401fdbc0ca9b9ca545263ef1e9aa88d6703f9cd24dd0d40e64bc",
+      "assets/striped-christmas-ornament-step-3.jpg": "6356da50c6087e7badce8c0da74f490d15375d04e1595852af9a23068f3c303e",
+      "assets/striped-christmas-ornament-finished-v1.jpg": "cfd324d1089877fff768070ea4176c594108a32ebb674ebcba3e092ed981ca41"
+    },
+    "transitions": [
+      {
+        "from_step": 1,
+        "to_step": 2,
+        "observed_present": [
+          "globe",
+          "cap",
+          "ribs",
+          "loop"
+        ],
+        "observed_addition": "A fluted fitting and open wire ring replace the short crown arc.",
+        "instruction_match": "The two sides bound the erased arc. Five interior ribs join the scallops and the nested circles touch the cap.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "removed_guides": [
+          "crown arc"
+        ],
+        "observed_guides": []
+      },
+      {
+        "from_step": 2,
+        "to_step": 3,
+        "observed_present": [
+          "globe",
+          "cap",
+          "ribs",
+          "loop",
+          "upper arc",
+          "lower arc"
+        ],
+        "observed_addition": "Two shallow, downward bows enclose a blank belt across the middle.",
+        "instruction_match": "The lower stroke echoes the upper one with a gap close to a fifth of the diameter.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "removed_guides": [],
+        "observed_guides": []
+      },
+      {
+        "from_step": 3,
+        "to_step": 4,
+        "observed_present": [
+          "globe",
+          "cap",
+          "ribs",
+          "loop",
+          "upper arc",
+          "lower arc"
+        ],
+        "observed_addition": "The two glass areas turn red around a gold stripe, with shadow low on the right.",
+        "instruction_match": "The white patch is high on the left and the gold continues onto the ribbed fitting and wire.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "removed_guides": [],
+        "observed_guides": []
+      }
+    ],
+    "finished_art_observation": "Broken red strokes leave a bright high reflection opposite the dark graphite rim. The yellow band turns with the globe and the small ribs remain legible."
+  }
+}
