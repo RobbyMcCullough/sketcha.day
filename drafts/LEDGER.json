@@ -758,6 +758,11 @@
       "date": "2026-10-23",
       "note": "Reviewed six-panel snow leopard face raster process; all saved adjacent crops and final shading passed schema-v5 review."
     },
+    "snowy-cabin": {
+      "status": "published",
+      "date": "2026-12-16",
+      "note": "Four saved crops reviewed. Teaching 8.6/10. Finish 8.4/10. Each wall leads into the underside of the snow. The door shares the baseline and the knob gives a height for the window sill. No roof guideline needs erasing."
+    },
     "soccer-ball-on-grass": {
       "status": "published"
     },

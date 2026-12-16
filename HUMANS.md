@@ -1,3 +1,10 @@
+## 2026-12-16 — Daily sketch and doodle lessons
+
+- Codex · Sister sites / sketcha.day · /Users/mybbor/Library/CloudStorage/Dropbox/websites/.sketcha-day-2026-12-16
+- Day 214 · snowy-cabin. Resume in scripts/build-tutorials.mjs and lesson-plans/snowy-cabin.json. Owner checkout and pending draft preserved. First sheet rejected for replacing the roof slopes. Repaired opening leaves the two walls open.
+- All three saved transitions reviewed. Teaching 8.6/10. Each wall leads into the underside of the snow. The door shares the baseline and the knob gives a height for the window sill. No roof guideline needs erasing. Finish 8.4/10. The darkest brown hugs the scallops, making the white roof look thick. A fine blue edge and broken horizontal grain frame the bright panes and red door.
+- Schema v5 and readiness passed. Cove stale. Localhost home, library and lesson checked at 1440×1000 and 390×844. Layout 8.6/10. Cabin fits one line with the underline under the last word. Both roof edges clear the card. See this commit’s deploy workflow and automation log for production evidence.
+
 ## 2026-12-15 — Daily sketch and doodle lessons
 
 - Codex · Sister sites / sketcha.day · /Users/mybbor/Library/CloudStorage/Dropbox/websites/.sketcha-day-2026-12-15

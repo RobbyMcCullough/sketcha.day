@@ -1,0 +1,212 @@
+{
+  "schema_version": 5,
+  "slug": "snowy-cabin",
+  "finished": "assets/snowy-cabin-finished-v1.jpg",
+  "drawing_mode": "direct",
+  "first_step_test": "The base sets the width and each wall is about two thirds as high. Three straight strokes leave the top open for snow.",
+  "source": {
+    "type": "generated-raster-master",
+    "notes": "First sheet rejected for silently replacing roof slopes. Repaired contact sheet in drafts/snowy-cabin/sheet.png starts with an open top."
+  },
+  "temporary_guides": [],
+  "final_elements": [
+    {
+      "name": "wall outline",
+      "introduced_by_step": 1,
+      "description": "Open top above a level base and two upright sides"
+    },
+    {
+      "name": "eaves",
+      "introduced_by_step": 2,
+      "description": "Rounded snow ends project beyond both wall tops"
+    },
+    {
+      "name": "snow",
+      "introduced_by_step": 2,
+      "description": "Rounded ridge connecting the projecting tips"
+    },
+    {
+      "name": "chimney",
+      "introduced_by_step": 2,
+      "description": "Flat-topped stack rising behind the right snow edge"
+    },
+    {
+      "name": "door",
+      "introduced_by_step": 3,
+      "description": "Upright doorway on the left sharing the baseline"
+    },
+    {
+      "name": "knob",
+      "introduced_by_step": 3,
+      "description": "Small dot near the right jamb"
+    },
+    {
+      "name": "window",
+      "introduced_by_step": 3,
+      "description": "Square opening to the right of the door"
+    },
+    {
+      "name": "cross",
+      "introduced_by_step": 3,
+      "description": "Vertical and horizontal window bars meeting in the middle"
+    }
+  ],
+  "frames": [
+    {
+      "step": 1,
+      "asset": "assets/snowy-cabin-step-1.jpg",
+      "step_name": "Stand up the walls",
+      "visible_job": "Join the two walls with a level floor.",
+      "instruction": "Near the bottom, draw a level line about two thirds of a page wide. From each end, go straight up about two thirds of that length. Leave the top open for the roof.",
+      "adds": [
+        "wall outline"
+      ],
+      "introduces": [
+        "wall outline"
+      ],
+      "requires_prior_elements": []
+    },
+    {
+      "step": 2,
+      "asset": "assets/snowy-cabin-step-2.jpg",
+      "step_name": "Heap snow on the roof",
+      "visible_job": "Join the walls with a scalloped snow cap and tuck a chimney behind it.",
+      "instruction": "Climb from the left wall in shallow scoops to a peak halfway across, then scoop down to the right wall. Curl out past the wall and sweep up and over the peak. Round the left end back to the wall. On the right slope, draw two short uprights from the snow and join their tops.",
+      "adds": [
+        "eaves",
+        "snow",
+        "chimney"
+      ],
+      "introduces": [
+        "eaves",
+        "snow",
+        "chimney"
+      ],
+      "requires_prior_elements": [
+        "wall outline"
+      ]
+    },
+    {
+      "step": 3,
+      "asset": "assets/snowy-cabin-step-3.jpg",
+      "step_name": "Fit the door and window",
+      "visible_job": "Set a tall doorway beside a four-pane window.",
+      "instruction": "On the left half, draw up from the base, across and back down for the door. Put a dot near its right edge. To the right, draw a square and split it in half each way with a cross.",
+      "adds": [
+        "door",
+        "knob",
+        "window",
+        "cross"
+      ],
+      "introduces": [
+        "door",
+        "knob",
+        "window",
+        "cross"
+      ],
+      "requires_prior_elements": [
+        "wall outline",
+        "eaves",
+        "snow",
+        "chimney"
+      ]
+    }
+  ],
+  "final_step": {
+    "step": 4,
+    "asset": "assets/snowy-cabin-finished-v1.jpg",
+    "step_name": "Light the cabin",
+    "visible_job": "Shade the walls and tint the panes while leaving the snow white.",
+    "instruction": "Lay short horizontal strokes of warm brown across the cabin. Press a little harder under the eaves and on the chimney. Shade the door deep red and fill the panes yellow. Brush pale blue along the bottom of the snow, leaving the top white.",
+    "adds": [
+      "Shade the walls and tint the panes while leaving the snow white."
+    ],
+    "introduces": [],
+    "requires_prior_elements": [
+      "wall outline",
+      "eaves",
+      "snow",
+      "chimney",
+      "door",
+      "knob",
+      "window",
+      "cross"
+    ],
+    "allowed_changes": [
+      "Shade the walls and tint the panes while leaving the snow white."
+    ]
+  },
+  "visual_review": {
+    "status": "approved",
+    "teaching_score": 8.6,
+    "finished_art_score": 8.4,
+    "first_step_observation": "The dark wide U has two free ends at the same height. The floor is about one and a half times the wall height.",
+    "draw_through_observation": "Each wall leads into the underside of the snow. The door shares the baseline and the knob gives a height for the window sill. No roof guideline needs erasing.",
+    "finished_art_observation": "The darkest brown hugs the scallops, making the white roof look thick. A fine blue edge and broken horizontal grain frame the bright panes and red door.",
+    "contract_sha256": "01d26dee02546fe2f2a3e0736f143bf741a3c37c4825df85a0b5744f1d939c45",
+    "asset_sha256": {
+      "assets/snowy-cabin-step-1.jpg": "2437e8010a59ba7e90f15fb60935a4ccf23711624846f8a4b6f69996d68fb657",
+      "assets/snowy-cabin-step-2.jpg": "14ba59962273e20865012be5b52af0d5e74a00a4a34d0f1fd957915240fdf45a",
+      "assets/snowy-cabin-step-3.jpg": "a4ffd6b364d46be3e11a17ee997510830adf0f7c5245733c8fd050c59b6d8ad9",
+      "assets/snowy-cabin-finished-v1.jpg": "c3fc363f84fcf8d387097521811ac2612edfd6e19654db457f6f3645d985195f"
+    },
+    "transitions": [
+      {
+        "from_step": 1,
+        "to_step": 2,
+        "observed_present": [
+          "wall outline",
+          "snow",
+          "eaves",
+          "chimney"
+        ],
+        "observed_addition": "A low scalloped edge bridges the two open wall ends. A high curve wraps both ends and a square stack rises at right.",
+        "instruction_match": "Both rounded overhangs turn back into the upright sides. The chimney legs stop at the outer snow line.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "removed_guides": [],
+        "observed_guides": []
+      },
+      {
+        "from_step": 2,
+        "to_step": 3,
+        "observed_present": [
+          "wall outline",
+          "snow",
+          "eaves",
+          "chimney",
+          "door",
+          "knob",
+          "window",
+          "cross"
+        ],
+        "observed_addition": "A left door with a dark knob and a square four-light window fill the empty front.",
+        "instruction_match": "Both jambs meet the floor. The knob sits on the right at sill height and the cross divides the window in both directions.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "removed_guides": [],
+        "observed_guides": []
+      },
+      {
+        "from_step": 3,
+        "to_step": 4,
+        "observed_present": [
+          "wall outline",
+          "snow",
+          "eaves",
+          "chimney",
+          "door",
+          "knob",
+          "window",
+          "cross"
+        ],
+        "observed_addition": "Brown pencil bands shade the wood and chimney, with blue low on the snow, a red door and four yellow panes.",
+        "instruction_match": "The red stops at the jambs and the knob remains distinct. Shadow follows each scoop and the top stays white.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "removed_guides": [],
+        "observed_guides": []
+      }
+    ]
+  }
+}
