@@ -1,0 +1,213 @@
+{
+  "schema_version": 5,
+  "slug": "wooden-propeller",
+  "finished": "assets/wooden-propeller-finished-v1.jpg",
+  "drawing_mode": "direct",
+  "first_step_test": "Two nested circles at the page center fix both the axis of rotation and a unit for measuring the blade length.",
+  "source": {
+    "type": "generated-raster-master",
+    "notes": "Four cumulative cells in drafts/wooden-propeller/sheet.png, read across then down. All contour lines stay."
+  },
+  "temporary_guides": [],
+  "final_elements": [
+    {
+      "name": "hub",
+      "introduced_by_step": 1,
+      "description": "Round outer disk at the exact center of the page"
+    },
+    {
+      "name": "axle",
+      "introduced_by_step": 1,
+      "description": "Smaller axle circle centered inside the disk"
+    },
+    {
+      "name": "upper",
+      "introduced_by_step": 2,
+      "description": "Rounded blade joined at the upper right"
+    },
+    {
+      "name": "lower",
+      "introduced_by_step": 2,
+      "description": "Matching blade at lower left"
+    },
+    {
+      "name": "upper seam",
+      "introduced_by_step": 3,
+      "description": "Arc across the upper blade"
+    },
+    {
+      "name": "lower seam",
+      "introduced_by_step": 3,
+      "description": "Arc across the lower blade"
+    },
+    {
+      "name": "upper ridge",
+      "introduced_by_step": 3,
+      "description": "Long bowed division on upper blade"
+    },
+    {
+      "name": "lower ridge",
+      "introduced_by_step": 3,
+      "description": "Long bowed division on lower blade"
+    }
+  ],
+  "frames": [
+    {
+      "step": 1,
+      "asset": "assets/wooden-propeller-step-1.jpg",
+      "step_name": "Center the hub",
+      "visible_job": "Nest a small axle inside a round hub.",
+      "instruction": "In the middle of the page, draw a circle about a sixth of the page width. Draw a second circle about half as wide inside it. Keep the gap even all around.",
+      "adds": [
+        "hub",
+        "axle"
+      ],
+      "introduces": [
+        "hub",
+        "axle"
+      ],
+      "requires_prior_elements": []
+    },
+    {
+      "step": 2,
+      "asset": "assets/wooden-propeller-step-2.jpg",
+      "step_name": "Pair the blades",
+      "visible_job": "Swing two rounded blades out from opposite sides of the rim.",
+      "instruction": "From the upper right of the hub, sweep toward the top right corner. Widen the blade, round the tip and curve back to a narrow neck at the rim. Turn the paper halfway around and repeat on the opposite side.",
+      "adds": [
+        "upper",
+        "lower"
+      ],
+      "introduces": [
+        "upper",
+        "lower"
+      ],
+      "requires_prior_elements": [
+        "hub",
+        "axle"
+      ]
+    },
+    {
+      "step": 3,
+      "asset": "assets/wooden-propeller-step-3.jpg",
+      "step_name": "Mark the painted tips",
+      "visible_job": "Separate both tips and trace the twist of the wood.",
+      "instruction": "Draw a shallow arc across each blade about half a blade width in from the rounded end. Bow each arc toward its tip. Run a long, gentle S from the middle of each neck to the arc. Turn the page halfway around to match the two curves.",
+      "adds": [
+        "upper seam",
+        "lower seam",
+        "upper ridge",
+        "lower ridge"
+      ],
+      "introduces": [
+        "upper seam",
+        "lower seam",
+        "upper ridge",
+        "lower ridge"
+      ],
+      "requires_prior_elements": [
+        "hub",
+        "axle",
+        "upper",
+        "lower"
+      ]
+    }
+  ],
+  "final_step": {
+    "step": 4,
+    "asset": "assets/wooden-propeller-finished-v1.jpg",
+    "step_name": "Follow the grain",
+    "visible_job": "Shade wood lengthwise and tint the two ends red.",
+    "instruction": "Stroke warm brown from each neck toward its tip line. Press harder along the lower right side of each S and ease up on the upper left to show the grain. Shade both caps red. Circle the hub lightly in graphite and press harder inside the axle.",
+    "adds": [
+      "Shade wood lengthwise and tint the two ends red."
+    ],
+    "introduces": [],
+    "requires_prior_elements": [
+      "hub",
+      "axle",
+      "upper",
+      "lower",
+      "upper seam",
+      "lower seam",
+      "upper ridge",
+      "lower ridge"
+    ],
+    "allowed_changes": [
+      "Shade wood lengthwise and tint the two ends red."
+    ]
+  },
+  "visual_review": {
+    "status": "approved",
+    "teaching_score": 8.7,
+    "finished_art_score": 8.6,
+    "first_step_observation": "The dark graphite ring centers a smaller circle with an even white moat. Three hub widths fit toward either diagonal corner.",
+    "draw_through_observation": "The half turn puts the opposite neck within reach of the same hand motion. Each long S has two clear stops, the hub and the cap seam.",
+    "finished_art_observation": "Short red caps balance the diagonal at thumbnail size. Broken ochre strokes follow the twist, and the dark axle stands out against the loosely shaded silver ring.",
+    "contract_sha256": "16540a8d5cf520a036b314bfcc844a9143e2fd1a23ab8d159b46b49905bec5a3",
+    "asset_sha256": {
+      "assets/wooden-propeller-step-1.jpg": "3570f2c06e88ef156b0c8109ac15c9c87e456138930a6a3e8bbd5f10c82aeda5",
+      "assets/wooden-propeller-step-2.jpg": "e8f0a9449bb4a1d5447bc0b35c254a8f3406431950c53de3ac9f84772c735a8e",
+      "assets/wooden-propeller-step-3.jpg": "03245cec6c5d66abead37634c6a50d985dde051e0b9e43f698f72d1dde78b4cc",
+      "assets/wooden-propeller-finished-v1.jpg": "0ee2b0206fcc3921e52cbb6446d8b3cc4a70c96f97aaa85a6eb919d64e0159b0"
+    },
+    "transitions": [
+      {
+        "from_step": 1,
+        "to_step": 2,
+        "observed_present": [
+          "hub",
+          "axle",
+          "upper",
+          "lower"
+        ],
+        "observed_addition": "Two paddle outlines flare out to the northeast and southwest.",
+        "instruction_match": "Each returns to the rim at a narrow neck. Both original circles are closed and visible.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "removed_guides": [],
+        "observed_guides": []
+      },
+      {
+        "from_step": 2,
+        "to_step": 3,
+        "observed_present": [
+          "hub",
+          "axle",
+          "upper",
+          "lower",
+          "upper seam",
+          "lower seam",
+          "upper ridge",
+          "lower ridge"
+        ],
+        "observed_addition": "Each tip gets a curved cut across it and each blade gets a long bending division.",
+        "instruction_match": "The two arcs bow outward and stop the ridges before they reach the rounded tips. Neither cuts into the hub.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "removed_guides": [],
+        "observed_guides": []
+      },
+      {
+        "from_step": 3,
+        "to_step": 4,
+        "observed_present": [
+          "hub",
+          "axle",
+          "upper",
+          "lower",
+          "upper seam",
+          "lower seam",
+          "upper ridge",
+          "lower ridge"
+        ],
+        "observed_addition": "Red caps and streaky golden wood flank a gray hub with a charcoal center.",
+        "instruction_match": "Brown deepens below and to the right of the ridges. Both seams still bound the red and the lighter ring surrounds the dark disk.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "removed_guides": [],
+        "observed_guides": []
+      }
+    ]
+  }
+}

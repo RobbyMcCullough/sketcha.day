@@ -1,3 +1,10 @@
+## 2026-12-17 — Daily sketch and doodle lessons
+
+- Codex · Sister sites / sketcha.day · /Users/mybbor/Library/CloudStorage/Dropbox/websites/.sketcha-day-2026-12-17
+- Day 215 · wooden-propeller. See scripts/build-tutorials.mjs and lesson-plans/wooden-propeller.json. Original checkout and pending draft preserved.
+- First raster sheet approved. All three saved transitions reviewed. Teaching 8.7/10. The half turn puts the opposite neck within reach of the same hand motion. Each long S has two clear stops, the hub and the cap seam. Finish 8.6/10. Short red caps balance the diagonal at thumbnail size. Broken ochre strokes follow the twist, and the dark axle stands out against the loosely shaded silver ring.
+- Expanded short landmark descriptions and rechecked the crops. Schema v5 and readiness passed. Cove served stale pages. Localhost home, library and tutorial passed at 1440×1000 and 390×844. Layout 8.6/10. Both red tips clear the card and the underline sits under propeller. See the deploy run for this commit and automation log for live checks.
+
 ## 2026-12-16 — Daily sketch and doodle lessons
 
 - Codex · Sister sites / sketcha.day · /Users/mybbor/Library/CloudStorage/Dropbox/websites/.sketcha-day-2026-12-16
