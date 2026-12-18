@@ -1,0 +1,222 @@
+{
+  "schema_version": 5,
+  "slug": "seal-pup-face",
+  "finished": "assets/seal-pup-face-finished-v1.jpg",
+  "drawing_mode": "direct",
+  "first_step_test": "A single wide loop has no corners to match. Its flatter base gives the learner a chin before they place the eyes.",
+  "source": {
+    "type": "generated-raster-master",
+    "notes": "Four cumulative cells in drafts/seal-pup-face/sheet.png, read across then down. All contour lines stay. Full square cells with equal white padding on all sides. No guides or overlapping parts."
+  },
+  "temporary_guides": [],
+  "final_elements": [
+    {
+      "name": "head",
+      "introduced_by_step": 1,
+      "description": "Wide rounded head with a slightly flattened lower edge"
+    },
+    {
+      "name": "left eye",
+      "introduced_by_step": 2,
+      "description": "Round left eye at midheight inside the head"
+    },
+    {
+      "name": "right eye",
+      "introduced_by_step": 2,
+      "description": "Right eye on the same level as the left eye"
+    },
+    {
+      "name": "nose",
+      "introduced_by_step": 2,
+      "description": "Blunt inverted triangle centered below eye level"
+    },
+    {
+      "name": "stem",
+      "introduced_by_step": 3,
+      "description": "Short vertical stroke from the lower point of the nose"
+    },
+    {
+      "name": "left curl",
+      "introduced_by_step": 3,
+      "description": "Left half of the mouth starting at the stem"
+    },
+    {
+      "name": "right curl",
+      "introduced_by_step": 3,
+      "description": "Right half of the mouth starting at the stem"
+    },
+    {
+      "name": "left whiskers",
+      "introduced_by_step": 3,
+      "description": "Three strokes fanning out across the left cheek"
+    },
+    {
+      "name": "right whiskers",
+      "introduced_by_step": 3,
+      "description": "Three strokes fanning out across the right cheek"
+    }
+  ],
+  "frames": [
+    {
+      "step": 1,
+      "asset": "assets/seal-pup-face-step-1.jpg",
+      "step_name": "Round the cheeks",
+      "visible_job": "Place one wide head with a softly flattened chin.",
+      "instruction": "Start above the middle of the page. Sweep out to one cheek, flatten the curve as you round the chin and swing up the other cheek to close the loop. Aim for an oval about four units wide and three high.",
+      "adds": [
+        "head"
+      ],
+      "introduces": [
+        "head"
+      ],
+      "requires_prior_elements": []
+    },
+    {
+      "step": 2,
+      "asset": "assets/seal-pup-face-step-2.jpg",
+      "step_name": "Set the eyes and nose",
+      "visible_job": "Space two round eyes around a low triangular nose.",
+      "instruction": "Halfway down the oval, draw two round eyes on the same level. Leave about two and a half eye widths between them. Center a soft upside-down triangle just below that gap, a little narrower than one eye.",
+      "adds": [
+        "left eye",
+        "right eye",
+        "nose"
+      ],
+      "introduces": [
+        "left eye",
+        "right eye",
+        "nose"
+      ],
+      "requires_prior_elements": [
+        "head"
+      ]
+    },
+    {
+      "step": 3,
+      "asset": "assets/seal-pup-face-step-3.jpg",
+      "step_name": "Fan out the whiskers",
+      "visible_job": "Join the nose to two mouth curls and sweep whiskers across each cheek.",
+      "instruction": "Drop a short line from the nose tip. Curl a shallow smile out to each side from its base to make a little w. Just above each curl, flick three whiskers across the cheek. Bow them up slightly and spread the ends apart.",
+      "adds": [
+        "stem",
+        "left curl",
+        "right curl",
+        "left whiskers",
+        "right whiskers"
+      ],
+      "introduces": [
+        "stem",
+        "left curl",
+        "right curl",
+        "left whiskers",
+        "right whiskers"
+      ],
+      "requires_prior_elements": [
+        "head",
+        "left eye",
+        "right eye",
+        "nose"
+      ]
+    }
+  ],
+  "final_step": {
+    "step": 4,
+    "asset": "assets/seal-pup-face-finished-v1.jpg",
+    "step_name": "Keep the fur white",
+    "visible_job": "Deepen the eyes and nose, then shade the edge of the coat.",
+    "instruction": "Shade both eyes dark with a soft pencil, saving a white dot high on the right of each. Fill the nose. From the outline, flick short strokes inward all the way around the head. Overlap them under the chin and leave the middle white.",
+    "adds": [
+      "Deepen the eyes and nose, then shade the edge of the coat."
+    ],
+    "introduces": [],
+    "requires_prior_elements": [
+      "head",
+      "left eye",
+      "right eye",
+      "nose",
+      "stem",
+      "left curl",
+      "right curl",
+      "left whiskers",
+      "right whiskers"
+    ],
+    "allowed_changes": [
+      "Deepen the eyes and nose, then shade the edge of the coat."
+    ]
+  },
+  "visual_review": {
+    "status": "approved",
+    "teaching_score": 8.8,
+    "finished_art_score": 8.5,
+    "first_step_observation": "The empty graphite loop has a long shallow chin and rounder crown. Its width is about four thirds of its height.",
+    "draw_through_observation": "The two eye widths plus the half-width gap beyond them give a useful spacing check. The nose point locates the mouth and each fan starts just outside a curl.",
+    "finished_art_observation": "Graphite grain stays visible in the two dark eyes. The broken fur edge reads even at card size and leaves enough white around all six whiskers.",
+    "contract_sha256": "9c728af41a3bed7a9c6eeef7fca9e1b8338634c2c56498ff67d3b40022463f2f",
+    "asset_sha256": {
+      "assets/seal-pup-face-step-1.jpg": "268c90cdad60600a7390e4bff9834ced3b14e5467400d0a2b46a7bef76fc7fd4",
+      "assets/seal-pup-face-step-2.jpg": "7e24c4270ef5c4bfe149a79b7fed731495328438df7256fdb789d958cd63106a",
+      "assets/seal-pup-face-step-3.jpg": "7d1f4b8ed0752993e9215c8493c6a878bb77e6608d0a3f9357a464ae2b9b8bcc",
+      "assets/seal-pup-face-finished-v1.jpg": "112b008bbc3966b927e8283e990c53a69da31dd7c3d97dbcb1611902743d65d6"
+    },
+    "transitions": [
+      {
+        "from_step": 1,
+        "to_step": 2,
+        "observed_present": [
+          "head",
+          "left eye",
+          "right eye",
+          "nose"
+        ],
+        "observed_addition": "Two empty eye circles and a small inverted triangle divide the broad oval.",
+        "instruction_match": "Eye centers sit halfway down with about two and a half diameters between the rims. The softer triangle sits lower on the midline.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "removed_guides": [],
+        "observed_guides": []
+      },
+      {
+        "from_step": 2,
+        "to_step": 3,
+        "observed_present": [
+          "head",
+          "left eye",
+          "right eye",
+          "nose",
+          "stem",
+          "left curl",
+          "right curl",
+          "left whiskers",
+          "right whiskers"
+        ],
+        "observed_addition": "The nose now connects to a double curve. Three tapered whiskers open out on each cheek.",
+        "instruction_match": "The short upright starts at the nose point and meets the two smiles. Both fans widen toward the oval below the eyes.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "removed_guides": [],
+        "observed_guides": []
+      },
+      {
+        "from_step": 3,
+        "to_step": 4,
+        "observed_present": [
+          "head",
+          "left eye",
+          "right eye",
+          "nose",
+          "stem",
+          "left curl",
+          "right curl",
+          "left whiskers",
+          "right whiskers"
+        ],
+        "observed_addition": "Grainy black eyes and nose contrast with a fringe of pale hatching all around the face.",
+        "instruction_match": "Both upper right eye glints stay white. The fur follows the oval, thickest near the chin, clear of the two mouth curves and whisker roots.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "removed_guides": [],
+        "observed_guides": []
+      }
+    ]
+  }
+}

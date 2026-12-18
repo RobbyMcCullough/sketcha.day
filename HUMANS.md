@@ -1,3 +1,10 @@
+## 2026-12-18 — Daily sketch and doodle lessons
+
+- Codex · Sister sites / sketcha.day · /Users/mybbor/Library/CloudStorage/Dropbox/websites/.sketcha-day-2026-12-18
+- Day 216 · seal-pup-face · scripts/build-tutorials.mjs and lesson-plans/seal-pup-face.json. Owner work preserved in primary checkout.
+- First raster sheet approved with equal padding around each cell. Reviewed all three saved transitions. Teaching 8.8/10. The two eye widths plus the half-width gap beyond them give a useful spacing check. The nose point locates the mouth and each fan starts just outside a curl. Finish 8.5/10. Graphite grain stays visible in the two dark eyes. The broken fur edge reads even at card size and leaves enough white around all six whiskers.
+- Schema v5, readiness and localhost home, library and lesson passed at 1440×1000 and 390×844. Cove was stale and Trends returned 429. Layout 8.5/10. The six whiskers stay legible on the library card and the underline lands on face. See automation memory for push and live checks.
+
 ## 2026-12-17 — Daily sketch and doodle lessons
 
 - Codex · Sister sites / sketcha.day · /Users/mybbor/Library/CloudStorage/Dropbox/websites/.sketcha-day-2026-12-17
