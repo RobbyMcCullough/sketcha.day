@@ -1,3 +1,11 @@
+## 2026-12-19 — Daily sketch and doodle lessons
+
+- Codex · Sister sites / sketcha.day · /Users/mybbor/Library/CloudStorage/Dropbox/websites/.sketcha-day-2026-12-19
+- Day 217 · winter-sunset · scripts/build-tutorials.mjs and lesson-plans/winter-sunset.json. Original checkout and pending draft preserved.
+- Reviewed all three saved transitions. Teaching 8.7/10. Each bank stops just outside the disk. Stacking the short marks between those stops produces a narrow reflection without a guide. The two wider fields of ripples take blue cleanly. Finish 8.6/10. Orange loops give the sun a dense center. The light broken strokes against blue make the water distinct from the softer sky even at thumbnail size.
+- Layout 8.6/10 at 1440×1000 and 390×844. First sheet passed. The orange path reads even in the library thumbnail. The hero underline follows sunset.
+- Schema v5 and readiness passed. Cove returned 404 for the lesson, so used localhost for home, library and tutorial. Trends returned 429. See automation memory for deployment verification.
+
 ## 2026-12-18 — Daily sketch and doodle lessons
 
 - Codex · Sister sites / sketcha.day · /Users/mybbor/Library/CloudStorage/Dropbox/websites/.sketcha-day-2026-12-18

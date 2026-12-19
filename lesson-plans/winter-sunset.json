@@ -1,0 +1,207 @@
+{
+  "schema_version": 5,
+  "slug": "winter-sunset",
+  "finished": "assets/winter-sunset-finished-v1.jpg",
+  "drawing_mode": "direct",
+  "first_step_test": "One level stroke sets the waterline. Its midpoint tells you where to float a circle without touching the line.",
+  "source": {
+    "type": "generated-raster-master",
+    "notes": "Graphite and colored pencil raster in drafts/winter-sunset/sheet.png. Pad all four square cells by 30 pixels on each side."
+  },
+  "temporary_guides": [],
+  "final_elements": [
+    {
+      "name": "horizon",
+      "introduced_by_step": 1,
+      "description": "Straight horizontal stroke across the middle"
+    },
+    {
+      "name": "sun",
+      "introduced_by_step": 1,
+      "description": "Full low circle centered just above the water"
+    },
+    {
+      "name": "left bank",
+      "introduced_by_step": 2,
+      "description": "Left slope meets water before the sun"
+    },
+    {
+      "name": "right bank",
+      "introduced_by_step": 2,
+      "description": "Separate right slope descends toward the left"
+    },
+    {
+      "name": "reflection",
+      "introduced_by_step": 3,
+      "description": "Broken stack of horizontal dashes below sun"
+    },
+    {
+      "name": "left ripples",
+      "introduced_by_step": 3,
+      "description": "Level strokes left of reflected light"
+    },
+    {
+      "name": "right ripples",
+      "introduced_by_step": 3,
+      "description": "Level strokes right of reflected light"
+    }
+  ],
+  "frames": [
+    {
+      "step": 1,
+      "asset": "assets/winter-sunset-step-1.jpg",
+      "step_name": "Set the sun low",
+      "visible_job": "Place the sun above the lake horizon.",
+      "instruction": "Pull a level line just below the middle of the page, stopping short of both edges. Above its midpoint draw a circle about a fifth as wide as the line. Leave a thin strip of sky between the circle and the water.",
+      "adds": [
+        "horizon",
+        "sun"
+      ],
+      "introduces": [
+        "horizon",
+        "sun"
+      ],
+      "requires_prior_elements": []
+    },
+    {
+      "step": 2,
+      "asset": "assets/winter-sunset-step-2.jpg",
+      "step_name": "Slope the banks",
+      "visible_job": "Frame the sun between two snowy hills.",
+      "instruction": "Start half a sun’s height above the left end of the line and roll a low hill down to the water just left of the sun. From the same height above the right end, slope another hill inward to meet the line on the other side. Keep a clear channel under the sun.",
+      "adds": [
+        "left bank",
+        "right bank"
+      ],
+      "introduces": [
+        "left bank",
+        "right bank"
+      ],
+      "requires_prior_elements": [
+        "horizon",
+        "sun"
+      ]
+    },
+    {
+      "step": 3,
+      "asset": "assets/winter-sunset-step-3.jpg",
+      "step_name": "Break up the reflection",
+      "visible_job": "Build a broken column of ripples below the sun.",
+      "instruction": "Directly below the sun, stack short horizontal strokes down the lake. Vary their lengths and leave slivers of paper between them. Scatter a few longer ripples to either side, keeping them level with the horizon.",
+      "adds": [
+        "reflection",
+        "left ripples",
+        "right ripples"
+      ],
+      "introduces": [
+        "reflection",
+        "left ripples",
+        "right ripples"
+      ],
+      "requires_prior_elements": [
+        "horizon",
+        "sun",
+        "left bank",
+        "right bank"
+      ]
+    }
+  ],
+  "final_step": {
+    "asset": "assets/winter-sunset-finished-v1.jpg",
+    "step_name": "Catch the last light",
+    "visible_job": "Layer warm pencil on sun and reflection and cool hatching on banks and water.",
+    "instruction": "Fill the sun with small orange loops. Sweep peach strokes across the sky, pressing harder near the sun. Trace the broken stack in orange. Run blue along the banks and shade the lower slopes. Carry the blue across the water from both sides, lifting as you reach the orange. Leave paper showing for snow and glints of light.",
+    "adds": [
+      "Layer warm pencil on sun and reflection and cool hatching on banks and water."
+    ],
+    "introduces": [],
+    "requires_prior_elements": [
+      "horizon",
+      "sun",
+      "left bank",
+      "right bank",
+      "reflection",
+      "left ripples",
+      "right ripples"
+    ],
+    "allowed_changes": [
+      "Layer warm pencil on sun and reflection and cool hatching on banks and water."
+    ]
+  },
+  "visual_review": {
+    "status": "approved",
+    "teaching_score": 8.7,
+    "finished_art_score": 8.6,
+    "first_step_observation": "The strip of white under the circle is visible at step size. Five sun widths fit across the line so I can judge the diameter by eye.",
+    "draw_through_observation": "Each bank stops just outside the disk. Stacking the short marks between those stops produces a narrow reflection without a guide. The two wider fields of ripples take blue cleanly.",
+    "finished_art_observation": "Orange loops give the sun a dense center. The light broken strokes against blue make the water distinct from the softer sky even at thumbnail size.",
+    "contract_sha256": "31616cf9e41d58c6387be6a88938f7c9d3b86c1885d9adbe357074da09b4a34a",
+    "asset_sha256": {
+      "assets/winter-sunset-step-1.jpg": "efbe0e2032ceeca3dcf22f167b959f22c3721322ec4e57eb1b9458dfae216380",
+      "assets/winter-sunset-step-2.jpg": "fad11c07f826a033647d58e04cc9e795faf5cd40e7ca0500e5ab52f69e833744",
+      "assets/winter-sunset-step-3.jpg": "1b363e1e55de3ac4b6b616ae80ac73d15dc5db03e4eae35d3c41fc3954a9e760",
+      "assets/winter-sunset-finished-v1.jpg": "1cbb253e4d5c0d8b94a37b9825506cdc44e1350e709515e06b4b835745a0b09f"
+    },
+    "transitions": [
+      {
+        "from_step": 1,
+        "to_step": 2,
+        "observed_present": [
+          "horizon",
+          "sun",
+          "left bank",
+          "right bank"
+        ],
+        "observed_addition": "Two slopes drop from about the height of the sun’s center and touch opposite sides of the gap.",
+        "instruction_match": "Half a sun above each line end gives the right rise. The waterline stays continuous below both slopes.",
+        "removed_guides": [],
+        "observed_guides": [],
+        "unexplained_removals": [],
+        "unexplained_moves": []
+      },
+      {
+        "from_step": 2,
+        "to_step": 3,
+        "observed_present": [
+          "horizon",
+          "sun",
+          "left bank",
+          "right bank",
+          "reflection",
+          "left ripples",
+          "right ripples"
+        ],
+        "observed_addition": "An uneven ladder of graphite marks extends straight below the sun, with longer broken lines on both sides.",
+        "instruction_match": "The side strokes stay nearly parallel to the baseline and short strokes leave white slits as instructed.",
+        "removed_guides": [],
+        "observed_guides": [],
+        "unexplained_removals": [],
+        "unexplained_moves": []
+      },
+      {
+        "from_step": 3,
+        "to_step": 4,
+        "observed_present": [
+          "horizon",
+          "sun",
+          "left bank",
+          "right bank",
+          "reflection",
+          "left ripples",
+          "right ripples"
+        ],
+        "observed_addition": "Peach hatching surrounds a dense orange circle. Orange picks out the stacked marks while blue deepens both banks and ripple fields.",
+        "instruction_match": "Blue lifts near the center and the broken orange strokes follow the graphite stack. White paper shows through both slopes.",
+        "removed_guides": [],
+        "observed_guides": [],
+        "unexplained_removals": [],
+        "unexplained_moves": []
+      }
+    ]
+  },
+  "reject_if": [
+    "Sun touches a slope or changes height",
+    "Water texture missing before color",
+    "New trees or other objects at the finish"
+  ]
+}
