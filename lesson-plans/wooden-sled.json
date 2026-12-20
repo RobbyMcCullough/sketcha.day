@@ -1,0 +1,212 @@
+{
+  "schema_version": 5,
+  "slug": "wooden-sled",
+  "finished": "assets/wooden-sled-finished-v1.jpg",
+  "drawing_mode": "direct",
+  "first_step_test": "A long horizontal stroke bends up like a J on its side. A second pass follows the first so only one curve needs judging.",
+  "source": {
+    "type": "generated-raster-master",
+    "notes": "Four cumulative cells in drafts/wooden-sled/sheet.png, read across then down. Square cells centered with white padding in padded.png. First sheet retained all contours."
+  },
+  "temporary_guides": [],
+  "final_elements": [
+    {
+      "name": "runner",
+      "introduced_by_step": 1,
+      "description": "A single slim level runner with a high rounded hook on the right"
+    },
+    {
+      "name": "seat",
+      "introduced_by_step": 2,
+      "description": "Long narrow plank above the flat portion of the runner"
+    },
+    {
+      "name": "rear post",
+      "introduced_by_step": 2,
+      "description": "Short upright connecting the left end of the seat to the straight rail"
+    },
+    {
+      "name": "front post",
+      "introduced_by_step": 2,
+      "description": "Matching right upright set back from the curl"
+    },
+    {
+      "name": "rear bolt",
+      "introduced_by_step": 3,
+      "description": "Small round bolt on the plank over the rear post"
+    },
+    {
+      "name": "front bolt",
+      "introduced_by_step": 3,
+      "description": "Round bolt above the front post"
+    },
+    {
+      "name": "grain",
+      "introduced_by_step": 3,
+      "description": "Long broken streaks in the seat bending around the two bolts"
+    },
+    {
+      "name": "shadow",
+      "introduced_by_step": 3,
+      "description": "Short slanting marks directly under the runner"
+    }
+  ],
+  "frames": [
+    {
+      "step": 1,
+      "asset": "assets/wooden-sled-step-1.jpg",
+      "step_name": "Curl the runner",
+      "visible_job": "Double a sideways hook to make one thin runner.",
+      "instruction": "Start at the lower left and draw a long level line to the right. Sweep it up and back a little at the end. Round the tip and follow the curve back to the left, keeping the strip narrow. Close the heel.",
+      "adds": [
+        "runner"
+      ],
+      "introduces": [
+        "runner"
+      ],
+      "requires_prior_elements": []
+    },
+    {
+      "step": 2,
+      "asset": "assets/wooden-sled-step-2.jpg",
+      "step_name": "Bridge the gap",
+      "visible_job": "Rest a flat seat on two short posts above the straight stretch.",
+      "instruction": "Above the flat stretch draw a long thin rectangle for the seat. Stop before the curl. A little way in from each end, draw a pair of vertical lines from the seat down to the top of the runner.",
+      "adds": [
+        "seat",
+        "rear post",
+        "front post"
+      ],
+      "introduces": [
+        "seat",
+        "rear post",
+        "front post"
+      ],
+      "requires_prior_elements": [
+        "runner"
+      ]
+    },
+    {
+      "step": 3,
+      "asset": "assets/wooden-sled-step-3.jpg",
+      "step_name": "Pin the seat in place",
+      "visible_job": "Locate two bolts and carry wood grain along the plank.",
+      "instruction": "On the plank, center a small circle above each post. Run a few broken, wavy lines lengthwise along the board for wood grain, curving around both bolts. Add a patch of short diagonal pencil strokes just under the runner.",
+      "adds": [
+        "rear bolt",
+        "front bolt",
+        "grain",
+        "shadow"
+      ],
+      "introduces": [
+        "rear bolt",
+        "front bolt",
+        "grain",
+        "shadow"
+      ],
+      "requires_prior_elements": [
+        "runner",
+        "seat",
+        "rear post",
+        "front post"
+      ]
+    }
+  ],
+  "final_step": {
+    "step": 4,
+    "asset": "assets/wooden-sled-finished-v1.jpg",
+    "step_name": "Wax the red runner",
+    "visible_job": "Layer scarlet along the curve and ochre along the wood.",
+    "instruction": "Pull red pencil along the runner and up around the bend. Shade the wood with ochre, following the grain. Press a little harder under the seat. Darken the bolts and soften the graphite shadow with the side of your pencil.",
+    "adds": [
+      "Layer scarlet along the curve and ochre along the wood."
+    ],
+    "introduces": [],
+    "requires_prior_elements": [
+      "runner",
+      "seat",
+      "rear post",
+      "front post",
+      "rear bolt",
+      "front bolt",
+      "grain",
+      "shadow"
+    ],
+    "allowed_changes": [
+      "Layer scarlet along the curve and ochre along the wood."
+    ]
+  },
+  "visual_review": {
+    "status": "approved",
+    "teaching_score": 8.6,
+    "finished_art_score": 8.3,
+    "first_step_observation": "One thin pencil strip runs level from the round left heel into the high right curl. The white inside stays nearly the same width through the bend.",
+    "draw_through_observation": "The flat part of the runner gives the seat its length. Two pairs of uprights leave similar overhangs and show exactly where each bolt goes. No erasing or guides needed.",
+    "finished_art_observation": "The red follows the turn all the way to its blunt tip. Long ochre strokes show the looping grain between two dark bolt heads, and a narrow graphite shadow holds the slim profile down.",
+    "contract_sha256": "fbbfa5d13500cd886c428199ee22f05ad3f44ceeb8da787dbf404c479a30b0f8",
+    "asset_sha256": {
+      "assets/wooden-sled-step-1.jpg": "e312f82fae706fad948f328fc9be2e5c94d7edb0e2494edd72b01d3912a66663",
+      "assets/wooden-sled-step-2.jpg": "4d509e7454f01a6e2803df5483d96a1212ba7cc9b3f8fa8433c7158f2913d548",
+      "assets/wooden-sled-step-3.jpg": "e2f9060cb5c113f2a687abd895ff760e184ee6434e9134c0f575153441c28cc8",
+      "assets/wooden-sled-finished-v1.jpg": "0fd2e86dbced75da97ec3a68eb3d84aafe5dca0d5780d44d0a56beb0ebfe5495"
+    },
+    "transitions": [
+      {
+        "from_step": 1,
+        "to_step": 2,
+        "observed_present": [
+          "runner",
+          "seat",
+          "rear post",
+          "front post"
+        ],
+        "observed_addition": "One narrow seat and two posts now span the straight rail.",
+        "instruction_match": "Both posts stop on the top edge of the runner. The right end of the plank stops short of the raised hook and the heel stays rounded.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "removed_guides": [],
+        "observed_guides": []
+      },
+      {
+        "from_step": 2,
+        "to_step": 3,
+        "observed_present": [
+          "runner",
+          "seat",
+          "rear post",
+          "front post",
+          "rear bolt",
+          "front bolt",
+          "grain",
+          "shadow"
+        ],
+        "observed_addition": "Two graphite circles, wavy grain and a strip of diagonal hatching give the plain frame weight.",
+        "instruction_match": "Each circle lines up above its own post. The grain bends around them and the hatching sits under the rail, clear of the open space below the seat.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "removed_guides": [],
+        "observed_guides": []
+      },
+      {
+        "from_step": 3,
+        "to_step": 4,
+        "observed_present": [
+          "runner",
+          "seat",
+          "rear post",
+          "front post",
+          "rear bolt",
+          "front bolt",
+          "grain",
+          "shadow"
+        ],
+        "observed_addition": "Red runs up the full bend and ochre separates the wood from the runner. The shadow is darker at contact.",
+        "instruction_match": "The pencil changes direction on the posts. Grain remains visible around both dark bolt heads, and red stops at the top edge beneath each post.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "removed_guides": [],
+        "observed_guides": []
+      }
+    ]
+  }
+}

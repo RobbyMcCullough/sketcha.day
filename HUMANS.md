@@ -1,3 +1,11 @@
+## 2026-12-20 — Daily sketch and doodle lessons
+
+- Codex · Sister sites / sketcha.day · /Users/mybbor/Library/CloudStorage/Dropbox/websites/.sketcha-day-2026-12-20
+- Day 218 · wooden-sled · scripts/build-tutorials.mjs and lesson-plans/wooden-sled.json. First raster sheet passed. Original checkout and pending work preserved.
+- Reviewed three saved transitions. Teaching 8.6/10. The flat part of the runner gives the seat its length. Two pairs of uprights leave similar overhangs and show exactly where each bolt goes. No erasing or guides needed. Finish 8.3/10. The red follows the turn all the way to its blunt tip. Long ochre strokes show the looping grain between two dark bolt heads, and a narrow graphite shadow holds the slim profile down.
+- Layout at 1440×1000 and 390×844 scored 8.4/10. The underline sits under sled. The long side view leaves extra white space, but the red curl and both posts stay distinct in the library.
+- Schema v5, readiness and local home, library and tutorial checks passed. Trends returned 429 and Cove returned 404 for the lesson. Used the isolated localhost preview. See the run log for deployment verification.
+
 ## 2026-12-19 — Daily sketch and doodle lessons
 
 - Codex · Sister sites / sketcha.day · /Users/mybbor/Library/CloudStorage/Dropbox/websites/.sketcha-day-2026-12-19
