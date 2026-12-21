@@ -1,0 +1,225 @@
+{
+  "schema_version": 5,
+  "slug": "cardinal-head",
+  "finished": "assets/cardinal-head-finished-v1.jpg",
+  "drawing_mode": "direct",
+  "first_step_test": "A short triangle with one inside stroke is enough to set the angle of the face. Its two back corners anchor the next curves.",
+  "source": {
+    "type": "generated-raster-master",
+    "notes": "Four cumulative cells read across then down in drafts/cardinal-head/sheet.png. Square white margins in padded.png."
+  },
+  "temporary_guides": [],
+  "final_elements": [
+    {
+      "name": "beak",
+      "introduced_by_step": 1,
+      "description": "Stout left-pointing wedge with a bowed base"
+    },
+    {
+      "name": "seam",
+      "introduced_by_step": 1,
+      "description": "One stroke joining tip to base"
+    },
+    {
+      "name": "crest",
+      "introduced_by_step": 2,
+      "description": "Forehead rises to a swept point above the bill"
+    },
+    {
+      "name": "nape",
+      "introduced_by_step": 2,
+      "description": "Back of head curves down behind the crest"
+    },
+    {
+      "name": "breast",
+      "introduced_by_step": 2,
+      "description": "Short front contour descends from the lower bill"
+    },
+    {
+      "name": "eye",
+      "introduced_by_step": 3,
+      "description": "One round dark eye behind the bill"
+    },
+    {
+      "name": "glint",
+      "introduced_by_step": 3,
+      "description": "Tiny white spot inside the eye"
+    },
+    {
+      "name": "eye rim",
+      "description": "Narrow pale ring around the dark eye",
+      "introduced_by_step": 3
+    },
+    {
+      "name": "mask",
+      "introduced_by_step": 3,
+      "description": "Feathery border wrapping around eye and tapering below bill"
+    }
+  ],
+  "frames": [
+    {
+      "step": 1,
+      "step_name": "Split the beak",
+      "visible_job": "Set the bill at the left and separate its halves.",
+      "instruction": "Halfway down the left side of the page, draw a short triangle pointing left. Bow the right edge out, tucking it in a little near the top. From the tip, sweep a line slightly uphill to the right edge.",
+      "adds": [
+        "beak",
+        "seam"
+      ],
+      "introduces": [
+        "beak",
+        "seam"
+      ],
+      "requires_prior_elements": [],
+      "asset": "assets/cardinal-head-step-1.jpg"
+    },
+    {
+      "step": 2,
+      "step_name": "Sweep up the crest",
+      "visible_job": "Extend the two back corners into a head in profile.",
+      "instruction": "From just behind the top of the beak, curve up and sweep right to a high point. Zigzag down and left a little, then bow out to the right for the nape. Under the beak, pull a loose S down for the breast. Leave the bottom open.",
+      "adds": [
+        "crest",
+        "nape",
+        "breast"
+      ],
+      "introduces": [
+        "crest",
+        "nape",
+        "breast"
+      ],
+      "requires_prior_elements": [
+        "beak",
+        "seam"
+      ],
+      "asset": "assets/cardinal-head-step-2.jpg"
+    },
+    {
+      "step": 3,
+      "step_name": "Map the mask",
+      "visible_job": "Place one eye and carry the face patch down the throat.",
+      "instruction": "A little to the right of the beak, level with its top, draw a small circle. Shade around a white dot and leave a pale rim. Flick short strokes from the top of the beak over and past the eye. Angle them back under the eye and down to a point on the throat.",
+      "adds": [
+        "eye",
+        "glint",
+        "mask",
+        "eye rim"
+      ],
+      "introduces": [
+        "eye",
+        "glint",
+        "mask",
+        "eye rim"
+      ],
+      "requires_prior_elements": [
+        "beak",
+        "seam",
+        "crest",
+        "nape",
+        "breast"
+      ],
+      "asset": "assets/cardinal-head-step-3.jpg"
+    }
+  ],
+  "final_step": {
+    "step": 4,
+    "step_name": "Feather in the red",
+    "visible_job": "Shade the mask and sweep red over the crest and neck.",
+    "instruction": "Shade the mask with graphite, keeping the eye rim light. Color both halves of the beak orange. Flick scarlet up the crest, out toward the nape and down the breast. Lift off sooner with each stroke as the neck fades into the paper.",
+    "adds": [
+      "Shade the mask and sweep red over the crest and neck."
+    ],
+    "introduces": [],
+    "requires_prior_elements": [
+      "beak",
+      "seam",
+      "crest",
+      "nape",
+      "breast",
+      "eye",
+      "glint",
+      "mask",
+      "eye rim"
+    ],
+    "asset": "assets/cardinal-head-finished-v1.jpg",
+    "allowed_changes": [
+      "Shade the mask and sweep red over the crest and neck."
+    ]
+  },
+  "visual_review": {
+    "status": "approved",
+    "teaching_score": 8.7,
+    "finished_art_score": 8.9,
+    "first_step_observation": "A single wedge sits left of center. The bowed back edge dips in near the top and the split climbs gently from the left tip. Both corners are easy to find.",
+    "draw_through_observation": "The bill gives the forehead and chest separate starting points. Its width sets the distance to the eye. Following the broken line behind that eye down to the throat makes the dark patch easy to place.",
+    "finished_art_observation": "The orange bill stands clear of the charcoal patch. A slim paper ring picks out the eye and scarlet flicks fan out from the cheek, fading at the open breast without a hard cutoff.",
+    "contract_sha256": "14b1172c73827713b20518c719b6ee39629cd07953742315b54ed9d2baac961c",
+    "asset_sha256": {
+      "assets/cardinal-head-step-1.jpg": "6953c532ab12d61cf3b4c0c8e691d235a2c1774918562bb22d0599b443ac8afa",
+      "assets/cardinal-head-step-2.jpg": "3c0c6398c0214fb8f154bbb6a85f9fe1708dd09fac793572c5f9dd0a6737a39d",
+      "assets/cardinal-head-step-3.jpg": "b1c7323e3080dc91d577516e2e6f488f671fab2f7098230cf6a570ccf6747953",
+      "assets/cardinal-head-finished-v1.jpg": "0cf593f8ba7358756356c9c18bec7ed5339144e4be15c516614603fb03b3449d"
+    },
+    "transitions": [
+      {
+        "from_step": 1,
+        "to_step": 2,
+        "observed_present": [
+          "beak",
+          "seam",
+          "crest",
+          "nape",
+          "breast"
+        ],
+        "observed_addition": "The upper root now leads into a tall swept crest and rounded nape. A second curve drops below the bill.",
+        "instruction_match": "The split stays in the wedge. The small zigzags turn left below the peak before the nape turns outward. The breast ends well below the nape.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "removed_guides": [],
+        "observed_guides": []
+      },
+      {
+        "from_step": 2,
+        "to_step": 3,
+        "observed_present": [
+          "beak",
+          "seam",
+          "crest",
+          "nape",
+          "breast",
+          "eye",
+          "glint",
+          "eye rim",
+          "mask"
+        ],
+        "observed_addition": "One dark eye, a pinpoint of light and a thin rim sit inside a broken tapering mask.",
+        "instruction_match": "The pupil sits about half a bill width behind the beak. Short slants go past the eye and return below it to the front of the throat. The crest and open neck stay intact.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "removed_guides": [],
+        "observed_guides": []
+      },
+      {
+        "from_step": 3,
+        "to_step": 4,
+        "observed_present": [
+          "beak",
+          "seam",
+          "crest",
+          "nape",
+          "breast",
+          "eye",
+          "glint",
+          "eye rim",
+          "mask"
+        ],
+        "observed_addition": "Scarlet strokes spread over the crown and neck, graphite fills the jagged patch and orange fills both bill halves.",
+        "instruction_match": "The dark seam still reaches the point. The eye ring and glint stay pale as the mask darkens. Red follows the crest tips and lifts away down the breast.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "removed_guides": [],
+        "observed_guides": []
+      }
+    ]
+  }
+}

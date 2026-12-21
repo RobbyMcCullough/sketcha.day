@@ -1,3 +1,11 @@
+## 2026-12-21 — Daily sketch and doodle lessons
+
+- Codex · Sister sites / sketcha.day · /Users/mybbor/Library/CloudStorage/Dropbox/websites/.sketcha-day-2026-12-21
+- Day 219 · cardinal-head · scripts/build-tutorials.mjs and lesson-plans/cardinal-head.json. First raster sheet approved with square padding. Preserved owner changes and pending work in the primary folder.
+- Reviewed all three saved transitions. Teaching 8.7/10. The bill gives the forehead and chest separate starting points. Its width sets the distance to the eye. Following the broken line behind that eye down to the throat makes the dark patch easy to place. Finish 8.9/10. The orange bill stands clear of the charcoal patch. A slim paper ring picks out the eye and scarlet flicks fan out from the cheek, fading at the open breast without a hard cutoff.
+- Home, library and tutorial layout at 1440×1000 and 390×844 scored 8.6/10. The red crest stays clear of the tape. The single line headline underlines head and the fine bill remains visible against the step grid.
+- Schema v5 and readiness passed. Trends returned 429. Both Cove libraries were stale and new pages returned 404, so QA used isolated localhost previews. See the December 21 automation log for deployment and recovery checks.
+
 ## 2026-12-20 — Daily sketch and doodle lessons
 
 - Codex · Sister sites / sketcha.day · /Users/mybbor/Library/CloudStorage/Dropbox/websites/.sketcha-day-2026-12-20
