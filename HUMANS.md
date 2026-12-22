@@ -1,3 +1,11 @@
+## 2026-12-22 — Daily sketch and doodle lessons
+
+- Codex · Sister sites / sketcha.day · /Users/mybbor/Library/CloudStorage/Dropbox/websites/.sketcha-day-2026-12-22
+- Day 220 · poinsettia · scripts/build-tutorials.mjs and lesson-plans/poinsettia.json. First sheet approved. Step 2 clarifies where both side bracts meet the upright bract.
+- Reviewed all three saved transitions. Teaching 8.7/10. The short fork under the cluster gives both lower bracts a starting point. Three spaces between the five points make the back layer easy to place without erasing a line. Finish 8.9/10. Dark red folds radiate from six gold circles. Light streaks along the sides and forest green tips behind the red keep the layers distinct at card size.
+- Schema v5 and readiness passed. Cove served older files. Local home, library and tutorial reviewed at 1440×1000 and 390×844. Layout 8.7/10. The title fits on one line and the eight tips stay clear of the tape. Fine veins remain visible in the step grid.
+- Owner edits and pending drafts preserved in the primary checkout. See the daily automation log for deployment and production checks.
+
 ## 2026-12-21 — Daily sketch and doodle lessons
 
 - Codex · Sister sites / sketcha.day · /Users/mybbor/Library/CloudStorage/Dropbox/websites/.sketcha-day-2026-12-21

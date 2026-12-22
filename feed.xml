@@ -6,7 +6,15 @@
     <atom:link href="https://sketcha.day/feed.xml" rel="self" type="application/rss+xml" />
     <description>Daily sketch lessons that build drawing confidence through small, repeatable pencil practice.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 21 Dec 2026 19:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 19:00:00 GMT</lastBuildDate>
+    <item>
+      <title>How to draw a poinsettia</title>
+      <link>https://sketcha.day/tutorials/poinsettia.html</link>
+      <guid isPermaLink="true">https://sketcha.day/tutorials/poinsettia.html</guid>
+      <pubDate>Tue, 22 Dec 2026 19:00:00 GMT</pubDate>
+      <description>Learn how to draw a poinsettia with five red bracts and three green leaves. Use a clock face to space the points and colored pencil to show each fold.</description>
+      <media:content url="https://sketcha.day/assets/poinsettia-finished-v1.jpg" medium="image" />
+    </item>
     <item>
       <title>How to draw a cardinal head</title>
       <link>https://sketcha.day/tutorials/cardinal-head.html</link>

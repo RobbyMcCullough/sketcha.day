@@ -1,0 +1,249 @@
+{
+  "schema_version": 5,
+  "slug": "poinsettia",
+  "finished": "assets/poinsettia-finished-v1.jpg",
+  "drawing_mode": "direct",
+  "first_step_test": "A small bunch of circles gives the two curves of the first pointed bract a common base. Its length sets the radius of the bloom.",
+  "source": {
+    "type": "generated-raster-master",
+    "notes": "Four cumulative raster panels read across then down in drafts/poinsettia/sheet.png."
+  },
+  "temporary_guides": [],
+  "final_elements": [
+    {
+      "name": "center",
+      "description": "One middle circle ringed by five smaller blooms",
+      "introduced_by_step": 1
+    },
+    {
+      "name": "top",
+      "description": "Upright pointed bract above the buds",
+      "introduced_by_step": 1
+    },
+    {
+      "name": "right",
+      "description": "Front bract toward two o’clock",
+      "introduced_by_step": 2
+    },
+    {
+      "name": "lower right",
+      "description": "Front bract toward five o’clock",
+      "introduced_by_step": 2
+    },
+    {
+      "name": "lower left",
+      "description": "Front bract toward seven o’clock",
+      "introduced_by_step": 2
+    },
+    {
+      "name": "left",
+      "description": "Front bract toward ten o’clock",
+      "introduced_by_step": 2
+    },
+    {
+      "name": "upper left leaf",
+      "description": "Leaf behind the upper left gap",
+      "introduced_by_step": 3
+    },
+    {
+      "name": "upper right leaf",
+      "description": "Leaf behind the upper right gap",
+      "introduced_by_step": 3
+    },
+    {
+      "name": "lower leaf",
+      "description": "Leaf between the lower bracts",
+      "introduced_by_step": 3
+    },
+    {
+      "name": "veins",
+      "description": "Central lines running toward all eight points",
+      "introduced_by_step": 3
+    },
+    {
+      "name": "shared edge",
+      "description": "Short vertical join between the two bottom bracts",
+      "introduced_by_step": 2
+    }
+  ],
+  "frames": [
+    {
+      "step": 1,
+      "step_name": "Set the first point",
+      "visible_job": "Build a vertical point above a tight cluster.",
+      "instruction": "In the middle of your page, draw one tiny circle with five more around it. From this cluster, bow a line left and back to a tip near the top of the page. Curve down the other side to the circles. Give both edges a little wave.",
+      "adds": [
+        "center",
+        "top"
+      ],
+      "introduces": [
+        "center",
+        "top"
+      ],
+      "requires_prior_elements": [],
+      "asset": "assets/poinsettia-step-1.jpg"
+    },
+    {
+      "step": 2,
+      "step_name": "Fan out four more",
+      "visible_job": "Space four pointed bracts like the arms of a star.",
+      "instruction": "Imagine the first tip at twelve on a clock. Sweep out from the cluster to two and back to the edge of the upright bract. Repeat toward ten. For the two lower points, draw a short line down from the cluster. From its end, curve out to five and back to the right bract. Repeat toward seven on the left.",
+      "adds": [
+        "right",
+        "lower right",
+        "lower left",
+        "left",
+        "shared edge"
+      ],
+      "introduces": [
+        "right",
+        "lower right",
+        "lower left",
+        "left",
+        "shared edge"
+      ],
+      "requires_prior_elements": [
+        "center",
+        "top"
+      ],
+      "asset": "assets/poinsettia-step-2.jpg"
+    },
+    {
+      "step": 3,
+      "step_name": "Tuck leaves behind",
+      "visible_job": "Fit three leaves into gaps and show the direction of each fold.",
+      "instruction": "In each gap beside the top point, start on one edge, sweep to a tip and curve back to the next edge. Fit a third leaf between the bottom two points. Draw a fine vein down the middle of each of the eight shapes, starting at the base and stopping just shy of the tip.",
+      "adds": [
+        "upper left leaf",
+        "upper right leaf",
+        "lower leaf",
+        "veins"
+      ],
+      "introduces": [
+        "upper left leaf",
+        "upper right leaf",
+        "lower leaf",
+        "veins"
+      ],
+      "requires_prior_elements": [
+        "center",
+        "top",
+        "right",
+        "lower right",
+        "lower left",
+        "left",
+        "shared edge"
+      ],
+      "asset": "assets/poinsettia-step-3.jpg"
+    }
+  ],
+  "final_step": {
+    "step": 4,
+    "step_name": "Shade from the folds",
+    "visible_job": "Layer scarlet and green pencil around the existing veins and yellow in the center.",
+    "instruction": "Color the little circles gold. Sweep scarlet from the veins out across the five front bracts. Press harder near the center and lighten up toward the tips. Shade the three back leaves green, darkest where they slip behind the red.",
+    "adds": [
+      "Layer scarlet and green pencil around the existing veins and yellow in the center."
+    ],
+    "introduces": [],
+    "requires_prior_elements": [
+      "center",
+      "top",
+      "right",
+      "lower right",
+      "lower left",
+      "left",
+      "upper left leaf",
+      "upper right leaf",
+      "lower leaf",
+      "veins",
+      "shared edge"
+    ],
+    "asset": "assets/poinsettia-finished-v1.jpg",
+    "allowed_changes": [
+      "Layer scarlet and green pencil around the existing veins and yellow in the center."
+    ]
+  },
+  "visual_review": {
+    "status": "approved",
+    "teaching_score": 8.7,
+    "finished_art_score": 8.9,
+    "first_step_observation": "The ring of five circles around one middle circle sits at page center. Two wavy edges rise about five cluster widths and meet in a single point.",
+    "draw_through_observation": "The short fork under the cluster gives both lower bracts a starting point. Three spaces between the five points make the back layer easy to place without erasing a line.",
+    "finished_art_observation": "Dark red folds radiate from six gold circles. Light streaks along the sides and forest green tips behind the red keep the layers distinct at card size.",
+    "contract_sha256": "533d8dfccdf1f0863b437199e704a46c7e0e0f3b9fd5b85c9b57b5108c13819d",
+    "asset_sha256": {
+      "assets/poinsettia-step-1.jpg": "7c60b561c851120792ed7a70c30402ee8f4a59dc97fca9316e4d975b3a942ec5",
+      "assets/poinsettia-step-2.jpg": "c73283cdc5e8c1a7c87ebaff50561cd0fa6a3a0a3297ae6b6b4d3c503e546c0f",
+      "assets/poinsettia-step-3.jpg": "088250f949d20371c047cfbaac0755f5d45770d14ed2f319d5c6f9c5270ec459",
+      "assets/poinsettia-finished-v1.jpg": "021318dc70569b35c0b83627b587fe41afd917ab623eb16544710a934599312e"
+    },
+    "transitions": [
+      {
+        "from_step": 1,
+        "to_step": 2,
+        "observed_present": [
+          "center",
+          "top",
+          "right",
+          "lower right",
+          "lower left",
+          "left",
+          "shared edge"
+        ],
+        "observed_addition": "Four more wavy points fill the sides and bottom. A short join runs down from the lowest circles.",
+        "instruction_match": "The side curves stop on the upright bract. Both lower curves start at the fork and meet the side bracts. All six circles and the first tip are intact.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "removed_guides": [],
+        "observed_guides": []
+      },
+      {
+        "from_step": 2,
+        "to_step": 3,
+        "observed_present": [
+          "center",
+          "top",
+          "right",
+          "lower right",
+          "lower left",
+          "left",
+          "shared edge",
+          "upper left leaf",
+          "upper right leaf",
+          "lower leaf",
+          "veins"
+        ],
+        "observed_addition": "Two short tips peek out beside the upright bract and a third points down. Eight veins follow the long axes.",
+        "instruction_match": "The new curves end at the five front outlines. The lower vein continues the shared edge while the other front veins start on the cluster.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "removed_guides": [],
+        "observed_guides": []
+      },
+      {
+        "from_step": 3,
+        "to_step": 4,
+        "observed_present": [
+          "center",
+          "top",
+          "right",
+          "lower right",
+          "lower left",
+          "left",
+          "shared edge",
+          "upper left leaf",
+          "upper right leaf",
+          "lower leaf",
+          "veins"
+        ],
+        "observed_addition": "Scarlet sweeps outward from deep red folds, green fills the three tucked tips and all six circles turn gold.",
+        "instruction_match": "The dark inner strokes follow all eight veins. The fork is still visible above the bottom green tip and the upper leaves stop at the red edges.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "removed_guides": [],
+        "observed_guides": []
+      }
+    ]
+  }
+}
