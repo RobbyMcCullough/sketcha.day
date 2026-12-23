@@ -1,0 +1,192 @@
+{
+  "schema_version": 5,
+  "slug": "yule-log-cake",
+  "finished": "assets/yule-log-cake-finished-v1.jpg",
+  "drawing_mode": "direct",
+  "first_step_test": "A single upright oval left of center gives the learner both the height and the two starting points for the long edges.",
+  "source": {
+    "type": "generated-raster-master",
+    "notes": "First sheet had only a single spiral line. Repaired both lower panels with imagegen. Saved sheet.png and padded.png under drafts/yule-log-cake with the first attempt in rejected-progressions. All cells padded alike."
+  },
+  "temporary_guides": [],
+  "final_elements": [
+    {
+      "name": "cut end",
+      "introduced_by_step": 1,
+      "description": "An upright oval about half again as tall as wide, below and left of center."
+    },
+    {
+      "name": "top edge",
+      "introduced_by_step": 2,
+      "description": "Upper tangent climbing gently to the right."
+    },
+    {
+      "name": "base",
+      "introduced_by_step": 2,
+      "description": "Lower tangent running up to the right."
+    },
+    {
+      "name": "back curve",
+      "introduced_by_step": 2,
+      "description": "Rounded far end joining both long edges."
+    },
+    {
+      "name": "cream spiral",
+      "introduced_by_step": 3,
+      "description": "A narrow double spiral inside the cut end."
+    },
+    {
+      "name": "frosting grooves",
+      "introduced_by_step": 3,
+      "description": "Broken wavy strokes following the length of the cake."
+    }
+  ],
+  "frames": [
+    {
+      "step": 1,
+      "step_name": "Draw the cut end",
+      "visible_job": "Set one upright oval in the lower left half.",
+      "instruction": "On the left side of your page, a little below halfway, draw an upright oval about half as tall as your drawing space. Make it about two thirds as wide as it is tall. Save most of the space on the right.",
+      "adds": [
+        "cut end"
+      ],
+      "introduces": [
+        "cut end"
+      ],
+      "requires_prior_elements": [],
+      "asset": "assets/yule-log-cake-step-1.jpg"
+    },
+    {
+      "step": 2,
+      "step_name": "Roll the cake back",
+      "visible_job": "Extend two sloping edges and round off the back.",
+      "instruction": "From the top of the oval, slope a line up to the right for nearly two oval widths. From the bottom, draw a second line that climbs a little more steeply. Join the far ends with a curve that bows out to the right.",
+      "adds": [
+        "top edge",
+        "base",
+        "back curve"
+      ],
+      "introduces": [
+        "top edge",
+        "base",
+        "back curve"
+      ],
+      "requires_prior_elements": [
+        "cut end"
+      ],
+      "asset": "assets/yule-log-cake-step-2.jpg"
+    },
+    {
+      "step": 3,
+      "step_name": "Swirl the cream",
+      "visible_job": "Coil a double line on the cut face and pull long ridges along the side.",
+      "instruction": "From the center of the oval, curl up and around, widening each turn until you reach the lower left. Double back close to that line to make a ribbon of cream. On the side of the cake, pull broken, wavy lines toward the back, following the slope of the long edges.",
+      "adds": [
+        "cream spiral",
+        "frosting grooves"
+      ],
+      "introduces": [
+        "cream spiral",
+        "frosting grooves"
+      ],
+      "requires_prior_elements": [
+        "cut end",
+        "top edge",
+        "base",
+        "back curve"
+      ],
+      "asset": "assets/yule-log-cake-step-3.jpg"
+    }
+  ],
+  "final_step": {
+    "step": 4,
+    "step_name": "Shade the chocolate",
+    "visible_job": "Layer brown pencil around the pale coil and into the frosting grooves.",
+    "instruction": "Leave the cream white and shade the cake around it warm brown. Run dark brown along the grooves, then tilt the pencil to sweep lighter strokes across the ridges. Press hardest along the base.",
+    "adds": [
+      "Layer brown pencil around the pale coil and into the frosting grooves."
+    ],
+    "introduces": [],
+    "requires_prior_elements": [
+      "cut end",
+      "top edge",
+      "base",
+      "back curve",
+      "cream spiral",
+      "frosting grooves"
+    ],
+    "asset": "assets/yule-log-cake-finished-v1.jpg",
+    "allowed_changes": [
+      "Layer brown pencil around the pale coil and into the frosting grooves."
+    ]
+  },
+  "visual_review": {
+    "status": "approved",
+    "teaching_score": 8.5,
+    "finished_art_score": 8.8,
+    "first_step_observation": "One upright oval fills a little under half the height. Its center is about a quarter of the way across the page, leaving the right side free.",
+    "draw_through_observation": "The shallower top edge and steeper base make the far end smaller. The double line finishes at the lower left so the reader can see exactly which strip to leave white.",
+    "finished_art_observation": "The pale coil stays legible inside the dark front rim at thumbnail size. Broken chestnut strokes catch the light above each dark furrow, with the deepest brown along the bottom.",
+    "contract_sha256": "07601ea2eb7e4f1c242c7c568a6e5178b3e4f2377ac4aaa3a0af0d24ab80e180",
+    "asset_sha256": {
+      "assets/yule-log-cake-step-1.jpg": "95ac8e63c2782a96966f3f03d3367e971cfbb9da910e1bd9172af1a16530c6f8",
+      "assets/yule-log-cake-step-2.jpg": "e08c420a0b04020dd4f64da79e0c0803eb121c19c475ce7b7d1b0b50cd42601e",
+      "assets/yule-log-cake-step-3.jpg": "466279e825ac0ade1ed4e82105edadcb55d2cd88107a813c1da281c7be5557e7",
+      "assets/yule-log-cake-finished-v1.jpg": "1e08497d6946bccca2dd3a59599f1d47e8db0816af4d25378799ee8a8bd41d10"
+    },
+    "transitions": [
+      {
+        "from_step": 1,
+        "to_step": 2,
+        "observed_present": [
+          "cut end",
+          "top edge",
+          "base",
+          "back curve"
+        ],
+        "observed_addition": "Two rising lines and a rounded right turn give the blank oval depth.",
+        "instruction_match": "Both starts touch the ends of the original oval. The lower stroke climbs faster, narrowing the gap toward the back.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "removed_guides": [],
+        "observed_guides": []
+      },
+      {
+        "from_step": 2,
+        "to_step": 3,
+        "observed_present": [
+          "cut end",
+          "top edge",
+          "base",
+          "back curve",
+          "cream spiral",
+          "frosting grooves"
+        ],
+        "observed_addition": "A paired curl now fills the near face. Broken slanting waves run along the side.",
+        "instruction_match": "The tighter return line leaves room between turns. The waves follow the long edges without crossing the oval or the curved back.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "removed_guides": [],
+        "observed_guides": []
+      },
+      {
+        "from_step": 3,
+        "to_step": 4,
+        "observed_present": [
+          "cut end",
+          "top edge",
+          "base",
+          "back curve",
+          "cream spiral",
+          "frosting grooves"
+        ],
+        "observed_addition": "Brown fills the wide spaces between the turns and deepens along the waves and lower edge.",
+        "instruction_match": "The white ribbon still curls from the same central hook to the lower left. Pencil strokes merge along the original grooves and stop at the round back.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "removed_guides": [],
+        "observed_guides": []
+      }
+    ]
+  }
+}

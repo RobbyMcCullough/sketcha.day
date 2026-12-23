@@ -1,3 +1,11 @@
+## 2026-12-23 — Daily sketch and doodle lessons
+
+- Codex · Sister sites / sketcha.day · /Users/mybbor/Library/CloudStorage/Dropbox/websites/.sketcha-day-2026-12-23
+- Day 221 · yule-log-cake · scripts/build-tutorials.mjs and lesson-plans/yule-log-cake.json. Rejected the single spiral. Repaired the paired cream edges in both lower panels.
+- Reviewed all three saved transitions. Teaching 8.5/10. The shallower top edge and steeper base make the far end smaller. The double line finishes at the lower left so the reader can see exactly which strip to leave white. Finish 8.8/10. The pale coil stays legible inside the dark front rim at thumbnail size. Broken chestnut strokes catch the light above each dark furrow, with the deepest brown along the bottom.
+- Schema v5, ledger and readiness passed. Cove served an older library and returned 404 for the new lesson. Checked localhost home, library, card link and tutorial at 1440×1000 and 390×844. Layout 8.6/10. Cake is underlined on one line at both sizes. The white spiral remains clear on the library card.
+- Current date only. Private sheets and prompts remain in drafts/yule-log-cake. For deployment proof see the December 23 automation log and the main workflow for this lesson.
+
 ## 2026-12-22 — Daily sketch and doodle lessons
 
 - Codex · Sister sites / sketcha.day · /Users/mybbor/Library/CloudStorage/Dropbox/websites/.sketcha-day-2026-12-22
