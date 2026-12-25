@@ -1,3 +1,11 @@
+## 2026-12-25 — Daily sketch and doodle lessons
+
+- Codex · Sister sites / sketcha.day · /Users/mybbor/Library/CloudStorage/Dropbox/websites/.sketcha-day-2026-12-25
+- Day 223 · snowy-fir-tree · scripts/build-tutorials.mjs and lesson-plans/snowy-fir-tree.json. Four cumulative panels on a single sheet in drafts/snowy-fir-tree/sheet.png. First sheet had an extra central ripple on the second tier. A full edit corrected the count but left the bottom hem too low. Derived panel two from panel three with a targeted raster edit. Superseded sheets in rejected-progressions/.
+- Reviewed all three saved transitions. Teaching 8.7/10. Starting the slopes inside each pair of tips leaves the snow projecting over the next tier. The three jagged pencil bands give the green strokes a clear stopping place. Finish 8.6/10. Broken green strokes fan out below the soft white shelves. The pale blue grain on the right slope and the low rise of snow under the dark trunk keep the silhouette readable at card size.
+- Schema v5, review hashes, ledger and readiness passed. Cove served an older library and a tutorial 404. Localhost home, library, card clicks and tutorial passed at 1440×1000 and 390×844. Layout 8.7/10. Shortened the secondary heading so the last word stays on the same line. All three green fringes remain distinct on the library card.
+- December 25 only. Owner edits preserved. Private sheets and prompts stay in drafts/snowy-fir-tree/. See the December 25 automation log for deployment, IndexNow and recovery results.
+
 ## 2026-12-24 — Daily sketch and doodle lessons
 
 - Codex · Sister sites / sketcha.day · /Users/mybbor/Library/CloudStorage/Dropbox/websites/.sketcha-day-2026-12-24

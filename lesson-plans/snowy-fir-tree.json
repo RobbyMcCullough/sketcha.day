@@ -1,0 +1,210 @@
+{
+  "schema_version": 5,
+  "slug": "snowy-fir-tree",
+  "finished": "assets/snowy-fir-tree-finished-v1.jpg",
+  "drawing_mode": "direct",
+  "first_step_test": "Two slopes meeting at one high tip and a loose wavy base give a beginner the size and center for each larger set of boughs.",
+  "source": {
+    "type": "generated-raster-master",
+    "notes": "Four cumulative panels on a single sheet in drafts/snowy-fir-tree/sheet.png. First sheet had an extra central ripple on the second tier. A full edit corrected the count but left the bottom hem too low. Derived panel two from panel three with a targeted raster edit. Superseded sheets in rejected-progressions/."
+  },
+  "temporary_guides": [],
+  "final_elements": [
+    {
+      "name": "crown",
+      "introduced_by_step": 1,
+      "description": "A small pointed top with a drooping wavy hem."
+    },
+    {
+      "name": "middle boughs",
+      "introduced_by_step": 2,
+      "description": "A wider tier starting inside both crown corners."
+    },
+    {
+      "name": "lower boughs",
+      "introduced_by_step": 2,
+      "description": "The broadest tier emerges below the middle hem."
+    },
+    {
+      "name": "upper fringe",
+      "introduced_by_step": 3,
+      "description": "A narrow jagged edge under the treetop."
+    },
+    {
+      "name": "middle fringe",
+      "introduced_by_step": 3,
+      "description": "Short points below the second wave."
+    },
+    {
+      "name": "lower fringe",
+      "introduced_by_step": 3,
+      "description": "A broader ragged edge under the widest boughs."
+    },
+    {
+      "name": "trunk",
+      "introduced_by_step": 3,
+      "description": "A short graphite trunk beneath the lowest fringe."
+    },
+    {
+      "name": "snowbank",
+      "introduced_by_step": 3,
+      "description": "A low drift meeting the trunk base."
+    }
+  ],
+  "frames": [
+    {
+      "step": 1,
+      "step_name": "Start with the treetop",
+      "instruction": "Near the top center of the page, draw two slopes from one point, down and out like a small tent about a third of the page wide. Round the corners and join them with a loose wave. Leave the lower two thirds of the page free.",
+      "visible_job": "Outline the pointed upper tier alone.",
+      "asset": "assets/snowy-fir-tree-step-1.jpg",
+      "requires_prior_elements": [],
+      "introduces": [
+        "crown"
+      ],
+      "adds": [
+        "crown"
+      ]
+    },
+    {
+      "step": 2,
+      "step_name": "Widen the branches",
+      "instruction": "Start a little way in from each end of the wave. Sweep down and out past the corners, then connect the new tips with another wavy edge. Repeat once more below that edge to make the widest layer.",
+      "visible_job": "Attach two successively wider skirts beneath the crown.",
+      "asset": "assets/snowy-fir-tree-step-2.jpg",
+      "requires_prior_elements": [
+        "crown"
+      ],
+      "introduces": [
+        "middle boughs",
+        "lower boughs"
+      ],
+      "adds": [
+        "middle boughs",
+        "lower boughs"
+      ]
+    },
+    {
+      "step": 3,
+      "step_name": "Let the needles peek out",
+      "instruction": "Just below each wavy edge, draw a narrow fringe of uneven points. Start and end a little inside the outer tips. Under the lowest fringe, drop two short lines for the trunk. Shade between them with graphite and curve a low snowbank around the base.",
+      "visible_job": "Tuck three jagged fringes below the rounded snow and plant the trunk.",
+      "asset": "assets/snowy-fir-tree-step-3.jpg",
+      "requires_prior_elements": [
+        "crown",
+        "middle boughs",
+        "lower boughs"
+      ],
+      "introduces": [
+        "upper fringe",
+        "middle fringe",
+        "lower fringe",
+        "trunk",
+        "snowbank"
+      ],
+      "adds": [
+        "upper fringe",
+        "middle fringe",
+        "lower fringe",
+        "trunk",
+        "snowbank"
+      ]
+    }
+  ],
+  "final_step": {
+    "step": 4,
+    "step_name": "Shade beneath the snow",
+    "instruction": "Flick dark green pencil down and out from each wavy edge to the points below. Deepen the graphite on the trunk. Skim pale blue along the snowy slopes, just above the waves and across the mound. Leave most of the snow white.",
+    "visible_job": "Build evergreen hatching and cool snow shadows inside the existing outlines.",
+    "asset": "assets/snowy-fir-tree-finished-v1.jpg",
+    "requires_prior_elements": [
+      "crown",
+      "middle boughs",
+      "lower boughs",
+      "upper fringe",
+      "middle fringe",
+      "lower fringe",
+      "trunk",
+      "snowbank"
+    ],
+    "introduces": [],
+    "adds": [
+      "Build evergreen hatching and cool snow shadows inside the existing outlines."
+    ],
+    "allowed_changes": [
+      "Build evergreen hatching and cool snow shadows inside the existing outlines."
+    ]
+  },
+  "visual_review": {
+    "teaching_score": 8.7,
+    "finished_art_score": 8.6,
+    "first_step_observation": "The point sits on the centerline above two rounded corners. Its wavy base spans a third of the square, with twice the height of the crown still free below.",
+    "draw_through_observation": "Starting the slopes inside each pair of tips leaves the snow projecting over the next tier. The three jagged pencil bands give the green strokes a clear stopping place.",
+    "finished_art_observation": "Broken green strokes fan out below the soft white shelves. The pale blue grain on the right slope and the low rise of snow under the dark trunk keep the silhouette readable at card size.",
+    "transitions": [
+      {
+        "from_step": 1,
+        "to_step": 2,
+        "observed_present": [
+          "crown",
+          "middle boughs",
+          "lower boughs"
+        ],
+        "observed_addition": "Two flared layers step out beneath the little tent, each wider than the last.",
+        "instruction_match": "The new slopes start inside the rounded corners, leaving both ends of each upper wave visible.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "removed_guides": [],
+        "observed_guides": []
+      },
+      {
+        "from_step": 2,
+        "to_step": 3,
+        "observed_present": [
+          "crown",
+          "middle boughs",
+          "lower boughs",
+          "upper fringe",
+          "middle fringe",
+          "lower fringe",
+          "trunk",
+          "snowbank"
+        ],
+        "observed_addition": "A pointed fringe follows each of the three rounded hems. Short graphite sides meet the low mound under the middle of the tree.",
+        "instruction_match": "The points hang below the waves, preserving the two broad dips in the middle layer. The narrow trunk fits directly below the apex.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "removed_guides": [],
+        "observed_guides": []
+      },
+      {
+        "from_step": 3,
+        "to_step": 4,
+        "observed_present": [
+          "crown",
+          "middle boughs",
+          "lower boughs",
+          "upper fringe",
+          "middle fringe",
+          "lower fringe",
+          "trunk",
+          "snowbank"
+        ],
+        "observed_addition": "Dark evergreen hatching fills the three fringes, the short trunk darkens and blue glances across the slopes and bank.",
+        "instruction_match": "The green strokes run from the curved edges toward the points. White remains dominant above each band and the blue fades before the middle of each shelf.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "removed_guides": [],
+        "observed_guides": []
+      }
+    ],
+    "status": "approved",
+    "contract_sha256": "b98941a24a28376c70f51af036f9152c73feb5790e8917801c5cb2be6fead55d",
+    "asset_sha256": {
+      "assets/snowy-fir-tree-step-1.jpg": "4e1cf9d083d8d56efea2000d1ac552dd35cb26d4753af5dad63f49be12ac97c4",
+      "assets/snowy-fir-tree-step-2.jpg": "8e094007b3fe57277d3b1c1d4e9fcbc8b23365cc1a42a64aca52237c221da649",
+      "assets/snowy-fir-tree-step-3.jpg": "abc11c107437f125fdc1e48a144919050a703970f8432612cdb9df756f24da70",
+      "assets/snowy-fir-tree-finished-v1.jpg": "483c3b2ded9deb565f9fa7bdeb85fa233f699bc233bbc00e0c3ce113ec485eea"
+    }
+  }
+}
