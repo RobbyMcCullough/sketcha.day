@@ -6,7 +6,15 @@
     <atom:link href="https://sketcha.day/feed.xml" rel="self" type="application/rss+xml" />
     <description>Daily sketch lessons that build drawing confidence through small, repeatable pencil practice.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 23 Dec 2026 19:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 19:00:00 GMT</lastBuildDate>
+    <item>
+      <title>How to draw a ribbon bow</title>
+      <link>https://sketcha.day/tutorials/ribbon-bow.html</link>
+      <guid isPermaLink="true">https://sketcha.day/tutorials/ribbon-bow.html</guid>
+      <pubDate>Thu, 24 Dec 2026 19:00:00 GMT</pubDate>
+      <description>Learn how to draw a ribbon bow with two loops and forked tails. Use the knot to measure the curves and shade red satin with colored pencil.</description>
+      <media:content url="https://sketcha.day/assets/ribbon-bow-finished-v1.jpg" medium="image" />
+    </item>
     <item>
       <title>How to draw a Yule log cake</title>
       <link>https://sketcha.day/tutorials/yule-log-cake.html</link>

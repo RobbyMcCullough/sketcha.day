@@ -1,0 +1,212 @@
+{
+  "schema_version": 5,
+  "slug": "ribbon-bow",
+  "finished": "assets/ribbon-bow-finished-v1.jpg",
+  "drawing_mode": "direct",
+  "first_step_test": "One soft square above center gives all four loop joins and sets the unit of measure for the two sides.",
+  "source": {
+    "type": "generated-raster-master",
+    "notes": "Handmade media on a generated 2 by 2 raster sheet. Private original in drafts/ribbon-bow/sheet.png. No overlap erasures."
+  },
+  "temporary_guides": [],
+  "final_elements": [
+    {
+      "name": "knot",
+      "description": "Small rounded square just above center.",
+      "introduced_by_step": 1
+    },
+    {
+      "name": "left loop",
+      "description": "Flared lobe between the two left corners.",
+      "introduced_by_step": 2
+    },
+    {
+      "name": "right loop",
+      "description": "Flared lobe between the two right corners.",
+      "introduced_by_step": 2
+    },
+    {
+      "name": "left fold",
+      "description": "Curved crease inside the left loop near the knot.",
+      "introduced_by_step": 2
+    },
+    {
+      "name": "right fold",
+      "description": "Curved crease inside the right loop near the knot.",
+      "introduced_by_step": 2
+    },
+    {
+      "name": "left tail",
+      "description": "Left strip touches the underside of the bow.",
+      "introduced_by_step": 3
+    },
+    {
+      "name": "left notch",
+      "description": "Two tips at the end of the left strip.",
+      "introduced_by_step": 3
+    },
+    {
+      "name": "right tail",
+      "description": "Right strip sweeps away from the left under the bow.",
+      "introduced_by_step": 3
+    },
+    {
+      "name": "right notch",
+      "description": "Inward V between the two right tips.",
+      "introduced_by_step": 3
+    }
+  ],
+  "frames": [
+    {
+      "step_name": "Start with the knot",
+      "instruction": "A little above the center of your page, draw a small square with rounded corners. Leave room for nearly three more squares on either side.",
+      "visible_job": "Place one rounded square for the knot.",
+      "adds": [
+        "knot"
+      ],
+      "introduces": [
+        "knot"
+      ],
+      "step": 1,
+      "asset": "assets/ribbon-bow-step-1.jpg"
+    },
+    {
+      "step_name": "Open the loops",
+      "instruction": "Sweep up and left from the top left corner of the knot, rising a knot height. Round the far end about two and a half knot widths out. Dip just below the knot and curve back to its lower left side. Repeat on the right. Inside each loop, draw a crease from low on the knot, curving up and fading halfway across.",
+      "visible_job": "Attach two flared loops and show where the fabric turns.",
+      "adds": [
+        "left loop",
+        "right loop",
+        "left fold",
+        "right fold"
+      ],
+      "introduces": [
+        "left loop",
+        "right loop",
+        "left fold",
+        "right fold"
+      ],
+      "step": 2,
+      "asset": "assets/ribbon-bow-step-2.jpg"
+    },
+    {
+      "step_name": "Snip the tails",
+      "instruction": "From the middle of the knot’s bottom edge, swing down two and a half knot heights and left one width. Go up and left, then down and left to cut a V. Curve back up to the underside of the left loop, close to the knot. Repeat on the right, leaving a wedge of paper between the tails.",
+      "visible_job": "Hang two forked strips behind the loops.",
+      "adds": [
+        "left tail",
+        "left notch",
+        "right tail",
+        "right notch"
+      ],
+      "introduces": [
+        "left tail",
+        "left notch",
+        "right tail",
+        "right notch"
+      ],
+      "step": 3,
+      "asset": "assets/ribbon-bow-step-3.jpg"
+    }
+  ],
+  "final_step": {
+    "step_name": "Catch the light",
+    "instruction": "Sweep scarlet pencil along each loop and down the tails. Curve shorter strokes over the knot. Press a dark red pencil into the folds and just below the loops, then ease off as the ribbon opens out.",
+    "visible_job": "Shade the established bow in scarlet with dark red folds and broken paper highlights.",
+    "adds": [
+      "Shade the established bow in scarlet with dark red folds and broken paper highlights."
+    ],
+    "introduces": [],
+    "asset": "assets/ribbon-bow-finished-v1.jpg",
+    "requires_prior_elements": [
+      "knot",
+      "left loop",
+      "right loop",
+      "left fold",
+      "right fold",
+      "left tail",
+      "left notch",
+      "right tail",
+      "right notch"
+    ],
+    "allowed_changes": [
+      "Shade the established bow in scarlet with dark red folds and broken paper highlights."
+    ]
+  },
+  "visual_review": {
+    "status": "approved",
+    "teaching_score": 8.8,
+    "finished_art_score": 8.9,
+    "first_step_observation": "The only mark is a rounded graphite square slightly above halfway. Its width fits a little over twice in the space on either side.",
+    "draw_through_observation": "Using the knot to measure both loops also locates the ends of the hanging strips. The two sharp inner tips hang lower than the outer tips, just as the short second cut suggests.",
+    "finished_art_observation": "Grain shows through the scarlet. The dark red underneath both creases and the broken light across the tops make the loops turn toward the viewer.",
+    "transitions": [
+      {
+        "from_step": 1,
+        "to_step": 2,
+        "observed_present": [
+          "knot",
+          "left loop",
+          "left fold",
+          "right loop",
+          "right fold"
+        ],
+        "observed_addition": "Two broad lobes rise above the small square. A fine curved crease tapers out inside each lobe.",
+        "instruction_match": "Both loops rise about a knot height. The lower returns land just below the creases, leaving the knot intact.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "removed_guides": [],
+        "observed_guides": []
+      },
+      {
+        "from_step": 2,
+        "to_step": 3,
+        "observed_present": [
+          "knot",
+          "left loop",
+          "left fold",
+          "right loop",
+          "right fold",
+          "left tail",
+          "left notch",
+          "right tail",
+          "right notch"
+        ],
+        "observed_addition": "Two strips fan down from the base of the knot, with a sharp inward cut in each hem.",
+        "instruction_match": "Following each inner edge down first puts the long points next to the triangular gap. The outer edges stop under the existing loops.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "removed_guides": [],
+        "observed_guides": []
+      },
+      {
+        "from_step": 3,
+        "to_step": 4,
+        "observed_present": [
+          "knot",
+          "left loop",
+          "left fold",
+          "right loop",
+          "right fold",
+          "left tail",
+          "left notch",
+          "right tail",
+          "right notch"
+        ],
+        "observed_addition": "Scarlet fills the four ribbon shapes and the knot. Dark red builds along the two creases and the roots of the tails.",
+        "instruction_match": "Light pressure across both bulges leaves bright pencil grain. Neither V closes up and the graphite seams stay legible beneath the red.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "removed_guides": [],
+        "observed_guides": []
+      }
+    ],
+    "contract_sha256": "204ba1963c38abec3746dea3f037340997b973f3aec65340a1c82b6ab06a0b8f",
+    "asset_sha256": {
+      "assets/ribbon-bow-step-1.jpg": "e275c787157ddd8c5d8cb9b09fa3b5f8f15aedab32026599b9cf7d43804dae94",
+      "assets/ribbon-bow-step-2.jpg": "e3456a983ab40fd35c63f8c11537e0ad892e2a6c847c376ee4b165bf06163bd2",
+      "assets/ribbon-bow-step-3.jpg": "09bbfc6edd5c984d637e13ee4637ddcb9139155ba4dd518531f861c3d8417556",
+      "assets/ribbon-bow-finished-v1.jpg": "bbd1df38a0174606522be5ec5dd81066353b282164ea476d858ed8bef89d4803"
+    }
+  }
+}

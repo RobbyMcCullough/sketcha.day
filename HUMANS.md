@@ -1,3 +1,11 @@
+## 2026-12-24 — Daily sketch and doodle lessons
+
+- Codex · Sister sites / sketcha.day · /Users/mybbor/Library/CloudStorage/Dropbox/websites/.sketcha-day-2026-12-24
+- Day 222 · ribbon-bow · scripts/build-tutorials.mjs and lesson-plans/ribbon-bow.json. First sheet approved. The narrow fold on each side starts above the lower loop edge.
+- Reviewed all three saved transitions. Teaching 8.8/10. Using the knot to measure both loops also locates the ends of the hanging strips. The two sharp inner tips hang lower than the outer tips, just as the short second cut suggests. Finish 8.9/10. Grain shows through the scarlet. The dark red underneath both creases and the broken light across the tops make the loops turn toward the viewer.
+- Schema v5, hashes, ledger and readiness passed. Cove served a stale library and a 404 for the tutorial. Checked localhost home, library, card click and tutorial at 1440×1000 and 390×844. Layout 8.8/10. The one-line heading underlines “bow”. The two notches stay clear even at card size.
+- December 24 only. Private sheets and prompts in drafts/ribbon-bow. See the December 24 automation log for deployment and IndexNow results. Primary checkout and pending owner work preserved.
+
 ## 2026-12-23 — Daily sketch and doodle lessons
 
 - Codex · Sister sites / sketcha.day · /Users/mybbor/Library/CloudStorage/Dropbox/websites/.sketcha-day-2026-12-23
