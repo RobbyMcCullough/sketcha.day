@@ -1,3 +1,10 @@
+## 2026-12-26 — Daily sketch and doodle lessons
+
+- Codex · Sister sites / sketcha.day · /Users/mybbor/Library/CloudStorage/Dropbox/websites/.sketcha-day-2026-12-26
+- Day 224 · snow-shovel · scripts/build-tutorials.mjs and lesson-plans/snow-shovel.json. Private raster source in drafts/snow-shovel/sheet.png. Added 64 pixels of white space around each square cell for export.
+- The first sheet passed. Teaching 8.6/10. The shoulder sets the direction of the shaft, then the center rib locates its two neighbors. Finish 8.5/10. Red pencil grain and a sliver of light along each rib separate them from the blade. The dark grip stays open. Layout 8.6/10. The underlined shovel and diagonal tool fit cleanly at both widths.
+- Reviewed all three saved transitions through color. Schema v5, hashes and readiness passed. Cove was unreachable. Checked home, library and tutorial at 1440×1000 and 390×844 on loopback, including all images and card links. Daily pair only. Primary checkout edits preserved. Deployment evidence belongs to the December 26 automation run.
+
 ## 2026-12-25 — Daily sketch and doodle lessons
 
 - Codex · Sister sites / sketcha.day · /Users/mybbor/Library/CloudStorage/Dropbox/websites/.sketcha-day-2026-12-25

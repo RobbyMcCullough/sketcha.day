@@ -1,0 +1,211 @@
+{
+  "schema_version": 5,
+  "slug": "snow-shovel",
+  "finished": "assets/snow-shovel-finished-v1.jpg",
+  "drawing_mode": "direct",
+  "first_step_test": "A single broad scoop fits in the lower left. Its sloping top edge sets the angle for both the cutting edge and the long handle.",
+  "source": {
+    "type": "generated-raster-master",
+    "notes": "Four cumulative quadrants of drafts/snow-shovel/sheet.png, read across each row. White padding of 64 pixels per side around each square cell before export."
+  },
+  "temporary_guides": [],
+  "final_elements": [
+    {
+      "name": "blade",
+      "introduced_by_step": 1,
+      "description": "Broad trapezoid with a longer cutting edge below the rounded shoulders."
+    },
+    {
+      "name": "shaft",
+      "introduced_by_step": 2,
+      "description": "Two parallel lines meet the center of the blade shoulder."
+    },
+    {
+      "name": "grip",
+      "introduced_by_step": 2,
+      "description": "Flared grip closes across the upper end of the shaft."
+    },
+    {
+      "name": "opening",
+      "introduced_by_step": 2,
+      "description": "Rounded triangular hole inside the flared grip."
+    },
+    {
+      "name": "strip",
+      "introduced_by_step": 3,
+      "description": "Narrow cutting strip follows the broad bottom edge."
+    },
+    {
+      "name": "middle rib",
+      "introduced_by_step": 3,
+      "description": "Long narrow round-ended rib below the shaft."
+    },
+    {
+      "name": "left rib",
+      "introduced_by_step": 3,
+      "description": "One rib between the center rib and the left side."
+    },
+    {
+      "name": "right rib",
+      "introduced_by_step": 3,
+      "description": "One rib between the center rib and the right side."
+    }
+  ],
+  "frames": [
+    {
+      "step": 1,
+      "asset": "assets/snow-shovel-step-1.jpg",
+      "step_name": "Tilt the scoop",
+      "visible_job": "Place the broad flared blade on a diagonal.",
+      "instruction": "In the lower left of the page, draw a line about a third of the page wide sloping down to the right. Round both ends into sides that reach down and left, spreading a little as they go. Join them with a longer straight edge parallel to the first.",
+      "adds": [
+        "blade"
+      ],
+      "introduces": [
+        "blade"
+      ],
+      "requires_prior_elements": []
+    },
+    {
+      "step": 2,
+      "asset": "assets/snow-shovel-step-2.jpg",
+      "step_name": "Reach for the grip",
+      "visible_job": "Build a long shaft and a hollow grip on the same diagonal.",
+      "instruction": "From the middle of the short edge, pull two close parallel lines up and right, about one and a half blade lengths. Flare their ends apart and join them across the top with rounded corners. Inside the grip, draw a smaller triangle with soft corners and its tip facing the shaft.",
+      "adds": [
+        "shaft",
+        "grip",
+        "opening"
+      ],
+      "introduces": [
+        "shaft",
+        "grip",
+        "opening"
+      ],
+      "requires_prior_elements": [
+        "blade"
+      ]
+    },
+    {
+      "step": 3,
+      "asset": "assets/snow-shovel-step-3.jpg",
+      "step_name": "Rib the blade",
+      "visible_job": "Divide off the cutting strip and run three ribs down the scoop.",
+      "instruction": "Draw a line just inside the long edge to make a narrow strip. In the middle of the blade, draw a long skinny loop with rounded ends pointing from the shaft toward the strip. Add one on each side, fanning them out slightly. Leave a gap above the strip.",
+      "adds": [
+        "strip",
+        "middle rib",
+        "left rib",
+        "right rib"
+      ],
+      "introduces": [
+        "strip",
+        "middle rib",
+        "left rib",
+        "right rib"
+      ],
+      "requires_prior_elements": [
+        "blade",
+        "shaft",
+        "grip",
+        "opening"
+      ]
+    }
+  ],
+  "final_step": {
+    "asset": "assets/snow-shovel-finished-v1.jpg",
+    "step_name": "Catch light on the ridges",
+    "visible_job": "Shade the existing blade red, the shaft ochre and the grip and lip graphite.",
+    "instruction": "Sweep red pencil down the blade alongside the ribs. Press harder on one side of each rib and leave a streak of light on the other. Run ochre along the shaft up to the flare. Shade the grip dark and the cutting strip silver gray with graphite. Keep the opening white.",
+    "adds": [
+      "Shade the existing blade red, the shaft ochre and the grip and lip graphite."
+    ],
+    "introduces": [],
+    "allowed_changes": [
+      "Shade the existing blade red, the shaft ochre and the grip and lip graphite."
+    ],
+    "requires_prior_elements": [
+      "blade",
+      "shaft",
+      "grip",
+      "opening",
+      "strip",
+      "middle rib",
+      "left rib",
+      "right rib"
+    ]
+  },
+  "visual_review": {
+    "teaching_score": 8.6,
+    "finished_art_score": 8.5,
+    "first_step_observation": "The empty trapezoid sits low on the left. Matching the slant of its two long edges sets the tilt without having to guess where a handle will cross.",
+    "draw_through_observation": "The shoulder locates the shaft, whose direction gives a starting point for the middle groove. The three loops stop clear of the cutting strip. No line has to be rubbed out.",
+    "finished_art_observation": "Broken red hatching catches the grain on both sides of three crisp ribs. The pale wood streak leads to a dark grip with a readable opening even at small size.",
+    "transitions": [
+      {
+        "from_step": 1,
+        "to_step": 2,
+        "observed_present": [
+          "blade",
+          "shaft",
+          "grip",
+          "opening"
+        ],
+        "observed_addition": "A long pair of strokes climbs from the short shoulder to a flaring, hollow triangular handle.",
+        "instruction_match": "The lines meet near the middle of the slope and the smaller triangle points back down the shaft as instructed.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "observed_guides": [],
+        "removed_guides": []
+      },
+      {
+        "from_step": 2,
+        "to_step": 3,
+        "observed_present": [
+          "blade",
+          "shaft",
+          "grip",
+          "opening",
+          "strip",
+          "middle rib",
+          "left rib",
+          "right rib"
+        ],
+        "observed_addition": "A slim strip spans the broad edge and three rounded channels spread slightly across the blank face.",
+        "instruction_match": "The middle loop starts below the shaft. Both neighbors leave the specified sliver of paper above the strip.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "observed_guides": [],
+        "removed_guides": []
+      },
+      {
+        "from_step": 3,
+        "to_step": 4,
+        "observed_present": [
+          "blade",
+          "shaft",
+          "grip",
+          "opening",
+          "strip",
+          "middle rib",
+          "left rib",
+          "right rib"
+        ],
+        "observed_addition": "Red hatching and narrow bright streaks lift all three ribs. The shaft turns ochre and the grip and lip take different values of graphite.",
+        "instruction_match": "The color stops where the grip flares, the triangular opening stays white and the pencil follows the existing long forms.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "observed_guides": [],
+        "removed_guides": []
+      }
+    ],
+    "status": "approved",
+    "asset_sha256": {
+      "assets/snow-shovel-step-1.jpg": "80b26c8d55db5b1c9622e633e63f26d5e83b608892e2940cec676cc6832c9fe8",
+      "assets/snow-shovel-step-2.jpg": "35d2d8ad66672ca8a0c619a472437b32d01fbada25e30fd9641d8165e46d053f",
+      "assets/snow-shovel-step-3.jpg": "310f23ac87795c01f2f8d9fa87ee87c4aa8aed971f4d2c968b788fca09136e65",
+      "assets/snow-shovel-finished-v1.jpg": "4b3a450551a7ab45bba9a14398702ae4f01d62d21aa5b4f95d12b395dc0f5152"
+    },
+    "contract_sha256": "1fa2b5214f8a34e42b8aefc62b75b64a1d41603258ab7f2730193e40f94308c8"
+  }
+}
