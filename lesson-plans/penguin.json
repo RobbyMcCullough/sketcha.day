@@ -1,0 +1,201 @@
+{
+  "schema_version": 5,
+  "slug": "penguin",
+  "finished": "assets/penguin-finished-v1.jpg",
+  "drawing_mode": "direct",
+  "first_step_test": "One upright egg with a broad, slightly flattened base gives the feet a seat and lets the head flow into the back without a neck seam.",
+  "source": {
+    "type": "generated-raster-master",
+    "notes": "First 2 × 2 graphite and colored pencil sheet in drafts/penguin/sheet.png. Each 627 px square has 64 px of white padding on each side before export."
+  },
+  "temporary_guides": [],
+  "final_elements": [
+    {
+      "name": "body",
+      "description": "Single pear-like upright egg, narrower at the crown and broad near the base.",
+      "introduced_by_step": 1
+    },
+    {
+      "name": "beak",
+      "description": "Small triangular wedge projecting left from high on the outline.",
+      "introduced_by_step": 2
+    },
+    {
+      "name": "left foot",
+      "description": "Short flattened loop tucked under the left half of the base.",
+      "introduced_by_step": 2
+    },
+    {
+      "name": "right foot",
+      "description": "A second low loop below the right half, separated from the other foot.",
+      "introduced_by_step": 2
+    },
+    {
+      "name": "eye",
+      "description": "One dark oval with a paper glint above and behind the beak.",
+      "introduced_by_step": 3
+    },
+    {
+      "name": "bib",
+      "description": "A curved edge from below the beak to the base, enclosing the white belly on the left.",
+      "introduced_by_step": 3
+    },
+    {
+      "name": "flipper",
+      "description": "Two curves meet at a low point inside the back, open at the shoulder.",
+      "introduced_by_step": 3
+    }
+  ],
+  "frames": [
+    {
+      "step": 1,
+      "asset": "assets/penguin-step-1.jpg",
+      "step_name": "Round the body",
+      "visible_job": "Draw one tall egg that widens near its base.",
+      "instruction": "Draw a tall egg in the middle of the page, about two thirds of the page high. Start at the round crown, widen both sides low down and flatten the bottom a little as you close the loop.",
+      "adds": [
+        "body"
+      ],
+      "introduces": [
+        "body"
+      ],
+      "requires_prior_elements": []
+    },
+    {
+      "step": 2,
+      "asset": "assets/penguin-step-2.jpg",
+      "step_name": "Set the stance",
+      "visible_job": "Attach one beak and two low feet to the outside.",
+      "instruction": "A quarter of the way down the left edge, draw a small wedge pointing left. Use the egg’s edge as the back of the beak. Hang two low, rounded feet from the base with a little daylight between them.",
+      "adds": [
+        "beak",
+        "left foot",
+        "right foot"
+      ],
+      "introduces": [
+        "beak",
+        "left foot",
+        "right foot"
+      ],
+      "requires_prior_elements": [
+        "body"
+      ]
+    },
+    {
+      "step": 3,
+      "asset": "assets/penguin-step-3.jpg",
+      "step_name": "Shape the white bib",
+      "visible_job": "Mark the eye, the curved belly and the flipper.",
+      "instruction": "Just above and to the right of the beak, darken a small oval around a white speck. From the lower corner of the beak, bow a line right and curl it back to the top of the left foot. For the flipper, draw two curves inside the back that meet in a low point. Leave the top open.",
+      "adds": [
+        "eye",
+        "bib",
+        "flipper"
+      ],
+      "introduces": [
+        "eye",
+        "bib",
+        "flipper"
+      ],
+      "requires_prior_elements": [
+        "body",
+        "beak",
+        "left foot",
+        "right foot"
+      ]
+    }
+  ],
+  "final_step": {
+    "asset": "assets/penguin-finished-v1.jpg",
+    "step_name": "Shade the coat",
+    "visible_job": "Layer graphite over the back and wing, with orange on the beak and feet.",
+    "instruction": "Tilt the 2B to shade the head and back in short overlapping strokes. Leave a pale ring around the eye and the whole bib white. Press harder along the two flipper curves. Color the beak and both feet orange.",
+    "adds": [
+      "Layer graphite over the back and wing, with orange on the beak and feet."
+    ],
+    "introduces": [],
+    "allowed_changes": [
+      "Layer graphite over the back and wing, with orange on the beak and feet."
+    ],
+    "requires_prior_elements": [
+      "body",
+      "beak",
+      "left foot",
+      "right foot",
+      "eye",
+      "bib",
+      "flipper"
+    ]
+  },
+  "visual_review": {
+    "teaching_score": 8.8,
+    "finished_art_score": 8.7,
+    "first_step_observation": "One rounded crown flows into wider sides and a nearly level bottom. The white margin under the egg takes two low feet.",
+    "draw_through_observation": "The outside wedge does double duty. Its bottom corner starts the bib and the near foot gives that long curve a stopping point. The two flipper strokes converge toward the other foot and stay open at the shoulder.",
+    "finished_art_observation": "Short overlapping graphite strokes curve over the crown and darken at the flipper tip. The paper ring keeps the eye legible in the gray, and the beak balances the two bright orange feet.",
+    "transitions": [
+      {
+        "from_step": 1,
+        "to_step": 2,
+        "observed_present": [
+          "body",
+          "beak",
+          "left foot",
+          "right foot"
+        ],
+        "observed_addition": "A left-pointing triangle and two separate flat loops turn the egg into a standing bird.",
+        "instruction_match": "The high left edge closes the wedge and the base closes both feet with a gap between them.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "observed_guides": [],
+        "removed_guides": []
+      },
+      {
+        "from_step": 2,
+        "to_step": 3,
+        "observed_present": [
+          "body",
+          "beak",
+          "left foot",
+          "right foot",
+          "eye",
+          "bib",
+          "flipper"
+        ],
+        "observed_addition": "A tilted eye with a white fleck appears above the beak. A sweeping curve encloses the left belly and two strokes meet low on the right.",
+        "instruction_match": "The bib starts at the lower beak junction and curls back above the left foot. The inner flipper stroke starts higher, leaving the shoulder open.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "observed_guides": [],
+        "removed_guides": []
+      },
+      {
+        "from_step": 3,
+        "to_step": 4,
+        "observed_present": [
+          "body",
+          "beak",
+          "left foot",
+          "right foot",
+          "eye",
+          "bib",
+          "flipper"
+        ],
+        "observed_addition": "Graphite covers the head and back, darkening both sides of the flipper. The wedge and both feet turn orange.",
+        "instruction_match": "The light eye rim and blank bib stay clear as the shading follows the body. The flipper still points down over the right foot.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "observed_guides": [],
+        "removed_guides": []
+      }
+    ],
+    "status": "approved",
+    "asset_sha256": {
+      "assets/penguin-step-1.jpg": "a2fa03b3be5a8df2b43dd356f0c54984d728d567d0b8646bd61425005e58f1f4",
+      "assets/penguin-step-2.jpg": "c78e8393dbc9d546dda084bcd0cf05377a6195cbfb8a59af435d710beafc16f5",
+      "assets/penguin-step-3.jpg": "5a9f53f6c89287a7fd909a0a7b527c08d5f769c63d406cf05370cbbdbc65b181",
+      "assets/penguin-finished-v1.jpg": "aa48e297cc233c6b79d2e46136bb1d65064b4713f4490ef9db45673d8f91ff25"
+    },
+    "contract_sha256": "6b5533cc3cf323be2f23f5ad1d7c84c7782eec68e427e75e4c27006f76612335"
+  }
+}

@@ -6,7 +6,15 @@
     <atom:link href="https://sketcha.day/feed.xml" rel="self" type="application/rss+xml" />
     <description>Daily sketch lessons that build drawing confidence through small, repeatable pencil practice.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 26 Dec 2026 19:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 19:00:00 GMT</lastBuildDate>
+    <item>
+      <title>How to draw a penguin</title>
+      <link>https://sketcha.day/tutorials/penguin.html</link>
+      <guid isPermaLink="true">https://sketcha.day/tutorials/penguin.html</guid>
+      <pubDate>Sun, 27 Dec 2026 19:00:00 GMT</pubDate>
+      <description>Learn how to draw a penguin in profile. Turn an egg shape into a bird with two orange feet, a white bib and a graphite coat.</description>
+      <media:content url="https://sketcha.day/assets/penguin-finished-v1.jpg" medium="image" />
+    </item>
     <item>
       <title>How to draw a snow shovel</title>
       <link>https://sketcha.day/tutorials/snow-shovel.html</link>

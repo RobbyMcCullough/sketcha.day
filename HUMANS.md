@@ -1,3 +1,10 @@
+## 2026-12-27 — Daily sketch and doodle lessons
+
+- Codex · Sister sites / sketcha.day · /Users/mybbor/Library/CloudStorage/Dropbox/websites/.sketcha-day-2026-12-27
+- Day 225 · penguin · scripts/build-tutorials.mjs and lesson-plans/penguin.json. First sheet approved. Private source in drafts/penguin/sheet.png. Each square cell has 64 px of added white margin.
+- Teaching 8.8/10. The lower beak and left foot anchor the white bib. Finish 8.7/10. Layered graphite leaves the eye rim clear above the orange beak. Layout 8.7/10. The underlined subject and the open flipper read well at both sizes.
+- Reviewed each saved pair through the finish. Schema v5 hashes, readiness and 418 URL checks passed. Cove was unreachable. Checked home, library and tutorial on loopback at 1440×1000 and 390×844, including image loads, library card and start links. Primary edits preserved. See the December 27 automation log for production checks.
+
 ## 2026-12-26 — Daily sketch and doodle lessons
 
 - Codex · Sister sites / sketcha.day · /Users/mybbor/Library/CloudStorage/Dropbox/websites/.sketcha-day-2026-12-26
