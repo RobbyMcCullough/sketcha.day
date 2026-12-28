@@ -1,3 +1,10 @@
+## 2026-12-28 — Daily sketch and doodle lessons
+
+- Codex · Sister sites / sketcha.day · /Users/mybbor/Library/CloudStorage/Dropbox/websites/.sketcha-day-2026-12-28
+- Day 226 · snowman · scripts/build-tutorials.mjs and lesson-plans/snowman.json. Private corrected sheet in drafts/snowman/sheet.png. Four square crops, all three saved transitions reviewed.
+- Teaching 8.8/10. The eyes locate the short carrot inside the cheek. Finish 8.4/10. Blue pencil grain rounds both snowballs while the twig forks stay clear. Layout 8.7/10. The single-line subject and both arms fit at each width. Rejected v1 for the nose cutting through the cheek.
+- Schema v5 hashes, readiness and 420 local URL checks passed. Cove was unreachable. Reviewed home, library and tutorial at 1440×1000 and 390×844 on loopback, including the library card and start link. Primary edits preserved. See the December 28 automation log for deployment and recovery checks.
+
 ## 2026-12-27 — Daily sketch and doodle lessons
 
 - Codex · Sister sites / sketcha.day · /Users/mybbor/Library/CloudStorage/Dropbox/websites/.sketcha-day-2026-12-27

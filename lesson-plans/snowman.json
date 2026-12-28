@@ -1,0 +1,246 @@
+{
+  "schema_version": 5,
+  "slug": "snowman",
+  "finished": "assets/snowman-finished-v1.jpg",
+  "drawing_mode": "direct",
+  "first_step_test": "The smaller round head sets the scale. A single wider sweep joins its two lower sides without drawing a hidden line across the chin.",
+  "source": {
+    "type": "generated-raster-master",
+    "notes": "Four cumulative quadrants of drafts/snowman/sheet.png, read across each row. The first sheet in rejected-progressions/v1.png let the carrot cut through the cheek. The revised sheet shortens the carrot to keep the circle whole."
+  },
+  "temporary_guides": [],
+  "final_elements": [
+    {
+      "name": "head",
+      "introduced_by_step": 1,
+      "description": "Round head above the center, with a complete lower arc."
+    },
+    {
+      "name": "body",
+      "introduced_by_step": 1,
+      "description": "Larger ball hanging from the two lower sides of the head."
+    },
+    {
+      "name": "left eye",
+      "introduced_by_step": 2,
+      "description": "Dark pebble on the left half of the face."
+    },
+    {
+      "name": "right eye",
+      "introduced_by_step": 2,
+      "description": "Dark pebble level with the first."
+    },
+    {
+      "name": "carrot",
+      "introduced_by_step": 2,
+      "description": "Tapered nose pointing right between the eyes and smile."
+    },
+    {
+      "name": "smile",
+      "introduced_by_step": 2,
+      "description": "Single upward curling arc below the nose."
+    },
+    {
+      "name": "left arm",
+      "introduced_by_step": 3,
+      "description": "Forked twig reaching up and left from the upper body."
+    },
+    {
+      "name": "right arm",
+      "introduced_by_step": 3,
+      "description": "Forked twig reaching up and right from the upper body."
+    },
+    {
+      "name": "top button",
+      "introduced_by_step": 3,
+      "description": "First coal below the chin."
+    },
+    {
+      "name": "middle button",
+      "introduced_by_step": 3,
+      "description": "Second coal centered below the first."
+    },
+    {
+      "name": "bottom button",
+      "introduced_by_step": 3,
+      "description": "Third coal low on the belly."
+    }
+  ],
+  "frames": [
+    {
+      "step": 1,
+      "asset": "assets/snowman-step-1.jpg",
+      "step_name": "Stack two snowballs",
+      "visible_job": "Connect a round head to a bigger snowball below.",
+      "instruction": "Near the top center of the page, draw a circle about a third of the page wide. Start at seven o’clock on that circle, swing down and left, round the base and come back up to five o’clock. Make the belly about half again as wide as the head.",
+      "adds": [
+        "head",
+        "body"
+      ],
+      "introduces": [
+        "head",
+        "body"
+      ],
+      "requires_prior_elements": []
+    },
+    {
+      "step": 2,
+      "asset": "assets/snowman-step-2.jpg",
+      "step_name": "Give it a grin",
+      "visible_job": "Set two coal eyes, a carrot and a curved smile inside the head.",
+      "instruction": "Just above the middle of the face, draw two dark pebble eyes. Start the carrot halfway between them and a little lower. Round its wide end and taper it to a point under the right eye. Give it a couple of short curved creases. Draw a smile from below one eye to below the other.",
+      "adds": [
+        "left eye",
+        "right eye",
+        "carrot",
+        "smile"
+      ],
+      "introduces": [
+        "left eye",
+        "right eye",
+        "carrot",
+        "smile"
+      ],
+      "requires_prior_elements": [
+        "head",
+        "body"
+      ]
+    },
+    {
+      "step": 3,
+      "asset": "assets/snowman-step-3.jpg",
+      "step_name": "Reach out with twigs",
+      "visible_job": "Add two forked arms and a vertical row of three buttons.",
+      "instruction": "Start each arm where the shoulder begins to round out. Pull a crooked line up and out, then fork the end into a Y. Thicken both twigs. Down the middle of the belly, draw three black buttons with about a button’s width between them.",
+      "adds": [
+        "left arm",
+        "right arm",
+        "top button",
+        "middle button",
+        "bottom button"
+      ],
+      "introduces": [
+        "left arm",
+        "right arm",
+        "top button",
+        "middle button",
+        "bottom button"
+      ],
+      "requires_prior_elements": [
+        "head",
+        "body",
+        "left eye",
+        "right eye",
+        "carrot",
+        "smile"
+      ]
+    }
+  ],
+  "final_step": {
+    "asset": "assets/snowman-finished-v1.jpg",
+    "step_name": "Shade the snow",
+    "visible_job": "Give both snowballs pale blue shadows and fill the carrot with orange pencil.",
+    "instruction": "Use the side of a light blue pencil to shade the lower right curve of each snowball. Press hardest near the edge and ease off toward the middle. Leave the upper left white. Color the carrot orange with short strokes around the creases.",
+    "adds": [
+      "Blue shading and orange pencil inside the existing outlines."
+    ],
+    "introduces": [],
+    "allowed_changes": [
+      "Pale blue shading and orange pencil on the carrot."
+    ],
+    "requires_prior_elements": [
+      "head",
+      "body",
+      "left eye",
+      "right eye",
+      "carrot",
+      "smile",
+      "left arm",
+      "right arm",
+      "top button",
+      "middle button",
+      "bottom button"
+    ]
+  },
+  "visual_review": {
+    "teaching_score": 8.8,
+    "finished_art_score": 8.4,
+    "first_step_observation": "The complete upper loop gives the beginner a clock face. The larger open arc leaves its chin visible and extends equally far on both sides.",
+    "draw_through_observation": "Working down from the two eyes places both the nose and the corners of the smile. Each shoulder is free for its own branch. The chin and round base give a clear axis for spacing the three coals.",
+    "finished_art_observation": "Light blue pencil catches the grain along the right flank and below the smile. The warm short nose separates clearly from the pale cheek. Both twigs have irregular graphite edges and a distinct fork.",
+    "transitions": [
+      {
+        "from_step": 1,
+        "to_step": 2,
+        "observed_present": [
+          "head",
+          "body",
+          "left eye",
+          "right eye",
+          "carrot",
+          "smile"
+        ],
+        "observed_addition": "A pair of pebble eyes, a tapered carrot with short crease marks and a single curved smile fill the empty head.",
+        "instruction_match": "The nose starts between the eyes, stops below the right one and leaves the full cheek intact. The smile sits below both eyes.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "observed_guides": [],
+        "removed_guides": []
+      },
+      {
+        "from_step": 2,
+        "to_step": 3,
+        "observed_present": [
+          "head",
+          "body",
+          "left eye",
+          "right eye",
+          "carrot",
+          "smile",
+          "left arm",
+          "right arm",
+          "top button",
+          "middle button",
+          "bottom button"
+        ],
+        "observed_addition": "Two dark branching twigs extend up from the shoulders. Three round buttons run down the open belly.",
+        "instruction_match": "Each twig forks outside the face. The vertical gaps are close to a button width and the lower ball still joins the same two sides of the head.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "observed_guides": [],
+        "removed_guides": []
+      },
+      {
+        "from_step": 3,
+        "to_step": 4,
+        "observed_present": [
+          "head",
+          "body",
+          "left eye",
+          "right eye",
+          "carrot",
+          "smile",
+          "left arm",
+          "right arm",
+          "top button",
+          "middle button",
+          "bottom button"
+        ],
+        "observed_addition": "Orange pencil fills the carrot and blue crescents fade inward from both lower right curves.",
+        "instruction_match": "The upper left paper stays clear on each ball. The shadow follows the existing chin and leaves both arms and the three buttons readable.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "observed_guides": [],
+        "removed_guides": []
+      }
+    ],
+    "status": "approved",
+    "asset_sha256": {
+      "assets/snowman-step-1.jpg": "fd0bdfbf0eecf0b9a747c1876b865b18ce3b303bb927c0cf3377e3a7f4562942",
+      "assets/snowman-step-2.jpg": "2a54d9fcb50a5fa4b025c959fb91430d725e7f973bb69589f4d7e01262f9455b",
+      "assets/snowman-step-3.jpg": "6389589b17cbee97b2a8a4e88202d97d25bbaee4ac0a0b035ca561a01bdc4ccc",
+      "assets/snowman-finished-v1.jpg": "c5b3bd7da0f1e9859d4647958101c0f2d9ae6abdb4cd928790a1eb557bef9466"
+    },
+    "contract_sha256": "0be409c2bfecd80e37c97381e274b240a97c1da068abd0028e7959600ae41172"
+  }
+}
