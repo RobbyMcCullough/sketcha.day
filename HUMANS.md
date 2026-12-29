@@ -1,3 +1,10 @@
+## 2026-12-29 — Daily sketch and doodle lessons
+
+- Codex · Sister sites / sketcha.day · /Users/mybbor/Library/CloudStorage/Dropbox/websites/.sketcha-day-2026-12-29
+- Day 227 · winter-tree · scripts/build-tutorials.mjs and lesson-plans/winter-tree.json. Private sheet and built-in imagegen prompts in drafts/winter-tree/. Reviewed four saved square crops and all three transitions.
+- Teaching 8.6/10. The initial Y anchors both sets of finer forks. Finish 8.5/10. The orange sun balances the taller right limb above blue snow. Layout 8.7/10. Shortened the lesson section heading for mobile, keeping the hero underline beneath tree.
+- Schema v5 hashes, readiness and 422 URL checks passed. Cove was unavailable. Checked home, library and tutorial at 1440×1000 and 390×844 on loopback, including library and start links. Original edits preserved. See December 29 automation memory for production and recovery results.
+
 ## 2026-12-28 — Daily sketch and doodle lessons
 
 - Codex · Sister sites / sketcha.day · /Users/mybbor/Library/CloudStorage/Dropbox/websites/.sketcha-day-2026-12-28

@@ -1,0 +1,263 @@
+{
+  "schema_version": 5,
+  "slug": "winter-tree",
+  "finished": "assets/winter-tree-finished-v1.jpg",
+  "drawing_mode": "direct",
+  "first_step_test": "One connected Y sets the foot and split. A learner can draw the two arms from the same point before worrying about the smaller forks.",
+  "source": {
+    "type": "generated-raster-master",
+    "notes": "Generated four-panel raster in drafts/winter-tree/sheet.png. Each 627 px square has 54 px of white padding per side. The Y grows into a crown above open space reserved for the sun. No guide removal."
+  },
+  "temporary_guides": [],
+  "final_elements": [
+    {
+      "name": "trunk",
+      "description": "The foot widens below the central split.",
+      "introduced_by_step": 1
+    },
+    {
+      "name": "left limb",
+      "description": "Lower arm angles out to the left of the split.",
+      "introduced_by_step": 1
+    },
+    {
+      "name": "right limb",
+      "description": "Taller arm climbs to the right from the same split.",
+      "introduced_by_step": 1
+    },
+    {
+      "name": "left fork",
+      "description": "One upright and one spreading branch continue the left arm.",
+      "introduced_by_step": 2
+    },
+    {
+      "name": "low left branch",
+      "description": "A short offshoot bends left below the split.",
+      "introduced_by_step": 2
+    },
+    {
+      "name": "right fork",
+      "description": "A tall tip and a spreading branch extend the right arm.",
+      "introduced_by_step": 2
+    },
+    {
+      "name": "low right branch",
+      "description": "The lower offshoot reaches right above the snow.",
+      "introduced_by_step": 2
+    },
+    {
+      "name": "left twigs",
+      "description": "Fine forks fan from the left branches.",
+      "introduced_by_step": 2
+    },
+    {
+      "name": "right twigs",
+      "description": "Thin tips fork along the right branches.",
+      "introduced_by_step": 2
+    },
+    {
+      "name": "left bank",
+      "description": "Snow runs left from the foot.",
+      "introduced_by_step": 3
+    },
+    {
+      "name": "right bank",
+      "description": "A second snow line runs right from the foot.",
+      "introduced_by_step": 3
+    },
+    {
+      "name": "sun",
+      "description": "Small circle in open air below the left branches.",
+      "introduced_by_step": 3
+    }
+  ],
+  "frames": [
+    {
+      "asset": "assets/winter-tree-step-1.jpg",
+      "step_name": "Start with a fork",
+      "instruction": "Start near the bottom center and draw a slightly crooked Y. Put the fork halfway up the page and reach a little higher on the right. Thicken the trunk with long pencil strokes, spreading them at the foot and tapering them to points along the arms.",
+      "visible_job": "Set the flared trunk and two limbs of a bare Y.",
+      "adds": [
+        "trunk",
+        "left limb",
+        "right limb"
+      ],
+      "introduces": [
+        "trunk",
+        "left limb",
+        "right limb"
+      ],
+      "requires_prior_elements": [],
+      "step": 1
+    },
+    {
+      "asset": "assets/winter-tree-step-2.jpg",
+      "step_name": "Branch out",
+      "instruction": "Extend each arm into two thinner branches, one rising and one reaching out. At the bend below each split, send a short branch out to the side. Divide the ends into crooked little Ys. Leave a wide gap between the two halves of the crown.",
+      "visible_job": "Divide the limbs into a more open crown.",
+      "adds": [
+        "left fork",
+        "low left branch",
+        "right fork",
+        "low right branch",
+        "left twigs",
+        "right twigs"
+      ],
+      "introduces": [
+        "left fork",
+        "low left branch",
+        "right fork",
+        "low right branch",
+        "left twigs",
+        "right twigs"
+      ],
+      "requires_prior_elements": [
+        "trunk",
+        "left limb",
+        "right limb"
+      ],
+      "step": 2
+    },
+    {
+      "asset": "assets/winter-tree-step-3.jpg",
+      "step_name": "Set the winter sun",
+      "instruction": "From each side of the trunk’s foot, sweep a low hill out toward the edge of the page. Lightly draw a circle about as wide as the trunk above the left hill. Set it halfway between the hill and the lowest twigs.",
+      "visible_job": "Add a broken snow line and a low disc of sun.",
+      "adds": [
+        "left bank",
+        "right bank",
+        "sun"
+      ],
+      "introduces": [
+        "left bank",
+        "right bank",
+        "sun"
+      ],
+      "requires_prior_elements": [
+        "trunk",
+        "left limb",
+        "right limb",
+        "left fork",
+        "low left branch",
+        "right fork",
+        "low right branch",
+        "left twigs",
+        "right twigs"
+      ],
+      "step": 3
+    }
+  ],
+  "final_step": {
+    "asset": "assets/winter-tree-finished-v1.jpg",
+    "step_name": "Catch the last light",
+    "instruction": "Follow the bends of the trunk with a soft pencil, pressing hardest at the fork and along the sides. Ease up as you reach the twigs. Color right over the sun’s faint edge with orange. Skim pale blue strokes below both hills and across the foot of the tree.",
+    "visible_job": "Shade the bark, warm the sun and cool the snow.",
+    "adds": [
+      "Shade the bark, warm the sun and cool the snow."
+    ],
+    "introduces": [],
+    "requires_prior_elements": [
+      "trunk",
+      "left limb",
+      "right limb",
+      "left fork",
+      "low left branch",
+      "right fork",
+      "low right branch",
+      "left twigs",
+      "right twigs",
+      "left bank",
+      "right bank",
+      "sun"
+    ],
+    "allowed_changes": [
+      "Shade the bark, warm the sun and cool the snow."
+    ]
+  },
+  "visual_review": {
+    "teaching_score": 8.6,
+    "finished_art_score": 8.5,
+    "first_step_observation": "One flared foot leads up a bent trunk to a clear fork near center. The longer arm points up on the right, leaving room to continue both tips.",
+    "draw_through_observation": "The large fork gives a working example for the two smaller splits and the fine Y tips. The open left gap locates the sun above the bank. All of the final pencil strokes follow these shapes.",
+    "finished_art_observation": "At card size the orange disk balances the higher right crown. Rough dark strokes follow the bends of the wood and the broken blue hatching gives the roots a place to sit.",
+    "transitions": [
+      {
+        "from_step": 1,
+        "to_step": 2,
+        "observed_present": [
+          "trunk",
+          "left limb",
+          "right limb",
+          "left fork",
+          "low left branch",
+          "right fork",
+          "low right branch",
+          "left twigs",
+          "right twigs"
+        ],
+        "observed_addition": "Thinner forks continue the Y upward and outward. Two low sprays reach sideways and the thinner tips fork again.",
+        "instruction_match": "The foot, bend and split hold. The lower left spray angles down and its counterpart reaches right. Both groups narrow to the flicks described in the tip.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "observed_guides": [],
+        "removed_guides": []
+      },
+      {
+        "from_step": 2,
+        "to_step": 3,
+        "observed_present": [
+          "trunk",
+          "left limb",
+          "right limb",
+          "left fork",
+          "low left branch",
+          "right fork",
+          "low right branch",
+          "left twigs",
+          "right twigs",
+          "left bank",
+          "right bank",
+          "sun"
+        ],
+        "observed_addition": "Two low hills meet the flared base and a pencil ring sits below the left spray.",
+        "instruction_match": "The circle sits in the open gap over the left crest. Each hill stops at the bark. The tallest fork and both low branches are still distinct.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "observed_guides": [],
+        "removed_guides": []
+      },
+      {
+        "from_step": 3,
+        "to_step": 4,
+        "observed_present": [
+          "trunk",
+          "left limb",
+          "right limb",
+          "left fork",
+          "low left branch",
+          "right fork",
+          "low right branch",
+          "left twigs",
+          "right twigs",
+          "left bank",
+          "right bank",
+          "sun"
+        ],
+        "observed_addition": "Dark graphite fills out the trunk, orange covers the small disk to its edge and blue strokes run below both ridges.",
+        "instruction_match": "The sun and ridges retain their positions as colored pencil covers the light outlines. The central split darkens and the fine ends stay sharp across both sides.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "observed_guides": [],
+        "removed_guides": []
+      }
+    ],
+    "status": "approved",
+    "contract_sha256": "47364065fb14205cd23942db4af61b530d23255f68fb4cbe809f349c851db0e1",
+    "asset_sha256": {
+      "assets/winter-tree-step-1.jpg": "8183943e917dcaa4ad0acad37fecfe64b2fdcb64b966e77b7a2237e65123313b",
+      "assets/winter-tree-step-2.jpg": "1770fdf618e8c135b3a65db5c9ca3c5d5f09a4b19e48ac1b3d0091fff6069d19",
+      "assets/winter-tree-step-3.jpg": "83e6fea1da8c4242be89359fa826ed4a05447e6e3a141d778de855a0f4862c37",
+      "assets/winter-tree-finished-v1.jpg": "f7dc1a6a3de55e3347d6235186f49923468fd5579626665924b720d53aed75e5"
+    }
+  }
+}
