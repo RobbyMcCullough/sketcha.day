@@ -1,0 +1,226 @@
+{
+  "schema_version": 5,
+  "slug": "steaming-bowl-of-soup",
+  "finished": "assets/steaming-bowl-of-soup-finished-v1.jpg",
+  "drawing_mode": "guided",
+  "first_step_test": "One closed oval fixes the width of the bowl. Its two ends tell you where to begin both sides.",
+  "source": {
+    "type": "generated-raster-master",
+    "notes": "Built-in ImageGen, drafts/steaming-bowl-of-soup/sheet.png. Read across two equal rows."
+  },
+  "temporary_guides": [
+    {
+      "name": "graphite centerline",
+      "introduced_by_step": 3,
+      "removed_by_step": 4,
+      "removal_instruction": "Once the red is in place, erase the light pencil guide down the middle of the white ribbon."
+    }
+  ],
+  "final_elements": [
+    {
+      "name": "rim",
+      "description": "Wide horizontal oval across the center of the page.",
+      "introduced_by_step": 1
+    },
+    {
+      "name": "bowl",
+      "description": "Broad U joining the outer left and right ends of the rim.",
+      "introduced_by_step": 2
+    },
+    {
+      "name": "soup edge",
+      "description": "Smaller oval inside the rim with a white gap.",
+      "introduced_by_step": 2
+    },
+    {
+      "name": "cream spiral",
+      "description": "One low spiral inside the soup edge.",
+      "introduced_by_step": 3
+    },
+    {
+      "name": "left steam",
+      "description": "A short wisp above the left half of the soup.",
+      "introduced_by_step": 3
+    },
+    {
+      "name": "middle steam",
+      "description": "The tallest curl floats above the center.",
+      "introduced_by_step": 3
+    },
+    {
+      "name": "right steam",
+      "description": "A shorter curl stands clear of the right rim.",
+      "introduced_by_step": 3
+    },
+    {
+      "name": "shadow",
+      "description": "A low patch of pencil strokes under the bowl.",
+      "introduced_by_step": 3
+    }
+  ],
+  "frames": [
+    {
+      "step": 1,
+      "asset": "assets/steaming-bowl-of-soup-step-1.jpg",
+      "step_name": "Open the rim",
+      "visible_job": "Set the tilt with one wide ellipse.",
+      "instruction": "Halfway down your paper, draw a wide oval about three quarters of the page across. Make it just over three times as wide as it is tall. Round both ends without pinching them.",
+      "adds": [
+        "rim"
+      ],
+      "introduces": [
+        "rim"
+      ],
+      "requires_prior_elements": []
+    },
+    {
+      "step": 2,
+      "asset": "assets/steaming-bowl-of-soup-step-2.jpg",
+      "step_name": "Round the bowl",
+      "visible_job": "Connect the two ends below and set the soup inside.",
+      "instruction": "Start at the left end of the oval and swing down into a broad U. Flatten the bottom a little, then rise to meet the right end. Draw a smaller oval just inside the first one, leaving a narrow rim all around.",
+      "adds": [
+        "bowl",
+        "soup edge"
+      ],
+      "introduces": [
+        "bowl",
+        "soup edge"
+      ],
+      "requires_prior_elements": [
+        "rim"
+      ]
+    },
+    {
+      "step": 3,
+      "asset": "assets/steaming-bowl-of-soup-step-3.jpg",
+      "step_name": "Swirl the cream",
+      "visible_job": "Flatten a spiral and lift three wisps above it.",
+      "instruction": "With barely any pressure, start at the center of the soup and wind a spiral out for about two turns. Stretch it sideways to follow the oval. This faint line marks the middle of the cream. Float three loose S curves above the rim, the middle one tallest. Scribble a short, flat shadow under the bowl.",
+      "adds": [
+        "cream spiral",
+        "left steam",
+        "middle steam",
+        "right steam",
+        "shadow"
+      ],
+      "introduces": [
+        "cream spiral",
+        "left steam",
+        "middle steam",
+        "right steam",
+        "shadow"
+      ],
+      "requires_prior_elements": [
+        "rim",
+        "bowl",
+        "soup edge"
+      ]
+    }
+  ],
+  "final_step": {
+    "step": 4,
+    "asset": "assets/steaming-bowl-of-soup-finished-v1.jpg",
+    "step_name": "Save a ribbon of cream",
+    "visible_job": "Shade the soup red and round the ceramic with blue.",
+    "instruction": "Color the soup tomato red, stopping just short of both sides of the spiral. Once the red is in place, erase the light pencil guide down the middle of the white ribbon. Leave the rim white. Shade the bowl with slanting blue strokes, pressing harder on the right and letting paper show through on the left. Deepen the shadow where the bowl meets the table.",
+    "adds": [
+      "Shade the soup red and round the ceramic with blue."
+    ],
+    "introduces": [],
+    "requires_prior_elements": [
+      "rim",
+      "bowl",
+      "soup edge",
+      "cream spiral",
+      "left steam",
+      "middle steam",
+      "right steam",
+      "shadow"
+    ],
+    "allowed_changes": [
+      "Shade the soup red and round the ceramic with blue.",
+      "Lift graphite within the established cream path and deepen the contact shadow."
+    ]
+  },
+  "visual_review": {
+    "status": "approved",
+    "teaching_score": 8.7,
+    "finished_art_score": 8.8,
+    "first_step_observation": "A single broad oval spans just under four fifths of the square. Both ends turn smoothly at midheight with room above and below.",
+    "draw_through_observation": "The ends locate the bowl and the long axis sets the angle of the white spiral. The explicit eraser pass accounts for the graphite disappearing inside the cream.",
+    "finished_art_observation": "The open white curl reads even at thumbnail size. Slanted cobalt grain darkens to the right while the narrow white lip keeps the red soup separate.",
+    "transitions": [
+      {
+        "from_step": 1,
+        "to_step": 2,
+        "observed_present": [
+          "rim",
+          "bowl",
+          "soup edge"
+        ],
+        "observed_addition": "A shallow U runs from end to end below the intact oval. A smaller closed loop leaves a wider gap at both ends.",
+        "instruction_match": "Both joins meet the widest part of the rim. The base flattens gently as described.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "observed_guides": [],
+        "removed_guides": []
+      },
+      {
+        "from_step": 2,
+        "to_step": 3,
+        "observed_present": [
+          "rim",
+          "bowl",
+          "soup edge",
+          "cream spiral",
+          "left steam",
+          "middle steam",
+          "right steam",
+          "shadow"
+        ],
+        "observed_addition": "A low pencil coil opens toward the left inside the small oval. A tall S between two shorter ones clears the rim and a soft shadow touches the base.",
+        "instruction_match": "The two turns stretch along the long axis. All three wisps stay above the double rim and the U remains intact.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "observed_guides": [
+          "graphite centerline"
+        ],
+        "removed_guides": []
+      },
+      {
+        "from_step": 3,
+        "to_step": 4,
+        "observed_present": [
+          "rim",
+          "bowl",
+          "soup edge",
+          "cream spiral",
+          "left steam",
+          "middle steam",
+          "right steam",
+          "shadow"
+        ],
+        "observed_addition": "The same open coil reads white against red. Blue hatching concentrates on the right below the lip. Three S curves and the low shadow persist.",
+        "instruction_match": "Only the guide lifts inside the reserved strip. The left opening and center curl remain aligned and the paper shows through the blue on the left.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "observed_guides": [],
+        "removed_guides": [
+          "graphite centerline"
+        ]
+      }
+    ],
+    "contract_sha256": "020accae43dea3e3b518534546c267acf9bd8e0e0c17187de2c4cdd3ce95a7d3",
+    "asset_sha256": {
+      "assets/steaming-bowl-of-soup-step-1.jpg": "c412979c0383dac907c1907e60aba601cc1f9e330844e6f940a037ac4aba9f43",
+      "assets/steaming-bowl-of-soup-step-2.jpg": "6ba51e20253562da1d4d3fb0c27da8ad3ba16e7616cf7ad0da53a4ddad01dcb5",
+      "assets/steaming-bowl-of-soup-step-3.jpg": "ff3a27bd5a29180c1a7d54d95e6e9e9a7e8fc646925e9224ff6100009d7bbdcf",
+      "assets/steaming-bowl-of-soup-finished-v1.jpg": "0241a5ab2c91dc0085d6ef9802aabfdbc2ce64112adb226709765c252f331256"
+    }
+  },
+  "rejection_checks": [
+    "No displacement or loss of earlier strokes",
+    "Check every repeated landmark and reject any new structure in the color panel"
+  ]
+}

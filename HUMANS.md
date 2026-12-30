@@ -1,3 +1,10 @@
+## 2026-12-30 — Daily sketch and doodle lessons
+
+- Codex · Sister sites / sketcha.day · /Users/mybbor/Library/CloudStorage/Dropbox/websites/.sketcha-day-2026-12-30
+- steaming-bowl-of-soup · scripts/build-tutorials.mjs and lesson-plans/steaming-bowl-of-soup.json. Private ImageGen source and prompts in drafts/steaming-bowl-of-soup/. Reviewed four saved JPGs and every adjacent pair.
+- Day 228. Teaching 8.7/10. The ellipse sets the angle for a shallow spiral and the instructions lift its pencil guide after coloring. Finish 8.8/10. The white swirl stays clear of the cobalt edge. Layout 8.7/10. The soup underline clears the bowl at both widths.
+- Schema v5, readiness, 424 URL checks and loopback browser review passed. Cove was unreachable. Checked home, library, tutorial, library card and start links at 1440×1000 and 390×844. Original changes preserved. See December 30 automation memory for deployment and recovery results.
+
 ## 2026-12-29 — Daily sketch and doodle lessons
 
 - Codex · Sister sites / sketcha.day · /Users/mybbor/Library/CloudStorage/Dropbox/websites/.sketcha-day-2026-12-29
