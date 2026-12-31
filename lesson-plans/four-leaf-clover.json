@@ -1,0 +1,184 @@
+{
+  "schema_version": 5,
+  "slug": "four-leaf-clover",
+  "finished": "assets/four-leaf-clover-finished-v1.jpg",
+  "drawing_mode": "direct",
+  "first_step_test": "Two rounded bumps meet at a shallow notch. One familiar heart gives the learner both a size to repeat and a point to turn around.",
+  "source": {
+    "type": "generated-raster-master",
+    "notes": "ImageGen contact sheet saved in drafts/four-leaf-clover/sheet.png. Direct contours with no temporary guides. First sheet, four 627 px square cells with 26 px white margins added to each side."
+  },
+  "temporary_guides": [],
+  "final_elements": [
+    {
+      "name": "top leaf",
+      "description": "Upright heart with its point at the shared center.",
+      "introduced_by_step": 1
+    },
+    {
+      "name": "left leaf",
+      "description": "Sideways heart with its notch at the left.",
+      "introduced_by_step": 2
+    },
+    {
+      "name": "right leaf",
+      "description": "Sideways heart with its notch at the right.",
+      "introduced_by_step": 2
+    },
+    {
+      "name": "bottom leaf",
+      "description": "Fourth heart with its notch facing down.",
+      "introduced_by_step": 3
+    },
+    {
+      "name": "stem",
+      "description": "Narrow curved stem exits between the lower and right leaves.",
+      "introduced_by_step": 3
+    }
+  ],
+  "frames": [
+    {
+      "step": 1,
+      "asset": "assets/four-leaf-clover-step-1.jpg",
+      "step_name": "Start with a heart",
+      "visible_job": "Place a single upright heart above the center.",
+      "instruction": "Start in the middle of the page. From that point curve up and left, round a lobe and dip into a shallow notch. Round the other lobe and come back to your starting point. Make the heart about a third of the page wide.",
+      "adds": [
+        "top leaf"
+      ],
+      "introduces": [
+        "top leaf"
+      ],
+      "requires_prior_elements": []
+    },
+    {
+      "step": 2,
+      "asset": "assets/four-leaf-clover-step-2.jpg",
+      "step_name": "Turn the page",
+      "visible_job": "Add two sideways hearts with their tips touching the first.",
+      "instruction": "Turn the paper a quarter turn. Draw another heart above the same point. Turn the paper halfway around and repeat on the other side. Turn back to the starting position. Leave a sliver of paper between neighboring leaves and keep the bottom open.",
+      "adds": [
+        "left leaf",
+        "right leaf"
+      ],
+      "introduces": [
+        "left leaf",
+        "right leaf"
+      ],
+      "requires_prior_elements": [
+        "top leaf"
+      ]
+    },
+    {
+      "step": 3,
+      "asset": "assets/four-leaf-clover-step-3.jpg",
+      "step_name": "Find the fourth leaf",
+      "visible_job": "Close the lower gap and extend a slim bent stem.",
+      "instruction": "With the first heart upright, fit an upside-down heart below the meeting point. Save a narrow gap on its right. Pull two close curves from the center through that gap, then sweep down and right past the bottom leaf. Leave the cut end open.",
+      "adds": [
+        "bottom leaf",
+        "stem"
+      ],
+      "introduces": [
+        "bottom leaf",
+        "stem"
+      ],
+      "requires_prior_elements": [
+        "top leaf",
+        "left leaf",
+        "right leaf"
+      ]
+    }
+  ],
+  "final_step": {
+    "step": 4,
+    "asset": "assets/four-leaf-clover-finished-v1.jpg",
+    "step_name": "Shade from the center",
+    "visible_job": "Layer two greens on the four leaves and stem.",
+    "instruction": "Cover the leaves lightly in yellow-green. Flick forest green from the center toward each pair of lobes, lifting the pencil as you go. Let flecks of paper show through the tips. Run dark green along the sides of the stem and yellow-green down the middle.",
+    "adds": [
+      "Layer two greens on the four leaves and stem."
+    ],
+    "introduces": [],
+    "requires_prior_elements": [
+      "top leaf",
+      "left leaf",
+      "right leaf",
+      "bottom leaf",
+      "stem"
+    ],
+    "allowed_changes": [
+      "Layer two greens on the four leaves and stem."
+    ]
+  },
+  "visual_review": {
+    "teaching_score": 9.1,
+    "finished_art_score": 8.9,
+    "first_step_observation": "One graphite heart occupies the upper middle third. Its low point is at page center, so a beginner can pivot there without a construction mark.",
+    "draw_through_observation": "Turning the page lets the same two-lobe stroke make both sideways leaves. The inverted heart leaves a slim route for the open stem, and the green strokes run away from the same join.",
+    "finished_art_observation": "Bright grain shows at all eight lobe tips. Deep green at the join separates the leaves from the white channels, and a light streak follows the stem without a hard outline.",
+    "transitions": [
+      {
+        "from_step": 1,
+        "to_step": 2,
+        "observed_present": [
+          "top leaf",
+          "left leaf",
+          "right leaf"
+        ],
+        "observed_addition": "Two sideways hearts meet the point of the upright one, their notches facing left and right.",
+        "instruction_match": "After the two turns the first notch is still above the join and the open lower wedge is wide enough for the next heart.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "observed_guides": [],
+        "removed_guides": []
+      },
+      {
+        "from_step": 2,
+        "to_step": 3,
+        "observed_present": [
+          "top leaf",
+          "left leaf",
+          "right leaf",
+          "bottom leaf",
+          "stem"
+        ],
+        "observed_addition": "The fourth notch faces down. Two close graphite strokes run out of the lower right gap and finish below the leaf.",
+        "instruction_match": "The stem curves clear of both leaves and stays open at the cut end. All three earlier tips still meet at the same point.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "observed_guides": [],
+        "removed_guides": []
+      },
+      {
+        "from_step": 3,
+        "to_step": 4,
+        "observed_present": [
+          "top leaf",
+          "left leaf",
+          "right leaf",
+          "bottom leaf",
+          "stem"
+        ],
+        "observed_addition": "Forest green fans out to yellow-green lobes on each heart. The stem has dark edges and a bright core.",
+        "instruction_match": "Pencil grain lightens outward as pressure lifts. Each notch and the lower bend of the stem remain visible without any added veins.",
+        "unexplained_removals": [],
+        "unexplained_moves": [],
+        "observed_guides": [],
+        "removed_guides": []
+      }
+    ],
+    "status": "approved",
+    "contract_sha256": "e34d471f1eabbf4f563e5f79aeb65ec80d36ec81dc64e09438c4f8f20c99e769",
+    "asset_sha256": {
+      "assets/four-leaf-clover-step-1.jpg": "4761b2879cf920fe5784b9efd2d662763e75864fb207bc9c8782ca028aa98004",
+      "assets/four-leaf-clover-step-2.jpg": "e84dd3402f210fbcb2f32c8480503659b08842dfb36693c7ca5c74b8bffef57b",
+      "assets/four-leaf-clover-step-3.jpg": "cd57cf0b3ad51db49202d3571246d706f737c435589ad6cff26114da016c6561",
+      "assets/four-leaf-clover-finished-v1.jpg": "b5bbe00d2b52e7e5140c3667410fa857b96d2f56de4b6a947499cbfaedb9ca3e"
+    }
+  },
+  "rejection_checks": [
+    "Reject any change to the direction of a notch or the common point.",
+    "Four leaves before color, no fifth leaf or stem crossing a leaf."
+  ]
+}

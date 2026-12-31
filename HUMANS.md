@@ -1,3 +1,10 @@
+## 2026-12-31 — Daily sketch and doodle lessons
+
+- Codex · Sister sites / sketcha.day · /Users/mybbor/Library/CloudStorage/Dropbox/websites/.sketcha-day-2026-12-31
+- four-leaf-clover · scripts/build-tutorials.mjs and lesson-plans/four-leaf-clover.json. First ImageGen sheet and prompt kept privately in drafts/four-leaf-clover/. Reviewed four padded JPGs and all three transitions.
+- Day 229. Teaching 9.1/10. Turning around the heart point leaves a clear path for the stem. Finish 8.9/10. Grainy yellow-green tips stand out against the dark center. Layout 8.8/10 at both widths. The two-line title keeps the underline under clover and clear of the art.
+- Schema v5 and readiness passed with 426 local URL checks. Cove unavailable. Reviewed home, library, tutorial and links via loopback at 1440×1000 and 390×844. Preserved the primary checkout. See December 31 automation memory for deployment and draft recovery.
+
 ## 2026-12-30 — Daily sketch and doodle lessons
 
 - Codex · Sister sites / sketcha.day · /Users/mybbor/Library/CloudStorage/Dropbox/websites/.sketcha-day-2026-12-30

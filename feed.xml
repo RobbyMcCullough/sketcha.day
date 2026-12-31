@@ -6,7 +6,15 @@
     <atom:link href="https://sketcha.day/feed.xml" rel="self" type="application/rss+xml" />
     <description>Daily sketch lessons that build drawing confidence through small, repeatable pencil practice.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 30 Dec 2026 19:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 19:00:00 GMT</lastBuildDate>
+    <item>
+      <title>How to draw a four-leaf clover</title>
+      <link>https://sketcha.day/tutorials/four-leaf-clover.html</link>
+      <guid isPermaLink="true">https://sketcha.day/tutorials/four-leaf-clover.html</guid>
+      <pubDate>Thu, 31 Dec 2026 19:00:00 GMT</pubDate>
+      <description>Learn how to draw a four-leaf clover in colored pencil. Turn one heart shape four ways and shade the leaves from a deep green center to light tips.</description>
+      <media:content url="https://sketcha.day/assets/four-leaf-clover-finished-v1.jpg" medium="image" />
+    </item>
     <item>
       <title>How to draw a bowl of soup</title>
       <link>https://sketcha.day/tutorials/steaming-bowl-of-soup.html</link>
