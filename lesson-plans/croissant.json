@@ -1,0 +1,184 @@
+{
+  "schema_version": 5,
+  "slug": "croissant",
+  "finished": "assets/croissant-finished-v1.jpg",
+  "drawing_mode": "direct",
+  "first_step_test": "One rounded block with a broad top and a short base lets the learner set the width of every smaller fold by eye.",
+  "source": {
+    "type": "generated-raster-master",
+    "notes": "Built-in ImageGen sheet-v1.png in drafts/croissant/. Four square cells at native size. No guides."
+  },
+  "temporary_guides": [],
+  "final_elements": [
+    {
+      "name": "center roll",
+      "introduced_by_step": 1,
+      "description": "Rounded central block tapering toward its lower edge."
+    },
+    {
+      "name": "left fold",
+      "introduced_by_step": 2,
+      "description": "A rounded wing sharing the left edge of the roll."
+    },
+    {
+      "name": "right fold",
+      "introduced_by_step": 2,
+      "description": "A matching puff hugging the right edge of the roll."
+    },
+    {
+      "name": "left tip",
+      "introduced_by_step": 3,
+      "description": "The left end curls down and inward from the left fold."
+    },
+    {
+      "name": "right tip",
+      "introduced_by_step": 3,
+      "description": "The right end curls down and inward from the right fold."
+    }
+  ],
+  "frames": [
+    {
+      "step": 1,
+      "asset": "assets/croissant-step-1.jpg",
+      "step_name": "Puff up the middle",
+      "visible_job": "Close a plump central roll high in the middle.",
+      "instruction": "Just above the middle of the paper, draw a low arch a little over a third of the page wide. Round the corners and bring both sides down and in. Join them with a short, nearly flat base. Aim for a shape about as tall as it is wide.",
+      "adds": [
+        "center roll"
+      ],
+      "introduces": [
+        "center roll"
+      ],
+      "requires_prior_elements": []
+    },
+    {
+      "step": 2,
+      "asset": "assets/croissant-step-2.jpg",
+      "step_name": "Wrap the sides",
+      "visible_job": "Add one smaller fold to each side of the roll.",
+      "instruction": "Start high on the left edge. Swing out to the left, then down and back to the lower left corner. Repeat on the right. Let both folds hang a little below the center.",
+      "adds": [
+        "left fold",
+        "right fold"
+      ],
+      "introduces": [
+        "left fold",
+        "right fold"
+      ],
+      "requires_prior_elements": [
+        "center roll"
+      ]
+    },
+    {
+      "step": 3,
+      "asset": "assets/croissant-step-3.jpg",
+      "step_name": "Curl the tips",
+      "visible_job": "Extend the two side folds into tapered horns.",
+      "instruction": "Start halfway down the outside of the left fold. Bow out to the left, then down and slightly inward to a soft point. From there, curve up to the lowest part of the fold. Reverse those curves on the right. Leave a wide gap between the tips.",
+      "adds": [
+        "left tip",
+        "right tip"
+      ],
+      "introduces": [
+        "left tip",
+        "right tip"
+      ],
+      "requires_prior_elements": [
+        "center roll",
+        "left fold",
+        "right fold"
+      ]
+    }
+  ],
+  "final_step": {
+    "step": 4,
+    "asset": "assets/croissant-finished-v1.jpg",
+    "step_name": "Toast the folds",
+    "visible_job": "Shade the five sections in gold and toasted brown.",
+    "instruction": "Sweep golden yellow diagonally across each section. Leave a pale streak across each puff where the light hits. Work burnt sienna into the seams, tips and lower edges with short curved strokes. Lift the pencil as you move into the gold.",
+    "adds": [
+      "Shade the five sections in gold and toasted brown."
+    ],
+    "introduces": [],
+    "requires_prior_elements": [
+      "center roll",
+      "left fold",
+      "right fold",
+      "left tip",
+      "right tip"
+    ],
+    "allowed_changes": [
+      "Shade the five sections in gold and toasted brown."
+    ]
+  },
+  "visual_review": {
+    "status": "approved",
+    "teaching_score": 9.0,
+    "finished_art_score": 8.7,
+    "first_step_observation": "The central graphite outline starts with a shallow dome and narrows to a short flat foot. Its two lower corners give clear targets for the next arcs.",
+    "draw_through_observation": "Both side folds return to those corners. Starting halfway down each new outside curve brings the tips just below the two folds, leaving a broad open crescent. All four seam paths are ready before shading.",
+    "finished_art_observation": "Golden diagonal hatching leaves bright grain on the center and wings. Brown is concentrated along all four seams and the two small ends, so the roll still reads clearly in miniature.",
+    "transitions": [
+      {
+        "from_step": 1,
+        "to_step": 2,
+        "observed_present": [
+          "center roll",
+          "left fold",
+          "right fold"
+        ],
+        "observed_addition": "Two rounded wings now hang just below the original flat base, the right a little lower.",
+        "instruction_match": "The new arcs leave the upper sides of the puff and rejoin its two bottom corners. The sloping edges remain as seams.",
+        "unexplained_moves": [],
+        "unexplained_removals": [],
+        "removed_guides": [],
+        "observed_guides": []
+      },
+      {
+        "from_step": 2,
+        "to_step": 3,
+        "observed_present": [
+          "center roll",
+          "left fold",
+          "right fold",
+          "left tip",
+          "right tip"
+        ],
+        "observed_addition": "A small hooked section grows from each outer shoulder, creating two downward tips with a wide white gap.",
+        "instruction_match": "Both tips join midway down the existing sides and return to the low corners. The domed center and two wings stay intact.",
+        "unexplained_moves": [],
+        "unexplained_removals": [],
+        "removed_guides": [],
+        "observed_guides": []
+      },
+      {
+        "from_step": 3,
+        "to_step": 4,
+        "observed_present": [
+          "center roll",
+          "left fold",
+          "right fold",
+          "left tip",
+          "right tip"
+        ],
+        "observed_addition": "Five gold sections gain pale streaks and deeper brown at the creases and ends.",
+        "instruction_match": "Diagonal strokes lighten at the high spots. The outer hooks and four inner curves all remain under the pencil color.",
+        "unexplained_moves": [],
+        "unexplained_removals": [],
+        "removed_guides": [],
+        "observed_guides": []
+      }
+    ],
+    "contract_sha256": "92167866c70665d54473c1dd91b3b534835f4f9c04c0450cd9ccc983cf773b2e",
+    "asset_sha256": {
+      "assets/croissant-step-1.jpg": "775c43517bfb3b315b49c8b82b1d8f84e0ce11abc3a7ab8cf8ab4e8006da7a0d",
+      "assets/croissant-step-2.jpg": "1113fa6c40b1803dc25dacff61cf550f0ff7a22371eb35bd547a15e82b102612",
+      "assets/croissant-step-3.jpg": "8507ce93d0cfd974a2f8570f08b4934724664648efdcdf0547ce4a3efc6c8b4d",
+      "assets/croissant-finished-v1.jpg": "e5c6b8cf538d37599986f6b72d3c33594d4766374e17991fc83b509c54a0da58"
+    }
+  },
+  "rejection_checks": [
+    "Keep the middle roll and both seams intact.",
+    "Reject extra sections, joined tips or a shadow first drawn in color."
+  ]
+}

@@ -1,3 +1,9 @@
+## 2027-01-01 — Daily sketch and doodle lessons
+
+- Codex · Sister sites / sketcha.day · /Users/mybbor/Library/CloudStorage/Dropbox/websites/.sketcha-day-2027-01-01
+- Day 230 · croissant · See scripts/build-tutorials.mjs and lesson-plans/ for the four-step lesson. Private sheets and prompts remain in drafts/. Reviewed the four saved JPGs and all three adjacent transitions. Teaching 9.0/10. The first two corners anchor both wings, then the tips curl back to those wings. Finish 8.7/10. Pale pencil grain gives each fold volume between brown seams. Layout 8.8/10. The one-line subject and both tips clear the card edges. First ImageGen sheet approved.
+- Schema v5, readiness (428 URLs) and home, library and tutorial QA at 1440×1000 and 390×844 passed on loopback. Cove unreachable. Primary edits preserved. See the January 1 automation log for production verification and recovery status.
+
 ## 2026-12-31 — Daily sketch and doodle lessons
 
 - Codex · Sister sites / sketcha.day · /Users/mybbor/Library/CloudStorage/Dropbox/websites/.sketcha-day-2026-12-31
