@@ -1,3 +1,9 @@
+## 2027-01-02 — Daily sketch and doodle lessons
+
+- Codex · Sister sites / sketcha.day · /Users/mybbor/Library/CloudStorage/Dropbox/websites/.sketcha-day-2027-01-02
+- Day 231 · whale-tail · The first sheet showed straight ends before the water. ImageGen sheet v2 keeps both flares in place. Teaching 8.9/10. The notch centers the open base and all ten ripple strokes remain visible in blue. Finish 8.7/10. Dark graphite under each fluke sets off its light ridge. Layout 8.8/10. The underline falls under “tail” and both tips fit the mobile card.
+- Reviewed four saved JPGs and three adjacent transitions. Schema v5, readiness (430 URLs) and home, library and tutorial checks at 1440×1000 and 390×844 passed on loopback. Cove unavailable. See scripts/build-tutorials.mjs and lesson-plans/whale-tail.json. Private sheets in drafts/whale-tail/. Primary edits preserved. See the January 2 automation log for deployment and recovery results.
+
 ## 2027-01-01 — Daily sketch and doodle lessons
 
 - Codex · Sister sites / sketcha.day · /Users/mybbor/Library/CloudStorage/Dropbox/websites/.sketcha-day-2027-01-01

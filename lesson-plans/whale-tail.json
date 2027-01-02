@@ -1,0 +1,197 @@
+{
+  "schema_version": 5,
+  "slug": "whale-tail",
+  "finished": "assets/whale-tail-finished-v1.jpg",
+  "drawing_mode": "direct",
+  "first_step_test": "Two low arches meet at a single dip. A beginner can compare the two spans and use their free ends as the tips.",
+  "source": {
+    "type": "generated-raster-master",
+    "notes": "Built-in ImageGen contact sheet in drafts/whale-tail/. Four equal panels in reading order. Sheet v1 rejected privately for straight ends that spread in the water panel. Sheet v2 gives the second panel the same flare. Cropped four native squares."
+  },
+  "temporary_guides": [],
+  "final_elements": [
+    {
+      "name": "left crest",
+      "introduced_by_step": 1,
+      "description": "Low arch from the left tip to the center notch."
+    },
+    {
+      "name": "right crest",
+      "introduced_by_step": 1,
+      "description": "A second arch leaving that notch for the right tip."
+    },
+    {
+      "name": "left sweep",
+      "introduced_by_step": 2,
+      "description": "Lower edge from the left point curving down into the narrow tail stock."
+    },
+    {
+      "name": "right sweep",
+      "introduced_by_step": 2,
+      "description": "Lower edge from the right point turning down beside the left sweep."
+    },
+    {
+      "name": "waterline",
+      "introduced_by_step": 3,
+      "description": "Shallow dip joining the two feet of the tail."
+    },
+    {
+      "name": "ripples",
+      "introduced_by_step": 3,
+      "description": "Broken horizontal arcs extending out on either side and in front of the tail."
+    }
+  ],
+  "frames": [
+    {
+      "step": 1,
+      "asset": "assets/whale-tail-step-1.jpg",
+      "step_name": "Find the notch",
+      "visible_job": "Span the upper half with two joined arches.",
+      "instruction": "Start a third of the way down the page, halfway across. Sweep up and left in a low arch. End near the left margin, a little higher than you started. From the same starting point draw a second arch to the right. Leave a sharp dip where they meet.",
+      "adds": [
+        "left crest",
+        "right crest"
+      ],
+      "introduces": [
+        "left crest",
+        "right crest"
+      ],
+      "requires_prior_elements": []
+    },
+    {
+      "step": 2,
+      "asset": "assets/whale-tail-step-2.jpg",
+      "step_name": "Turn the tips",
+      "visible_job": "Curve both pointed ends into the neck of the tail.",
+      "instruction": "From the left tip, swing down and in toward the middle. Just before you reach the center, turn straight down, then ease back out a little. Repeat from the right tip. Stop level with the first line, leaving a gap about a sixth of the tail’s width.",
+      "adds": [
+        "left sweep",
+        "right sweep"
+      ],
+      "introduces": [
+        "left sweep",
+        "right sweep"
+      ],
+      "requires_prior_elements": [
+        "left crest",
+        "right crest"
+      ]
+    },
+    {
+      "step": 3,
+      "asset": "assets/whale-tail-step-3.jpg",
+      "step_name": "Break the surface",
+      "visible_job": "Join the base and spread flat ripples around it.",
+      "instruction": "Draw a shallow smile across the gap, extending a little past both ends. Add three short, wavy strokes on either side of the base. Below the smile, draw one ripple in the middle, two farther apart and one last ripple in the middle.",
+      "adds": [
+        "waterline",
+        "ripples"
+      ],
+      "introduces": [
+        "waterline",
+        "ripples"
+      ],
+      "requires_prior_elements": [
+        "left crest",
+        "right crest",
+        "left sweep",
+        "right sweep"
+      ]
+    }
+  ],
+  "final_step": {
+    "step": 4,
+    "asset": "assets/whale-tail-finished-v1.jpg",
+    "step_name": "Shade the flukes",
+    "visible_job": "Layer graphite on the flukes and blue along the ripples.",
+    "instruction": "With the side of a soft pencil, sweep from each tip toward the narrow base. Layer more gray along the lower edges and work down both sides of the base. Leave a pale ridge along the top. Skim blue pencil over the waterline and ripples.",
+    "adds": [
+      "Layer graphite on the flukes and blue along the ripples."
+    ],
+    "introduces": [],
+    "requires_prior_elements": [
+      "left crest",
+      "right crest",
+      "left sweep",
+      "right sweep",
+      "waterline",
+      "ripples"
+    ],
+    "allowed_changes": [
+      "Layer graphite on the flukes and blue along the ripples."
+    ]
+  },
+  "visual_review": {
+    "teaching_score": 8.9,
+    "finished_art_score": 8.7,
+    "first_step_observation": "Two broad graphite strokes meet at a low V one third down the page. Each free tip sits a little higher than the V, with plenty of room below.",
+    "draw_through_observation": "The tips give the two S curves a fixed start. Their flared ends leave just enough room for the dipping waterline. Three marks on either side and a one, two, one arrangement below carry through the blue pass.",
+    "finished_art_observation": "Grainy strokes fan out from the narrow base. The pale tops and almost black undersides turn the flukes toward the light, and the blue remains confined to the shallow pool.",
+    "transitions": [
+      {
+        "from_step": 1,
+        "to_step": 2,
+        "observed_present": [
+          "left crest",
+          "right crest",
+          "left sweep",
+          "right sweep"
+        ],
+        "observed_addition": "Two S curves fall from the tips and narrow to a waist above two open, slightly spreading ends.",
+        "instruction_match": "The tips turn inward under both arches. The gap at the flared ends measures roughly a sixth of the span, centered under the notch.",
+        "unexplained_moves": [],
+        "unexplained_removals": [],
+        "observed_guides": [],
+        "removed_guides": []
+      },
+      {
+        "from_step": 2,
+        "to_step": 3,
+        "observed_present": [
+          "left crest",
+          "right crest",
+          "left sweep",
+          "right sweep",
+          "waterline",
+          "ripples"
+        ],
+        "observed_addition": "A continuous dip across both feet, three broken waves per side and four below now locate the surface.",
+        "instruction_match": "The dip extends past both flares. The four front strokes form the one, two, one pattern below it without crossing the outline.",
+        "unexplained_moves": [],
+        "unexplained_removals": [],
+        "observed_guides": [],
+        "removed_guides": []
+      },
+      {
+        "from_step": 3,
+        "to_step": 4,
+        "observed_present": [
+          "left crest",
+          "right crest",
+          "left sweep",
+          "right sweep",
+          "waterline",
+          "ripples"
+        ],
+        "observed_addition": "Dark hatching runs up both undersides to pale crests and the water strokes turn blue.",
+        "instruction_match": "Both S curves still flare into the same dip. Six side strokes plus four in front retain white gaps. Pencil pressure fades toward the upper ridges as instructed.",
+        "unexplained_moves": [],
+        "unexplained_removals": [],
+        "observed_guides": [],
+        "removed_guides": []
+      }
+    ],
+    "status": "approved",
+    "contract_sha256": "de17b5e3e76e710cd91c9cc0cdcbd5de985acbae42996516bb9e7ea45a1a5208",
+    "asset_sha256": {
+      "assets/whale-tail-step-1.jpg": "cd9783265f8d2d97c0a10aee9110d78498cd854e838354b5411123d5c5fe8d26",
+      "assets/whale-tail-step-2.jpg": "d56faa8e156cc1befe2dce30cbcdbef617608b3a190a7237b1a5eb106f68cf15",
+      "assets/whale-tail-step-3.jpg": "ac872e56a29de350b85c93ddf5965ee66f28e254b3209820352a43fd970d3f4e",
+      "assets/whale-tail-finished-v1.jpg": "49e847cf4840949f1e86cd10eac16dda79d09a7ac24ec6c093f81723da80856d"
+    }
+  },
+  "rejection_checks": [
+    "Keep both tips and the central dip fixed.",
+    "Reject a closed base before the water or a splash introduced in the shading."
+  ]
+}
